@@ -24,20 +24,21 @@ the = settings(help)
 function has(bin, row) return within(row[bin[1]], bin[2], bin[3]) end
 
 -- Split rows on the bin that most cuts the spread of y; is = Num or Sym.
-function Tree(tbl, y, is,    it,lo,a,b)
+function Tree(tbl, y, is, small,    it,lo,a,b)
+  small = small or the.leaf
   it = {here = adds(map(tbl.rows, y), is()), cols = tbl.cols.all}
   lo = it.here:spread() - 1e-9
-  for _,bin in ipairs(it.here.n >= 2*the.leaf and
+  for _,bin in ipairs(it.here.n >= 2*small and
                       xbins(tbl, the.bins) or {}) do
     if bin[2] ~= bin[3] then bin[2] = -BIG end
     a, b = is(), is()
     for _,r in ipairs(tbl.rows) do add(has(bin,r) and a or b, y(r)) end
-    if min(a.n, b.n) >= the.leaf and a:spread() + b:spread() < lo then
+    if min(a.n, b.n) >= small and a:spread() + b:spread() < lo then
       lo, it.bin = a:spread() + b:spread(), bin end end
   if it.bin then
     a, b = clone(tbl), clone(tbl)
     for _,r in ipairs(tbl.rows) do add(has(it.bin,r) and a or b, r) end
-    it.yes, it.no = Tree(a, y, is), Tree(b, y, is) end
+    it.yes, it.no = Tree(a, y, is, small), Tree(b, y, is, small) end
   return it end
 
 -- The y summary (a Num or a Sym) of the leaf that holds row.

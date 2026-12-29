@@ -12,7 +12,8 @@ USAGE: lua points.lua [OPTIONS] [COMMANDS]     (read left to right)
 
 OPTIONS:
   --bins    bins per numeric column            = 16
-  --leaf    smallest leaf                      = 3
+  --leaf    smallest leaf, for regress         = 3
+  --cleaf   smallest leaf, for classify        = 10
   --rounds  passes over the columns            = 5
   --rate    fraction of the error fixed a pass = 0.1
   --few     bins with fewer rows than this are doubted    = 20
@@ -42,31 +43,32 @@ function Points(tbl, y,    mu,left,bs,holds,rows,pts,d)
     return s end, left, bs, pts end
 
 -- Like leaf(), but each node's f is blended with its parent's.
-function smooth(it, row, f,    v)
-  v = f(it.here)
-  while it.bin do
-    it = has(it.bin, row) and it.yes or it.no
-    v  = (it.here.n * f(it.here) + the.doubt * v) / (it.here.n + the.doubt)
+function smooth(tree, row, f,    v,n)
+  v = f(tree.here)
+  while tree.bin do
+    tree = has(tree.bin, row) and tree.yes or tree.no
+    n = tree.here.n
+    v = (n * f(tree.here) + the.doubt * v) / (n + the.doubt)
   end
   return v end
 
 -- Returns row -> number: the points, then a tree on what they got wrong.
-function regress(tbl, y,    points,left,it)
+function regress(tbl, y,    points,left,tree)
   points, left = Points(tbl, y)
-  it = Tree(tbl, function(r) return left[r] end, Num)
+  tree = Tree(tbl, function(r) return left[r] end, Num)
   return function(r)
-    return points(r) + smooth(it, r, function(num) return num.mu end)
-    end, it end
+    return points(r) + smooth(tree, r, function(num) return num.mu end)
+    end, tree end
 
 -- Returns row,k -> score for class k: k's points, plus half a tree's vote.
-function classify(tbl, y,    points,it)
-  points, it = {}, Tree(tbl, y, Sym)
-  for _,k in ipairs(keys(it.here.has)) do
+function classify(tbl, y,    points,tree)
+  points, tree = {}, Tree(tbl, y, Sym, the.cleaf)
+  for _,k in ipairs(keys(tree.here.has)) do
     points[k] = Points(tbl, function(r)
       return y(r) == k and 1 or 0 end) end
   return function(r, k)
-    return points[k] and points[k](r) + smooth(it, r, function(sym)
-      return .5 * (sym.has[k] or 0) / sym.n end) or 0 end, it end
+    return points[k] and points[k](r) + smooth(tree, r, function(sym)
+      return .5 * (sym.has[k] or 0) / sym.n end) or 0 end, tree end
 
 -- -- Tests ---------------------------------------------------------------
 eg = {}
