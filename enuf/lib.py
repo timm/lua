@@ -2,7 +2,7 @@
 # vim: set et ts=2 sw=2 sts=2 cc=75 :
 """lib : tricks that know nothing of tables or settings"""
 # (c) 2027 Tim Menzies <timm@ieee.org>, MIT license
-import glob, os, random, re, sys
+import os, random, re, sys
 from bisect import bisect_left, bisect_right
 from types import SimpleNamespace as o
 
@@ -44,20 +44,6 @@ def xval(rows, repeats=5, ways=2):
     for way in range(ways):
       yield ([r for n,r in enumerate(rows) if n % ways != way],
              rows[way::ways])
-
-# Print a sorted list of numbers, ten per line; then its quartiles.
-def report(xs):
-  for i in range(0, len(xs), 10):
-    print("".join(f"{show(x):>4}" for x in xs[i:i+10]))
-  print("\n  n", len(xs), *[f"q{p} {show(xs[len(xs) * p // 100])}"
-                            for p in (10,25,50,75) if xs])
-
-# Report, and return, sorted fn(file) for each csv under dir. Skips Nones.
-def many(fn, dir):
-  files = sorted(glob.glob(path(dir) + "/**/*.csv", recursive=True))
-  out = sorted(x for x in map(fn, files) if x is not None)
-  report(out)
-  return out
 
 # -- Control --------------------------------------------------------------
 # Settings, from the '  --key  text = default' lines of a help string.
