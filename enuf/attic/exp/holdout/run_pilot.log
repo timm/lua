@@ -1,0 +1,78 @@
+cls ar5 36 defects!
+cls pc1 1109 defects!
+cls NATICUSdroid 7491 malware!
+cls maternal_health_risk 1014 riskLevel!
+cls Amazon_employee_access 20000 resourceApproved!
+cls heloc 10459 riskPerformance!
+reg z3_QF_AUFLIA_swap_t 1010 Time!
+reg h2_voter_16 1954 Throughput!
+reg kanzi_deepfield 4112 Time!
+reg concrete_compressive_strength 1030 Strength!
+reg brazilian_houses 10692 Total!
+reg miami_housing 13932 SALE_PRC!
+["cls", "SE", "ar5", "ENUF", 86.56742216117216, 0.00401303768157959]
+["cls", "SE", "pc1", "ENUF", 77.284222352227, 0.0167083740234375]
+["cls", "SE", "NATICUSdroid", "ENUF", 97.48866282062274, 0.09099347591400146]
+["cls", "non-SE", "maternal_health_risk", "ENUF", 81.89828381316067, 0.008233952522277831]
+["cls", "non-SE", "Amazon_employee_access", "ENUF", 71.07170608923548, 0.21938662528991698]
+["cls", "non-SE", "heloc", "ENUF", 78.7120188416463, 0.05408520698547363]
+["reg", "SE", "z3_QF_AUFLIA_swap_t", "ENUF", 98.7014260405098, 0.015697884559631347]
+["reg", "SE", "h2_voter_16", "ENUF", 91.56296005036158, 0.02510204315185547]
+["reg", "SE", "kanzi_deepfield", "ENUF", 92.92478671220502, 0.06892583370208741]
+["reg", "non-SE", "concrete_compressive_strength", "ENUF", 57.14995675453315, 0.01756274700164795]
+["reg", "non-SE", "brazilian_houses", "ENUF", 49.684999661979944, 0.11097152233123779]
+["reg", "non-SE", "miami_housing", "ENUF", 61.4825387115048, 0.16780447959899902]
+["cls", "SE", "ar5", "lgbm", 50.0, 0.1, null]
+["cls", "SE", "pc1", "lgbm", 84.1, 0.1, null]
+["cls", "SE", "NATICUSdroid", "lgbm", 98.4, 0.1, null]
+["cls", "non-SE", "maternal_health_risk", "lgbm", 91.4, 0.1, null]
+["cls", "non-SE", "Amazon_employee_access", "lgbm", 68.2, 0.1, null]
+["cls", "non-SE", "heloc", "lgbm", 77.9, 0.1, null]
+["reg", "SE", "z3_QF_AUFLIA_swap_t", "lgbm", 99.0, 0.0, null]
+["reg", "SE", "h2_voter_16", "lgbm", 91.6, 0.1, null]
+["reg", "SE", "kanzi_deepfield", "lgbm", 94.3, 0.1, null]
+["reg", "non-SE", "concrete_compressive_strength", "lgbm", 73.0, 0.0, null]
+["reg", "non-SE", "brazilian_houses", "lgbm", 47.9, 0.1, null]
+["reg", "non-SE", "miami_housing", "lgbm", 73.4, 0.1, null]
+planned z3_QF_RDL_orb08_888 lgbm 0.1
+planned xz_deepfield_tar lgbm 0.1
+planned billing10k lgbm 0.2
+planned re_33 lgbm 0.1
+planned re_37 lgbm 0.1
+planned wfg9 lgbm 0.1
+["cls", "SE", "ar5", "tabicl", 88.5, 0.5, null]
+["cls", "SE", "pc1", "tabicl", 88.2, 2.1, null]
+["cls", "SE", "NATICUSdroid", "tabicl", 98.8, 70.2, null]
+["cls", "non-SE", "maternal_health_risk", "tabicl", 93.3, 1.3, null]
+["cls", "non-SE", "Amazon_employee_access", "tabicl", 72.1, 11.0, null]
+["cls", "non-SE", "heloc", "tabicl", 80.1, 15.1, null]
+["reg", "SE", "z3_QF_AUFLIA_swap_t", "tabicl", 99.1, 1.6, null]
+["reg", "SE", "h2_voter_16", "tabicl", 92.4, 3.3, null]
+["reg", "SE", "kanzi_deepfield", "tabicl", 74.6, 7.7, null]
+["reg", "non-SE", "concrete_compressive_strength", "tabicl", 80.3, 1.4, null]
+["reg", "non-SE", "brazilian_houses", "tabicl", 57.8, 10.7, null]
+["reg", "non-SE", "miami_housing", "tabicl", 78.9, 12.3, null]
+planned z3_QF_RDL_orb08_888 tabicl 11.5
+planned xz_deepfield_tar tabicl 20.0
+planned billing10k tabicl 11.9
+planned re_33 tabicl 7.7
+planned re_37 tabicl 8.3
+planned wfg9 tabicl 15.8
+["opt", "SE", "z3_QF_RDL_orb08_888", "ENUF", 69.26159606256513, 0.05275678634643555, 4.609]
+["opt", "SE", "z3_QF_RDL_orb08_888", "tabicl", 75.7122656932444, 11.477097988128662, 4.622]
+["opt", "SE", "z3_QF_RDL_orb08_888", "lgbm", 71.71997082505838, 0.06848478317260742, 4.66]
+["opt", "SE", "xz_deepfield_tar", "ENUF", 87.85721635546254, 0.03508186340332031, 7.906]
+["opt", "SE", "xz_deepfield_tar", "tabicl", 68.37787016799203, 19.953234910964966, 8.751]
+["opt", "SE", "xz_deepfield_tar", "lgbm", 85.65150693427863, 0.10429668426513672, 8.405]
+["opt", "SE", "billing10k", "ENUF", 25.062987930615318, 0.07556605339050293, 6.606]
+["opt", "SE", "billing10k", "tabicl", 36.53854482666484, 11.866122007369995, 6.504]
+["opt", "SE", "billing10k", "lgbm", 34.70181182964268, 0.19166803359985352, 6.6]
+["opt", "non-SE", "re_33", "ENUF", 61.42591315583816, 0.06647849082946777, 4.0]
+["opt", "non-SE", "re_33", "tabicl", 61.05428905432879, 7.700408697128296, 4.0]
+["opt", "non-SE", "re_33", "lgbm", 53.66621230728233, 0.06566238403320312, 4.0]
+["opt", "non-SE", "re_37", "ENUF", 64.1167905509997, 0.031138896942138672, 4.0]
+["opt", "non-SE", "re_37", "tabicl", 65.96097003183384, 8.292222738265991, 4.0]
+["opt", "non-SE", "re_37", "lgbm", 60.84108726162976, 0.06512784957885742, 4.0]
+["opt", "non-SE", "wfg9", "ENUF", 3.639522133977234, 0.08834409713745117, 7.0]
+["opt", "non-SE", "wfg9", "tabicl", 4.668692962957289, 15.798460960388184, 7.0]
+["opt", "non-SE", "wfg9", "lgbm", 3.12047537182669, 0.13755393028259277, 7.0]

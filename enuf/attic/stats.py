@@ -18,7 +18,7 @@ the = settings(__doc__)
 
 # -- Same -----------------------------------------------------------------
 # Number of items in sorted xs below v, plus number at or below v.
-def below(xs, v): return bisect_left(xs, v) + bisect_right(xs, v)
+def below(xs, v): return bisect(xs, v) + bisect(xs, v, lt=le)
 
 # Cliff's delta, 0..1: how one-sided are x,y pairs? Needs sorted lists.
 def cliffs(xs, ys):
@@ -27,7 +27,7 @@ def cliffs(xs, ys):
 # Kolmogorov-Smirnov: largest gap between the cdfs of two sorted lists.
 def ks(xs, ys):
   n, m = len(xs), len(ys)
-  return max(abs(bisect_right(xs, v) / n - bisect_right(ys, v) / m)
+  return max(abs(bisect(xs, v, lt=le) / n - bisect(ys, v, lt=le) / m)
              for v in xs + ys) / ((n + m) / (n * m)) ** .5
 
 # True if the difference is small (cliffs) or not significant (ks).

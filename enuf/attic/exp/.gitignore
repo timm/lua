@@ -4,3 +4,9 @@ plan/new.json
 one/folds4k/
 one/new/
 one/new.score
+holdout/data/
+holdout/src/
+holdout/final/*/
+one/folds12/
+holdout/run_*/
+__pycache__/

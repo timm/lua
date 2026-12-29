@@ -3,7 +3,6 @@
 """lib : tricks that know nothing of tables or settings"""
 # (c) 2027 Tim Menzies <timm@ieee.org>, MIT license
 import os, random, re, sys
-from bisect import bisect_left, bisect_right
 from types import SimpleNamespace as o
 
 # -- Text to data ---------------------------------------------------------
@@ -32,6 +31,18 @@ def show(x):
   if hasattr(x, "__dict__"): x = vars(x)
   if type(x) is not dict: return str(x)
   return "{"+" ".join(sorted(f":{k} {show(v)}" for k,v in x.items()))+"}"
+
+# -- Search ---------------------------------------------------------------
+# True if x <= y; pass as `lt` to make `bisect` find the rightmost place.
+def le(x, y): return x <= y
+
+# Leftmost place in sorted `a` to insert x (rightmost, if lt=le).
+def bisect(a, x, key=lambda z: z, lt=lambda x, y: x < y):
+  lo, hi = 0, len(a)
+  while lo < hi:
+    mid = (lo + hi) // 2
+    lo, hi = (mid + 1, hi) if lt(key(a[mid]), x) else (lo, mid)
+  return lo
 
 # -- Experiments ----------------------------------------------------------
 # A shuffled copy of xs; xs itself is left alone.

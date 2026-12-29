@@ -16,7 +16,7 @@ HERE  = os.path.dirname(os.path.abspath(__file__)) + "/"
 KNOWN = {*dir(builtins), "the", "_"}
 LIST  = (r"^%< ([^\n]*)\n(?:\\par[^\n]*\n)?"
          r"\\begin\{(\w+)\}.*?^%>")
-HIDE  = r"^(\w+)(?:\((.*?)\))? +# "    # a helper, told but not shown
+HIDE  = r"^(\w+)(?:\((.*?)\)| += \S+)? +# "    # a helper, told but not shown
 BOX   = "\\par\\noindent\\begin{minipage}{\\linewidth}\n" # unbroken
 WORDS = r"\b(" + "|".join(keyword.kwlist) + r")\b"
 
@@ -63,7 +63,7 @@ if __name__ == "__main__":
             f"\\end{{{m[2]}}}\n\\src{{{file}}}{{{ns[0].lineno}--"
             f"{ns[-1].end_lineno}}}\n\\end{{minipage}}\n%>")
   paper = re.sub(LIST, listing, paper, flags=re.S | re.M)
-  real  = {k: n for f in ("lib.py", "data.py", "enuf.py")
+  real  = {k: n for f in ("enuf.py", "enuf_eg.py")
                 for k,(n,_) in parts(f).items()}
   for k,args in re.findall(HIDE, paper, flags=re.M):
     KNOWN.add(k); n = real.get(k)

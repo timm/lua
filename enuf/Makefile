@@ -2,7 +2,7 @@
 include ../Makefile
 
 Mods := lib.lua stats.lua data.lua
-PyMods := lib.py stats.py data.py enuf.py
+PyMods := enuf_eg.py
 Luas ?= lua luajit
 Pys  ?= python3 pypy3
 

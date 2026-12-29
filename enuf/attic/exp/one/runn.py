@@ -1,5 +1,5 @@
 import sys,os,time; sys.path.insert(0,os.path.expanduser("~/gits/timm/lua/enuf")); sys.dont_write_bytecode=True
-import enuf as T; from stats import auc
+import enuf as T; from enuf_eg import auc
 mode=sys.argv[1]; L=open(sys.argv[2]).read().split("\n"); task,file,at=L[0],L[1],int(L[2])-1
 tbl=T.read(file); cls=task=="classify"; pick=lambda s:[tbl.rows[int(i)-1] for i in s.split()]; memo={}
 def dy(r):

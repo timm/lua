@@ -9,34 +9,29 @@ BIG = 1E32                                # bigger than any number
 
 # -- Columns --------------------------------------------------------------
 # Sym and Num share their methods, so no other code forks on type.
-# Symbols: how often each was seen. Here, spread is n * gini.
+# Symbols: how often each was seen.
 class Sym:
-  def __init__(it): it.n, it.has = 0, {}
-  def add(it, v): it.n += 1; it.has[v] = 1 + it.has.get(v, 0)
-  def mid(it): return max(it.has, key=it.has.get)      # mode
-  def spread(it):
-    return it.n - sum(k*k for k in it.has.values()) / it.n
-  def gap(it, a, b): return a != b
-  def bins(it, vs, _): return [(v, v) for v in dict.fromkeys(vs)]
-  def split(it, lo, hi): return lo, hi                 # is it lo?
+  def __init__(it)   : it.n, it.has = 0, {}
+  def add(it,v)      : it.n += 1; it.has[v] = 1 + it.has.get(v, 0)
+  def mid(it)        : return max(it.has, key=it.has.get)      # mode
+  def gap(it,a,b)    : return a != b
+  def split(it,lo,hi): return lo, hi                 # is it lo?
+  def bins(it,vs,_)  : return [(v, v) for v in dict.fromkeys(vs)]
 
 # Numbers: a running mean, and scatter m2. Here, spread is n * variance.
 class Num:
-  def __init__(it): it.n, it.mu, it.m2 = 0, 0, 0
-  def add(it, v):
-    it.n  += 1
-    d      = v - it.mu
-    it.mu += d / it.n
-    it.m2 += d * (v - it.mu)
-  def mid(it): return it.mu                            # mean
-  def spread(it): return it.m2
-  def gap(it, a, b): return abs(norm(it, a) - norm(it, b))
+  def __init__(it)     : it.n, it.mu, it.m2 = 0, 0, 0
+  def add(it, v)       : 
+    it.n += 1; d = v-it.mu; it.mu += d/it.n; it.m2 += d * (v-it.mu)
+  def mid(it)          : return it.mu                            # mean
+  def spread(it)       : return it.m2
+  def gap(it, a, b)    : return abs(norm(it, a) - norm(it, b))
+  def split(it, _, hi) : return -BIG, hi                # is it < hi?
   def bins(it, vs, most):
     vs   = sorted(vs)
     step = max(1, len(vs) // most)
     cuts = sorted(set(vs[::step][:most]))[1:]
     return zip([-BIG] + cuts, cuts + [BIG])
-  def split(it, _, hi): return -BIG, hi                # is it < hi?
 
 # Standard deviation of a Num.
 def sd(num): return (num.m2 / max(1, num.n - 1)) ** .5
@@ -47,9 +42,9 @@ class Tbl:
   def __init__(it, names, rows=()):
     it.names, it.rows = names, []
     it.cols = [Num() if s[0].isupper() else Sym() for s in names]
-    it.x = [at for at,s in enumerate(names) if s[-1] not in "+-!X"]
-    it.y = {at: s[-1] == "+"                 # 1,0 = maximize,minimize
-            for at,s in enumerate(names) if s[-1] in "+-"}
+    it.x    = [at for at,s in enumerate(names) if s[-1] not in "+-!X"]
+    it.y    = {at: s[-1] == "+"                 # 1,0 = maximize,minimize
+               for at,s in enumerate(names) if s[-1] in "+-"}
     adds(rows, it)
   def add(it, row):
     it.rows.append(row)
