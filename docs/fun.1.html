@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>FUN(1) | User Commands</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">FUN(1) | User Commands</h1>
+</header>
+<h1 id="name">NAME</h1>
+<p><strong>fun</strong> — transpile and run a <em>fun</em> source file
+(a tiny Lua-targeted source language with Python-style <code>:</code>
+blocks and indent-closed bodies).</p>
+<h1 id="synopsis">SYNOPSIS</h1>
+<p><strong>fun</strong> [<em>OPTS</em>] <em>FILE</em>
+[<em>ARGS</em>…]</p>
+<h1 id="description">DESCRIPTION</h1>
+<p><em>fun</em> is a Lua-targeted source language whose transpiler is a
+single short Lua module (<code>fun.lua</code>). Source files use the
+<code>.fun</code> extension.</p>
+<p><strong>The transpiler is strictly line-by-line.</strong> Each
+physical line is parsed and rewritten in isolation. There is <strong>no
+line-continuation character</strong> — a backslash at end-of-line has no
+special meaning. The only cross-line state is an indent stack used to
+emit closing <code>end</code>s when a block’s body outdents.</p>
+<p>This has direct consequences:</p>
+<ul>
+<li>Conditions in <code>if (...)</code>, <code>elseif (...)</code>,
+<code>while (...)</code> <strong>must close on the same
+line</strong>.</li>
+<li>Comprehensions <code>[expr for v in iter (if c)]</code> <strong>must
+fit on one line</strong>.</li>
+<li>Long expressions that don’t fit on one line must be broken via
+intermediate locals, not by splitting one statement across lines.</li>
+</ul>
+<p>By the time the source reaches Lua, it <em>is</em> Lua. <em>fun</em>
+adds a small set of per-line rewrites that compile away — no runtime
+layer.</p>
+<h1 id="quick-start">QUICK START</h1>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./fun</span> foo.fun arg1 arg2</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./fun</span> <span class="at">-s</span> foo.fun           <span class="co"># print transpiled Lua (no run)</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./fun</span> <span class="at">-h</span>                   <span class="co"># help</span></span></code></pre></div>
+<pre class="fun"><code>#!/usr/bin/env fun
+-- vim: ft=fun
+
+greet := fun(name): !&quot;hello, &quot;..name
+sq    := fun(x):    !x * x
+
+print(greet(&quot;world&quot;))
+print(sq(5))</code></pre>
+<h1 id="language">LANGUAGE</h1>
+<h2 id="sigils">Sigils</h2>
+<table>
+<thead>
+<tr>
+<th><em>fun</em></th>
+<th>Lua</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fun</code></td>
+<td><code>function</code></td>
+<td>word substitution</td>
+</tr>
+<tr>
+<td><code>let</code></td>
+<td><code>local</code> (forward)</td>
+<td>for forward decls only</td>
+</tr>
+<tr>
+<td><code>NAME :=</code></td>
+<td><code>local NAME =</code></td>
+<td>declare + assign in body</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td><code>return</code></td>
+<td>sigil</td>
+</tr>
+<tr>
+<td><code>:</code></td>
+<td>(block introducer)</td>
+<td>see below</td>
+</tr>
+</tbody>
+</table>
+<p><code>fun</code> and <code>let</code> are word-boundary
+substitutions. Strings (<code>"..."</code>, <code>'...'</code>,
+<code>[[...]]</code>) and trailing <code>--</code> comments are
+protected.</p>
+<h2 id="declarations">Declarations</h2>
+<table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>let a, b, c</code></td>
+<td>forward-declare uninitialized locals</td>
+</tr>
+<tr>
+<td><code>x := 5</code></td>
+<td>new local <code>x</code> with value</td>
+</tr>
+<tr>
+<td><code>a, b := 1, 2</code></td>
+<td>multi declare</td>
+</tr>
+<tr>
+<td><code>x = 5</code></td>
+<td>reassign existing (local or forward)</td>
+</tr>
+</tbody>
+</table>
+<p>Use <code>let</code> ONLY at the top for forward refs (mutual
+recursion etc.). Inside bodies, use <code>:=</code> to introduce new
+locals.</p>
+<h2 id="block-introducer">Block introducer <code>:</code></h2>
+<p><code>:</code> ends a header line and opens a block:</p>
+<pre class="fun"><code>if (x &gt; 0):
+  print(&quot;pos&quot;)
+elseif (x &lt; 0):
+  print(&quot;neg&quot;)
+else:
+  print(&quot;zero&quot;)</code></pre>
+<table>
+<thead>
+<tr>
+<th>Header</th>
+<th>Lua</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>if (c):</code></td>
+<td><code>if (c) then</code></td>
+</tr>
+<tr>
+<td><code>elseif (c):</code></td>
+<td><code>elseif (c) then</code></td>
+</tr>
+<tr>
+<td><code>else:</code></td>
+<td><code>else</code></td>
+</tr>
+<tr>
+<td><code>for X in Y:</code></td>
+<td><code>for X in Y do</code></td>
+</tr>
+<tr>
+<td><code>while c:</code></td>
+<td><code>while c do</code></td>
+</tr>
+<tr>
+<td><code>fun(args):</code></td>
+<td><code>function(args)</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>if</code> / <code>elseif</code> <strong>require parens</strong>
+around the condition.</p>
+<h2 id="indent-closed-blocks">Indent-closed blocks</h2>
+<p>A line ending with <code>:</code> opens a block. The body is the
+consecutive following lines at greater indent. The transpiler emits
+<code>end</code> when indent returns to the header’s level (or
+below).</p>
+<pre class="fun"><code>foo := fun(x):
+  if (x &gt; 0):
+    print(&quot;pos&quot;)
+    return 1
+  return 0
+-- foo&#39;s `end` emitted here automatically.</code></pre>
+<h2 id="one-liners-auto-end">One-liners (auto-end)</h2>
+<p>If content follows <code>:</code> on the same line, it’s a one-liner
+— the transpiler auto-appends <code>end</code>:</p>
+<pre class="fun"><code>sq    := fun(n): !n * n
+greet := fun(s): !&quot;hi &quot;..s
+if (x &gt; 0): print(&quot;pos&quot;)
+for i in xs: print(i)</code></pre>
+<p>becomes</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">local</span> <span class="va">sq</span>    <span class="op">=</span> <span class="kw">function</span><span class="op">(</span><span class="va">n</span><span class="op">)</span> <span class="cf">return</span> <span class="va">n</span> <span class="op">*</span> <span class="va">n</span> <span class="kw">end</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="kw">local</span> <span class="va">greet</span> <span class="op">=</span> <span class="kw">function</span><span class="op">(</span><span class="va">s</span><span class="op">)</span> <span class="cf">return</span> <span class="st">&quot;hi &quot;</span><span class="op">..</span><span class="va">s</span> <span class="kw">end</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="op">(</span><span class="va">x</span> <span class="op">&gt;</span> <span class="dv">0</span><span class="op">)</span> <span class="cf">then</span> <span class="fu">print</span><span class="op">(</span><span class="st">&quot;pos&quot;</span><span class="op">)</span> <span class="cf">end</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="cn">_</span><span class="op">,</span><span class="va">i</span> <span class="kw">in</span> <span class="fu">ipairs</span><span class="op">(</span><span class="va">xs</span><span class="op">)</span> <span class="cf">do</span> <span class="fu">print</span><span class="op">(</span><span class="va">i</span><span class="op">)</span> <span class="cf">end</span></span></code></pre></div>
+<p>Auto-end is <strong>skipped</strong> if the line already contains
+<code>end</code>. So:</p>
+<pre class="fun"><code>sort(xs, fun(a,b): !a &lt; b end)</code></pre>
+<p>The user-supplied <code>end</code> closes the inline lambda; the call
+closes with <code>)</code>. No auto-end injected.</p>
+<h2 id="inline-lambdas-in-expressions">Inline lambdas in
+expressions</h2>
+<p>Anonymous <code>fun(args):</code> inside a call/argument list keep an
+explicit <code>end</code> (the call’s <code>,</code>/<code>)</code>
+continues the expression; indent can’t close it reliably):</p>
+<pre class="fun"><code>sort(xs, fun(a,b): !a &lt; b end)
+table.sort(t, fun(a,b): !a[1] &lt; b[1] end)</code></pre>
+<h3 id="tip-avoid-the-explicit-end-by-extracting-the-lambda">Tip: avoid
+the explicit <code>end</code> by extracting the lambda</h3>
+<p>Bind the lambda to a local first — both functions then close via
+indent, no explicit <code>end</code> anywhere:</p>
+<pre class="fun"><code>-- ✗ inline lambda needs explicit `end` to close before `)`:
+show := fun(tree):
+  nodes(tree, fun(node, lvl, pre):
+    p := ...
+    io.write(...)
+  end)
+
+-- ✓ extract to a local — outdent closes both funs cleanly:
+show := fun(tree):
+  fn := fun(node, lvl, pre):
+    p := ...
+    io.write(...)
+  nodes(tree, fn)</code></pre>
+<p>Same Lua output, less syntactic noise. Useful for any multi-line
+anonymous fun passed as an argument.</p>
+<h2 id="return">Return</h2>
+<p><code>!</code> at line start (or after a <code>:</code>) becomes
+<code>return</code>:</p>
+<pre class="fun"><code>foo := fun(x): !x * 2          -- return x*2
+bar := fun(x):
+  if (x &gt; 0): !x
+  !-x</code></pre>
+<h2 id="comprehensions">Comprehensions</h2>
+<pre class="fun"><code>squares := [x*x for x in xs]
+evens   := [x for x in xs if x % 2 == 0]
+labels  := [t.name for t in tasks if t.done]</code></pre>
+<p>Compile to an inline IIFE. The transpiler uses balanced-bracket
+parsing, so <code>r[col.at]</code>-style indexing inside expr works:</p>
+<pre class="fun"><code>xs := [r[col.at] for _,r in ipairs(rows) if r[col.at] ~= &quot;?&quot;]</code></pre>
+<p>Iterator handling: - single loop var →
+<code>for _,v in ipairs(iter)</code> - comma in loop var →
+<code>for k,v in pairs(iter)</code> - iter contains <code>(</code> →
+passed through verbatim</p>
+<p><strong>Comprehensions must fit on one line.</strong></p>
+<h2 id="strings-and-comments">Strings and comments</h2>
+<ul>
+<li><code>--</code> single-line comment</li>
+<li><code>--[[ ... ]]</code> long comment</li>
+<li><code>[[ ... ]]</code> long string (multi-line, no
+interpolation)</li>
+<li><code>"..."</code>, <code>'...'</code> regular strings (no
+interpolation)</li>
+</ul>
+<h1 id="options">OPTIONS</h1>
+<p><code>fun [opts] FILE [args]</code>:</p>
+<table>
+<thead>
+<tr>
+<th>flag</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-h</code></td>
+<td>print help</td>
+</tr>
+<tr>
+<td><code>-s</code></td>
+<td>print transpiled Lua to stdout (no execution)</td>
+</tr>
+</tbody>
+</table>
+<p>Remaining args go to the script via <code>arg[1]</code>,
+<code>arg[2]</code>, … and <code>arg[0]</code> is the script path.</p>
+<h1 id="files">FILES</h1>
+<ul>
+<li><code>fun.lua</code> — transpiler module</li>
+<li><code>fun</code> — runner shim</li>
+<li><code>*.fun</code> — source files</li>
+<li><code>etc/funlexer.py</code> — Pygments lexer
+(<code>FunLexer</code>)</li>
+<li><code>etc/funpdf.sh</code> — <code>.fun</code> → PDF</li>
+<li><code>etc/syntax/fun.vim</code> — vim syntax</li>
+<li><code>etc/nvimfun.lua</code>, <code>etc/nviminit.lua</code> — neovim
+filetype</li>
+<li><code>etc/bat/syntaxes/Fun.sublime-syntax</code> — bat syntax</li>
+<li><code>etc/fun-listings.tex</code> — LaTeX listings def</li>
+</ul>
+<h1 id="diagnostics">DIAGNOSTICS</h1>
+<p>When transpiled Lua fails to load, <code>fun</code> writes a 5-line
+window around the offending <strong>transpiled</strong> line to stderr,
+then errors. Line numbers track source closely (per-line transpile
+preserves line count; comprehension expansion pads newlines).</p>
+<p>To see the transpiled output:</p>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./fun</span> <span class="at">-s</span> file.fun</span></code></pre></div>
+<h1 id="restrictions">RESTRICTIONS</h1>
+<h2 id="line-by-line-no-continuation">Line-by-line — no
+continuation</h2>
+<p>The transpiler processes one source line at a time. <strong>No
+<code>\</code> continuation, no implicit continuation.</strong> Each
+<code>if</code>/<code>elseif</code>/<code>while</code> header and each
+comprehension must fit on one line.</p>
+<p>If a line gets too long, factor with intermediate locals:</p>
+<pre class="fun"><code>-- ✗ too long, no way to wrap
+result := some_long_call(arg_one, arg_two, ... arg_seven)
+
+-- ✓ split via locals
+args1 := (arg_one)
+args2 := (arg_two)
+result := some_long_call(args1, args2, ...)</code></pre>
+<p>Or for a long condition:</p>
+<pre class="fun"><code>-- ✗
+if (x &gt; 0 and y &gt; 0 and z &gt; 0 and w &gt; 0):
+  body
+
+-- ✓
+all_pos := x &gt; 0 and y &gt; 0 and z &gt; 0 and w &gt; 0
+if (all_pos):
+  body</code></pre>
+<h2 id="comprehension-iterator-with-inside">Comprehension iterator with
+<code>]</code> inside</h2>
+<p>Iterator content can’t contain literal <code>]</code>
+(e.g. <code>:gmatch"[^,]+"</code>). Bind the iterator first:</p>
+<pre class="fun"><code>-- ✗ broken
+t := [thing(x) for x in s:gmatch&quot;[^,]+&quot;]
+
+-- ✓
+it := s:gmatch&quot;[^,]+&quot;
+t  := [thing(x) for x in it]</code></pre>
+<h2 id="indent-rules">Indent rules</h2>
+<ul>
+<li>Tabs count as 2 spaces (or pick consistent indent — don’t mix)</li>
+<li><code>elseif</code> / <code>else</code> continue the open
+<code>if</code> block (no premature close)</li>
+<li>Block bodies must indent <strong>more</strong> than their
+header</li>
+<li>Outdent below header indent closes the block</li>
+</ul>
+<h2 id="substitutes-globally"><code>!</code> substitutes globally</h2>
+<p><code>!</code> outside strings/comments becomes <code>return</code>.
+So: - <code>!=</code> becomes <code>return =</code> — broken. Use
+<code>~=</code>. - <code>not !x</code> becomes <code>not return x</code>
+— broken. Use <code>not x</code>.</p>
+<h2 id="only-at-statement-start"><code>:=</code> only at statement
+start</h2>
+<p>The <code>:=</code> pattern matches at the start of a line (after
+optional whitespace). Don’t use it mid-expression.</p>
+<h2 id="method-vs-block">Method <code>:</code> vs block
+<code>:</code></h2>
+<p>The <code>:</code> is a method-call when followed immediately by an
+identifier (<code>obj:method()</code>). It’s a block introducer when
+followed by whitespace or end-of-line (<code>if (c):</code>,
+<code>fun(x): body</code>).</p>
+<h2 id="plain-tables-have-no-methods">Plain tables have no methods</h2>
+<p><code>xs:remove(n)</code> looks for a <code>remove</code> field;
+standard Lua. Use <code>table.remove(xs, n)</code>.</p>
+<h2 id="string-hiding-does-not-handle--escaped-quotes">String hiding
+does not handle <code>\"</code>-escaped quotes</h2>
+<p>The hiding regex is <code>'"[^"]*"'</code>. Escaped quotes break it.
+Use single quotes, <code>[[...]]</code>, or split via
+<code>..</code>.</p>
+<h1 id="example">EXAMPLE</h1>
+<pre class="fun"><code>#!/usr/bin/env fun
+-- vim: ft=fun
+
+NUM := &quot;Num&quot;   -- type marker
+Num := fun(txt, at):
+  !{is=NUM, txt=txt or &quot;&quot;, at=at or 0,
+    n=0, mu=0, m2=0}
+
+add := fun(num, v):
+  num.n = num.n + 1
+  d := v - num.mu
+  num.mu = num.mu + d / num.n
+  num.m2 = num.m2 + d * (v - num.mu)
+  !num
+
+mid := fun(num): !num.mu
+
+adds := fun(values):
+  out := Num()
+  for _,v in ipairs(values): add(out, v)
+  !out
+
+print(mid(adds({1,2,3,4,5})))</code></pre>
+<h1 id="see-also">SEE ALSO</h1>
+<p><code>lua(1)</code>, <code>pairs(3)</code>, <code>ipairs(3)</code>,
+<code>pygmentize(1)</code>, <code>pandoc(1)</code></p>
+<h1 id="authors">AUTHORS</h1>
+<p>Tim Menzies <a href="mailto:timm@ieee.org"
+class="email">timm@ieee.org</a>.</p>
+</body>
+</html>
