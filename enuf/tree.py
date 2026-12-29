@@ -9,7 +9,8 @@ USAGE: python3 -B tree.py [OPTIONS] [COMMANDS]     (read left to right)
 
 OPTIONS:
   --bins   cuts to try, per numeric column  = 16
-  --leaf   smallest leaf                    = 5
+  --leaf   smallest leaf                    = 3
+  --eps    plans skip gaps under eps * max  = 0.2
   --file   csv data = ~/gits/moot/optimize/misc/auto93.csv
 
 COMMANDS:"""
@@ -23,16 +24,20 @@ the = settings(__doc__)
 def has(bin, row): return within(row[bin[0]], bin[1], bin[2])
 
 # Split rows on the bin that most cuts the spread of y; of = Num or Sym.
+# Here, pull[at] is the most that any one split on `at` cuts that spread.
 def Tree(tbl, y, of, small=None):
   small = small or the.leaf
-  it = o(here=adds(map(y, tbl.rows), of()), cols=tbl.cols.all, bin=None)
+  it = o(here=adds(map(y, tbl.rows), of()), cols=tbl.cols.all, bin=None,
+         pull={})
   lo = it.here.spread() - 1e-9
   for at,b,c in xbins(tbl, the.bins) if it.here.n >= 2*small else []:
     bin = at, (b if b == c else -BIG), c
     yes, no = of(), of()
     for r in tbl.rows: add(yes if has(bin, r) else no, y(r))
-    if min(yes.n, no.n) >= small and yes.spread() + no.spread() < lo:
-      lo, it.bin = yes.spread() + no.spread(), bin
+    if min(yes.n, no.n) >= small:
+      s = yes.spread() + no.spread()
+      it.pull[at] = max(it.pull.get(at, 0), it.here.spread() - s)
+      if s < lo: lo, it.bin = s, bin
   if it.bin:
     it.yes, it.no = [
       Tree(clone(tbl, [r for r in tbl.rows if has(it.bin, r) == want]),
@@ -44,15 +49,22 @@ def leaf(tree, row):
   while tree.bin: tree = tree.yes if has(tree.bin, row) else tree.no
   return tree.here
 
-# Copy row; at each split, if not in the better half, move to its middle.
+# Copy row; walk to the best leaf, moving to the middle of each better
+# half; then close the other gaps to that leaf, if they matter to y.
 def plan(tree, row):
-  new = row[:]
+  new, root = row[:], tree
   while tree.bin:
     at  = tree.bin[0]
     kid = min(tree.no, tree.yes, key=lambda t: t.here.mu)
     if has(tree.bin, new) != (kid is tree.yes):
       new[at] = kid.cols[at].mid()
     tree = kid
+  mid   = {at: tree.cols[at].mid() for at in root.pull if tree.cols[at].n}
+  score = {at: root.pull[at] * gap(root.cols[at], row[at], m)
+           for at,m in mid.items()}
+  for at,s in score.items():
+    if new[at] == row[at] and s > the.eps * max(score.values()):
+      new[at] = mid[at]
   return new
 
 # Print the tree, one leaf per line.

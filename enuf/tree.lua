@@ -12,7 +12,8 @@ USAGE: lua tree.lua [OPTIONS] [COMMANDS]     (read left to right)
 
 OPTIONS:
   --bins   cuts to try, per numeric column  = 16
-  --leaf   smallest leaf                    = 5
+  --leaf   smallest leaf                    = 3
+  --eps    plans skip gaps under eps * max  = 0.1
   --file   csv data = ~/gits/moot/optimize/misc/auto93.csv
 
 COMMANDS:]]
@@ -24,17 +25,20 @@ the = settings(help)
 function has(bin, row) return within(row[bin[1]], bin[2], bin[3]) end
 
 -- Split rows on the bin that most cuts the spread of y; is = Num or Sym.
-function Tree(tbl, y, is, small,    it,lo,a,b)
+-- Here, pull[at] is the most that any one split on `at` cuts that spread.
+function Tree(tbl, y, is, small,    it,lo,a,b,s,at)
   small = small or the.leaf
-  it = {here = adds(map(tbl.rows, y), is()), cols = tbl.cols.all}
+  it = {here = adds(map(tbl.rows, y), is()), cols = tbl.cols.all, pull={}}
   lo = it.here:spread() - 1e-9
   for _,bin in ipairs(it.here.n >= 2*small and
                       xbins(tbl, the.bins) or {}) do
     if bin[2] ~= bin[3] then bin[2] = -BIG end
     a, b = is(), is()
     for _,r in ipairs(tbl.rows) do add(has(bin,r) and a or b, y(r)) end
-    if min(a.n, b.n) >= small and a:spread() + b:spread() < lo then
-      lo, it.bin = a:spread() + b:spread(), bin end end
+    if min(a.n, b.n) >= small then
+      s, at = a:spread() + b:spread(), bin[1]
+      it.pull[at] = max(it.pull[at] or 0, it.here:spread() - s)
+      if s < lo then lo, it.bin = s, bin end end end
   if it.bin then
     a, b = clone(tbl), clone(tbl)
     for _,r in ipairs(tbl.rows) do add(has(it.bin,r) and a or b, r) end
@@ -46,15 +50,22 @@ function leaf(it, row)
   while it.bin do it = has(it.bin, row) and it.yes or it.no end
   return it.here end
 
--- Copy row; at each split, if not in the better half, move to its middle.
-function plan(it, row,    new,at,kid)
-  new = map(row, function(x) return x end)
-  while it.bin do
-    at  = it.bin[1]
-    kid = it.yes.here.mu < it.no.here.mu and it.yes or it.no
-    if has(it.bin, new) ~= (kid == it.yes) then
+-- Copy row; walk to the best leaf, moving to the middle of each better
+-- half; then close the other gaps to that leaf, if they matter to y.
+function plan(tree, row,    new,root,at,kid,score,big)
+  new, root, big = map(row, function(x) return x end), tree, 0
+  while tree.bin do
+    at  = tree.bin[1]
+    kid = tree.yes.here.mu < tree.no.here.mu and tree.yes or tree.no
+    if has(tree.bin, new) ~= (kid == tree.yes) then
       new[at] = kid.cols[at]:mid() end
-    it = kid end
+    tree = kid end
+  score = function(at) return tree.cols[at].n == 0 and 0 or
+    root.pull[at] * gap(root.cols[at], row[at], tree.cols[at]:mid()) end
+  for at in pairs(root.pull) do big = max(big, score(at)) end
+  for at in pairs(root.pull) do
+    if new[at] == row[at] and score(at) > the.eps * big then
+      new[at] = tree.cols[at]:mid() end end
   return new end
 
 -- Print the tree, one leaf per line.

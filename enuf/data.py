@@ -109,6 +109,12 @@ def norm(num, v):
   z = (v - num.mu) / (sd(num) + 1e-32)
   return 1 / (1 + exp(-1.7 * max(-3, min(3, z))))
 
+# Gap between two values of a column, 0..1; unknowns are far apart.
+def gap(col, a, b):
+  if a == b: return 0
+  if "?" in (a, b) or type(col) is Sym: return 1
+  return abs(norm(col, a) - norm(col, b))
+
 # Combine a list of gaps into one distance, 0..1 (p=2: Euclidean).
 def minkowski(xs, p=2): return (sum(x**p for x in xs) / len(xs)) ** (1/p)
 

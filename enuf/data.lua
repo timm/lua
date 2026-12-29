@@ -138,6 +138,12 @@ function norm(num, v)
   v = (v - num.mu) / (sd(num) + 1e-32)
   return 1 / (1 + exp(-1.7 * max(-3, min(3, v)))) end
 
+-- Gap between two values of a column, 0..1; unknowns are far apart.
+function gap(col, a, b)
+  if a == b then return 0 end
+  if a == "?" or b == "?" or col.is == SYM then return 1 end
+  return abs(norm(col, a) - norm(col, b)) end
+
 -- Combine a list of gaps into one distance, 0..1 (p=2: Euclidean).
 function minkowski(xs, p,    d)
   p, d = p or 2, 0
