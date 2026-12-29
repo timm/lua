@@ -5,7 +5,7 @@
 local _ENV = setmetatable({}, {__index = _G}) -- so defs need no "local"
 if setfenv then setfenv(1, _ENV) end          -- the same trick, for 5.1
 
-floor = math.floor
+floor, unpack = math.floor, table.unpack or unpack
 
 -- Make t an instance of mt; so t.is == mt.
 function new(mt, t)
@@ -193,33 +193,39 @@ function cli(the, eg, doc,    todo,n,k)
 EG = "~/gits/moot/optimize/misc/auto93.csv"      -- a small example file
 eg = {}
 
-function eg.coerce(    got) -- strings become numbers, bools, or stripped
+function eg.coerce() -- strings become numbers, bools, or stripped
+  local got
   got = map({"1", "2.5", "True", " a ", "?"}, coerce)
   print("  "..show(got))
   assert(got[1]==1 and got[2]==2.5 and got[3]==true)
   assert(got[4]=="a" and got[5]=="?" and coerce"False"==false) end
 
-function eg.csv(    rows) -- csv numbers arrive as numbers
+function eg.csv() -- csv numbers arrive as numbers
+  local rows
   rows = {}; for row in csv(EG) do push(rows, row) end
   for i = 1,3 do print("  "..show(rows[i])) end
   assert(#rows == 399 and type(rows[2][1]) == "number") end
 
-function eg.shuffle(    xs,ys) -- same items; the original is unmoved
+function eg.shuffle() -- same items; the original is unmoved
+  local xs,ys
   srand(1)
   xs = {1,2,3,4,5,6,7,8,9,10}; ys = shuffle(xs)
   print("  "..show(xs)); print("  "..show(ys))
   assert(show(xs) == "{1 2 3 4 5 6 7 8 9 10}")
   assert(show(sorted(ys)) == show(xs) and show(ys) ~= show(xs)) end
 
-function eg.bisect(    a,at) -- finds leftmost place; or rightmost, if le
+function eg.bisect() -- finds leftmost place; or rightmost, if le
+  local left,a,at
   a = {1,3,3,3,7}
+  left = function(x) return bisect(a,x) end
   for _,x in ipairs{0,3,5,9} do
     print(("  %s in %s: leftmost %s, rightmost %s"):format(
           x, show(a), bisect(a,x), bisect(a,x,le))) end
-  at = map({0,3,5,9}, function(x) return bisect(a,x) end)
+  at = map({0,3,5,9}, left)
   assert(show(at) == "{1 2 5 6}" and bisect(a,3,le) == 5) end
 
-function eg.xval(    xs,all,n) -- near-halves that hold every row once
+function eg.xval() -- near-halves that hold every row once
+  local xs,all,n
   xs, n = {}, 0; for i = 1,21 do push(xs, i) end
   for train,test in xval(xs, 5) do
     n = n + 1
@@ -230,14 +236,15 @@ function eg.xval(    xs,all,n) -- near-halves that hold every row once
     assert(show(sorted(all)) == show(xs)) end
   assert(n == 10) end
 
-function eg.settings(    the) -- '  --key  text = default' is a setting
+function eg.settings() -- '  --key  text = default' is a setting
+  local the
   the = settings("demo: a help string with two settings"..
                  "\n  --bins   how many bins   = 5"..
                  "\n  --file   where to look   = a.csv")
   print("  "..show(the))
   assert(the.bins == 5 and the.file == "a.csv") end
 
-if tostring(arg[0]):find"lib.lua" then
+if (arg[0] or ""):find"lib.lua" then
   cli({}, eg, "lib : tricks that know nothing of tables or settings") end
 
 return _ENV

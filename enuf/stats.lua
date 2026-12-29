@@ -73,30 +73,33 @@ eg = {}
 function normals(n, mu, sd,    u)
   u = {}; for _ = 1,n do push(u, gauss(mu, sd)) end; return u end
 
-function eg.same(    a,near,far) -- same as a noisy copy; not a shifted one
+function eg.same() -- same as a noisy copy; not a shifted one
+  local noise,shift,a,near,far
   srand(1)
-  a    = normals(50, 10, 2)
-  near = map(a, function(x) return x + gauss(0, .1) end)
-  far  = map(a, function(x) return x + 3 end)
+  noise = function(x) return x + gauss(0, .1) end
+  shift = function(x) return x + 3 end
+  a = normals(50, 10, 2)
+  near, far = map(a, noise), map(a, shift)
   print("  near "..show(same(a, near)).."  far "..show(same(a, far)))
   assert(same(a, a) and same(a, near) and not same(a, far)) end
 
-function eg.rank(    d) -- four treatments, two of them alike: three ranks
+function eg.rank() -- four treatments, two of them alike: three ranks
+  local d
   srand(1)
   d = {a=normals(50,10,1),   b=normals(50,10.1,1),
        c=normals(50,15,1),   d=normals(50,20,1)}
   print("  "..show(rank(d)))
   assert(show(rank(d)) == "{:a 1 :b 1 :c 2 :d 3}") end
 
-function eg.auc(    xs,f) -- perfect ranking = 1, reversed = 0, ties = .5
+function eg.auc() -- perfect ranking = 1, reversed = 0, ties = .5
+  local flip,tie,xs
+  flip = function(x) return {-x[1], x[2]} end
+  tie  = function(x) return {1, x[2]} end
   xs = {}; for s = 0,9 do push(xs, {s, s > 5}) end
-  f  = function(g) return auc(map(xs, function(x)
-                            return {g(x[1]), x[2]} end)) end
   print("  "..show(auc(xs)))
   assert(auc(xs) == 1)
-  assert(f(function(s) return -s end) == 0)
-  assert(f(function(s) return  1 end) == .5) end
+  assert(auc(map(xs,flip)) == 0 and auc(map(xs,tie)) == .5) end
 
-if tostring(arg[0]):find"stats.lua" then cli(the, eg, help) end
+if (arg[0] or ""):find"stats.lua" then cli(the, eg, help) end
 
 return _ENV
