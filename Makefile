@@ -137,6 +137,15 @@ docs/%.tex : docs/%.md ## render markdown -> latex (uses fun listings)
 		-o - $< | ps2pdf - $@
 	open $@
 
+~/tmp/%.pdf : %.py
+	@echo "pdfing : $@ ... "
+	@a2ps -Bj --landscape --line-numbers=1 --highlight-level=normal \
+		--borders=no --pro=color --right-footer="" --left-footer=""  \
+		--pretty-print=python --footer="page %p." -M letter \
+		--font-size=$(Font) --columns $(Cols) \
+		-o - $< | ps2pdf - $@
+	@open $@
+
 F ?= at.lua
 check: ## luacheck a .lua file (var: F)
 	luacheck --config $I/etc/check.rc $F
