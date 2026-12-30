@@ -128,6 +128,8 @@ docs/%.tex : docs/%.md ## render markdown -> latex (uses fun listings)
 	 } > $@
 	@echo "wrote $@ (companion: etc/fun-listings.tex -> upload as fun.tex)"
 
+~/tmp/%.pdf : Font = 4.5
+
 ~/tmp/%.pdf : %.lua Makefile $I/etc/lua.ssh
 	@echo "pdfing : $@ ... "
 	@a2ps -Bj --landscape --line-numbers=1 --highlight-level=normal \
