@@ -1,0 +1,440 @@
+reg jump3r_dual_channel_wav 4196 Time!
+reg jump3r_speech_wav 4196 Time!
+reg kanzi_artificl 4112 Time!
+reg batik_cubus 1919 Time!
+reg batik_strawberry 1919 Time!
+reg h2_tpcc_2 1954 Throughput!
+reg sgemm_gpu 20000 Run1_ms!
+reg Moneyball 1232 RS!
+reg auction_verification 2043 Verification_time!
+reg energy_efficiency 768 Heating_load!
+reg physiochemical_protein 20000 RMSD!
+reg superconductivity 20000 Critical_temp!
+reg naval_propulsion_plant 11934 Gt_compressor_decay_state_coefficient!
+reg QSAR_fish_toxicity 908 LC50!
+reg sarcos 20000 V22!
+reg diamonds 20000 Price!
+reg cps88wages 20000 Wage!
+reg socmob 1156 Counts_for_sons_current_occupation!
+reg kings_county 20000 Price!
+reg fps_benchmark 20000 FPS!
+reg health_insurance 20000 Whrswk!
+reg cars 804 Price!
+reg Another_Dataset_on_used_Fiat_500 1538 Price!
+reg healthcare_insurance_expenses 1338 Charges!
+cls mozilla4 15545 state!
+cls mc2 161 c!
+cls mc1 9466 c!
+cls ar1 121 defects!
+cls ar4 107 defects!
+cls ar6 101 defects!
+cls kc3 458 c!
+cls pc2 5589 c!
+cls mw1 403 c!
+cls datatrieve 130 faulty6_1!
+cls Bank_Customer_Churn 10000 churn!
+cls coil2000_insurance_policies 9822 mobileHomePolicy!
+cls credit_card_clients_default 20000 defaultOnPaymentNextMonth!
+cls customer_satisfaction_in_airline 20000 satisfaction!
+cls E_CommereShippingData 10999 arrivedLate!
+cls Fitness_Club 1500 attended!
+cls GiveMeSomeCredit 20000 financialDistressNextTwoYears!
+cls in_vehicle_coupon_recommendation 12684 acceptCoupon!
+cls Marketing_Campaign 2240 response!
+cls polish_companies_bankruptcy 5910 company_bankrupt!
+cls SDSS17 20000 objectType!
+cls taiwanese_bankruptcy_prediction 6819 bankrupt!
+cls jm1 10885 defects!
+cls kc1 2109 defects!
+cls kc2 522 problems!
+cls pc3 1563 c!
+cls pc4 1458 c!
+reg china_effort 499 Effort!
+reg usp05_effort 203 Effort!
+reg xz_enwik8_tar 1999 Time!
+reg lrzip_enwik8_tar 191 Time!
+cls banknote-authentication 1372 class!
+cls jungle_chess_2pcs_raw_endgame_complete 20000 class!
+cls kr.vs.kp 3196 class!
+cls mushroom 8124 class!
+cls optdigits 5620 class!
+cls page.blocks 5473 class!
+cls satimage 6430 class!
+cls segment 2310 class!
+cls steel-plates-fault 1941 target!
+cls texture 5500 class!
+reg airfoil_self_noise 1503 Sound_pressure!
+reg forest_fires 517 Area!
+reg grid_stability 10000 Stab!
+reg wave_energy 20000 Energy_total!
+reg fifa 19178 Wage_eur!
+reg space_ga 3107 Ln_votes_pop!
+reg Food_Delivery_Time 20000 Time_taken_min!
+["reg", "SE", "jump3r_dual_channel_wav", "ENUF", 63.050058580225866, 0.05851399898529053]
+["reg", "SE", "jump3r_speech_wav", "ENUF", 70.67893287863436, 0.04442305564880371]
+["reg", "SE", "kanzi_artificl", "ENUF", 85.8485185049165, 0.07450335025787354]
+["reg", "SE", "batik_cubus", "ENUF", 87.33287549814683, 0.021015286445617676]
+["reg", "SE", "batik_strawberry", "ENUF", 84.81466965642078, 0.014219307899475097]
+["reg", "SE", "h2_tpcc_2", "ENUF", 68.98615866861215, 0.02009587287902832]
+["reg", "SE", "sgemm_gpu", "ENUF", 79.73403824164942, 0.08758058547973632]
+["reg", "non-SE", "Moneyball", "ENUF", 66.82260523383772, 0.03668034076690674]
+["reg", "non-SE", "auction_verification", "ENUF", 87.12453154178559, 0.025747036933898924]
+["reg", "non-SE", "energy_efficiency", "ENUF", 94.36251582141757, 0.01153707504272461]
+["reg", "non-SE", "physiochemical_protein", "ENUF", 34.0757265209526, 0.09697592258453369]
+["reg", "non-SE", "superconductivity", "ENUF", 71.13276436350874, 0.6671093463897705]
+["reg", "non-SE", "naval_propulsion_plant", "ENUF", 85.36635114378551, 0.12609505653381348]
+["reg", "non-SE", "QSAR_fish_toxicity", "ENUF", 33.44512399171941, 0.004057002067565918]
+["reg", "non-SE", "sarcos", "ENUF", 67.7063865729373, 0.20593578815460206]
+["reg", "non-SE", "diamonds", "ENUF", 84.52242622309151, 0.12508924007415773]
+["reg", "non-SE", "cps88wages", "ENUF", 19.796546673328127, 0.05651280879974365]
+["reg", "non-SE", "socmob", "ENUF", 62.382702587320466, 0.010989093780517578]
+["reg", "non-SE", "kings_county", "ENUF", 56.95356875565979, 0.20476622581481935]
+["reg", "non-SE", "fps_benchmark", "ENUF", 79.607333621604, 0.5764675617218018]
+["reg", "non-SE", "health_insurance", "ENUF", 30.633085791017812, 0.09648778438568115]
+["reg", "non-SE", "cars", "ENUF", 72.35842820370726, 0.011792206764221191]
+["reg", "non-SE", "Another_Dataset_on_used_Fiat_500", "ENUF", 62.46500372074185, 0.010652637481689453]
+["reg", "non-SE", "healthcare_insurance_expenses", "ENUF", 70.34461501341072, 0.014355874061584473]
+["cls", "SE", "mozilla4", "ENUF", 92.67772574086896, 0.01650838851928711]
+["cls", "SE", "mc2", "ENUF", 69.28893737062029, 0.005467605590820312]
+["cls", "SE", "mc1", "ENUF", 93.74156009057319, 0.07285165786743164]
+["cls", "SE", "ar1", "ENUF", 66.52093946879565, 0.0015835285186767579]
+["cls", "SE", "ar4", "ENUF", 79.03648805812801, 0.001424098014831543]
+["cls", "SE", "ar6", "ENUF", 69.68229170013456, 0.0014129400253295899]
+["cls", "SE", "kc3", "ENUF", 77.50380621120962, 0.006908273696899414]
+["cls", "SE", "pc2", "ENUF", 77.59227841493748, 0.053951597213745116]
+["cls", "SE", "mw1", "ENUF", 70.44293837774599, 0.006100654602050781]
+["cls", "SE", "datatrieve", "ENUF", 63.75044479605948, 0.0013794183731079101]
+["cls", "non-SE", "Bank_Customer_Churn", "ENUF", 80.38074916197397, 0.02770535945892334]
+["cls", "non-SE", "coil2000_insurance_policies", "ENUF", 75.66775549742806, 0.16458439826965332]
+["cls", "non-SE", "credit_card_clients_default", "ENUF", 74.90668551121725, 0.05768964290618896]
+["cls", "non-SE", "customer_satisfaction_in_airline", "ENUF", 93.91416581151714, 0.04838564395904541]
+["cls", "non-SE", "E_CommereShippingData", "ENUF", 73.39534501602586, 0.023865270614624023]
+["cls", "non-SE", "Fitness_Club", "ENUF", 79.5404362756864, 0.00438838005065918]
+["cls", "non-SE", "GiveMeSomeCredit", "ENUF", 80.99380012096913, 0.02393193244934082]
+Traceback (most recent call last):
+  File "/Users/timm/gits/timm/lua/enuf/attic/exp/holdout/run.py", line 41, in <module>
+    t0=time.time(); g=(T.classify if t=="cls" else T.regress)(T.Tbl(tbl.names,tr),y); got=[g(r) for r in te]; sec+=time.time()-t0
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/timm/gits/timm/lua/enuf/attic/exp/holdout/../../../enuf.py", line 150, in classify
+    points = {k: Points(tbl, lambda r: y(r) == k) for k in seen}
+                                                           ^^^^
+  File "/Users/timm/gits/timm/lua/enuf/attic/exp/holdout/../../../enuf.py", line 150, in <dictcomp>
+    points = {k: Points(tbl, lambda r: y(r) == k) for k in seen}
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/timm/gits/timm/lua/enuf/attic/exp/holdout/../../../enuf.py", line 179, in Points
+    for bin in points}
+               ^^^^^^
+  File "/Users/timm/gits/timm/lua/enuf/attic/exp/holdout/../../../enuf.py", line 178, in <dictcomp>
+    inside = {bin: [i for i,r in enumerate(tbl.rows) if has(bin,r)]
+                                 ^^^^^^^^^^^^^^^^^^^
+  File "/Users/timm/gits/timm/lua/enuf/attic/exp/holdout/../../../enuf.py", line 178, in <listcomp>
+    inside = {bin: [i for i,r in enumerate(tbl.rows) if has(bin,r)]
+                                                        ^^^^^^^^^^
+  File "/Users/timm/gits/timm/lua/enuf/attic/exp/holdout/../../../enuf.py", line 170, in has
+    return row[at] == lo if lo == hi else lo <= row[at] < hi
+                                          ^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'float' and 'str'
+planned re_21 lgbm 1.0
+planned re_22 lgbm 0.1
+planned re_23 lgbm 0.1
+planned re_25 lgbm 0.1
+planned re_31 lgbm 0.1
+planned re_32 lgbm 0.1
+planned re_34 lgbm 0.1
+planned re_35 lgbm 0.1
+planned re_36 lgbm 0.1
+planned re_41 lgbm 0.1
+planned re_42 lgbm 0.1
+planned re_91 lgbm 0.1
+planned dtlz1 lgbm 0.1
+planned dtlz2 lgbm 0.1
+planned dtlz7 lgbm 0.1
+planned wfg4 lgbm 0.1
+planned wfg5 lgbm 0.1
+planned wfg6 lgbm 0.1
+planned wfg7 lgbm 0.1
+planned wfg8 lgbm 0.1
+planned xz_uiq2_16_bin lgbm 0.1
+planned lrzip_deepfield_tar lgbm 0.1
+planned lrzip_uiq2_16_bin lgbm 0.1
+planned z3_QF_AUFBV_891_sql lgbm 0.1
+planned video_transcoding lgbm 0.1
+["reg", "SE", "jump3r_dual_channel_wav", "lgbm", 66.5, 0.1, null]
+["reg", "SE", "jump3r_speech_wav", "lgbm", 72.7, 0.1, null]
+["reg", "SE", "kanzi_artificl", "lgbm", 89.9, 0.1, null]
+["reg", "SE", "batik_cubus", "lgbm", 87.5, 0.1, null]
+["reg", "SE", "batik_strawberry", "lgbm", 86.2, 0.1, null]
+["reg", "SE", "h2_tpcc_2", "lgbm", 69.5, 0.1, null]
+["reg", "SE", "sgemm_gpu", "lgbm", 84.6, 0.1, null]
+["reg", "non-SE", "Moneyball", "lgbm", 73.2, 0.1, null]
+["reg", "non-SE", "auction_verification", "lgbm", 86.8, 0.1, null]
+["reg", "non-SE", "energy_efficiency", "lgbm", 95.4, 0.0, null]
+["reg", "non-SE", "physiochemical_protein", "lgbm", 40.4, 0.1, null]
+["reg", "non-SE", "superconductivity", "lgbm", 74.8, 0.2, null]
+["reg", "non-SE", "naval_propulsion_plant", "lgbm", 91.1, 0.1, null]
+["reg", "non-SE", "QSAR_fish_toxicity", "lgbm", 40.3, 0.0, null]
+["reg", "non-SE", "sarcos", "lgbm", 80.1, 0.1, null]
+["reg", "non-SE", "diamonds", "lgbm", 87.4, 0.1, null]
+["reg", "non-SE", "cps88wages", "lgbm", 23.8, 0.1, null]
+["reg", "non-SE", "socmob", "lgbm", 60.6, 0.0, null]
+["reg", "non-SE", "kings_county", "lgbm", 67.4, 0.1, null]
+["reg", "non-SE", "fps_benchmark", "lgbm", 92.1, 0.1, null]
+["reg", "non-SE", "health_insurance", "lgbm", 34.1, 0.1, null]
+["reg", "non-SE", "cars", "lgbm", 75.3, 0.0, null]
+["reg", "non-SE", "Another_Dataset_on_used_Fiat_500", "lgbm", 65.4, 0.1, null]
+["reg", "non-SE", "healthcare_insurance_expenses", "lgbm", 68.0, 0.0, null]
+["cls", "SE", "mozilla4", "lgbm", 97.0, 0.1, null]
+["cls", "SE", "mc2", "lgbm", 67.1, 0.0, null]
+["cls", "SE", "mc1", "lgbm", 94.2, 0.1, null]
+["cls", "SE", "ar1", "lgbm", 65.7, 0.0, null]
+["cls", "SE", "ar4", "lgbm", 76.6, 0.0, null]
+["cls", "SE", "ar6", "lgbm", 69.2, 0.0, null]
+["cls", "SE", "kc3", "lgbm", 75.7, 0.0, null]
+["cls", "SE", "pc2", "lgbm", 76.0, 0.1, null]
+["cls", "SE", "mw1", "lgbm", 72.5, 0.0, null]
+["cls", "SE", "datatrieve", "lgbm", 69.2, 0.0, null]
+["cls", "non-SE", "Bank_Customer_Churn", "lgbm", 85.2, 0.1, null]
+["cls", "non-SE", "coil2000_insurance_policies", "lgbm", 71.6, 0.1, null]
+["cls", "non-SE", "credit_card_clients_default", "lgbm", 75.6, 0.1, null]
+["cls", "non-SE", "customer_satisfaction_in_airline", "lgbm", 98.2, 0.1, null]
+["cls", "non-SE", "E_CommereShippingData", "lgbm", 73.7, 0.1, null]
+["cls", "non-SE", "Fitness_Club", "lgbm", 76.2, 0.1, null]
+["cls", "non-SE", "GiveMeSomeCredit", "lgbm", 81.8, 0.1, null]
+["cls", "non-SE", "in_vehicle_coupon_recommendation", "lgbm", 78.6, 0.1, null]
+["cls", "non-SE", "Marketing_Campaign", "lgbm", 87.0, 0.1, null]
+["cls", "non-SE", "polish_companies_bankruptcy", "lgbm", 94.2, 0.2, null]
+["cls", "non-SE", "SDSS17", "lgbm", 99.4, 0.3, null]
+["cls", "non-SE", "taiwanese_bankruptcy_prediction", "lgbm", 93.6, 0.3, null]
+["cls", "SE", "jm1", "lgbm", 70.4, 0.1, null]
+["cls", "SE", "kc1", "lgbm", 77.7, 0.1, null]
+["cls", "SE", "kc2", "lgbm", 78.4, 0.0, null]
+["cls", "SE", "pc3", "lgbm", 80.4, 0.1, null]
+["cls", "SE", "pc4", "lgbm", 93.2, 0.1, null]
+planned xomo_flight lgbm 0.2
+planned xomo_ground lgbm 0.2
+planned xomo_osp lgbm 0.2
+planned xomo_osp2 lgbm 0.2
+["reg", "SE", "china_effort", "lgbm", 19.1, 0.0, null]
+["reg", "SE", "usp05_effort", "lgbm", 4.8, 0.0, null]
+["reg", "SE", "xz_enwik8_tar", "lgbm", 81.7, 0.1, null]
+["reg", "SE", "lrzip_enwik8_tar", "lgbm", -4.2, 0.0, null]
+["cls", "non-SE", "banknote-authentication", "lgbm", 100.0, 0.1, null]
+["cls", "non-SE", "jungle_chess_2pcs_raw_endgame_complete", "lgbm", 96.0, 0.3, null]
+["cls", "non-SE", "kr.vs.kp", "lgbm", 100.0, 0.1, null]
+["cls", "non-SE", "mushroom", "lgbm", 100.0, 0.1, null]
+["cls", "non-SE", "optdigits", "lgbm", 99.9, 0.8, null]
+["cls", "non-SE", "page.blocks", "lgbm", 99.2, 0.4, null]
+["cls", "non-SE", "satimage", "lgbm", 99.0, 0.6, null]
+["cls", "non-SE", "segment", "lgbm", 99.9, 0.5, null]
+["cls", "non-SE", "steel-plates-fault", "lgbm", 95.7, 0.6, null]
+["cls", "non-SE", "texture", "lgbm", 100.0, 1.1, null]
+["reg", "non-SE", "airfoil_self_noise", "lgbm", 72.6, 0.1, null]
+["reg", "non-SE", "forest_fires", "lgbm", -23.7, 0.0, null]
+["reg", "non-SE", "grid_stability", "lgbm", 77.6, 0.1, null]
+["reg", "non-SE", "wave_energy", "lgbm", 70.6, 0.2, null]
+["reg", "non-SE", "fifa", "lgbm", 56.1, 0.1, null]
+["reg", "non-SE", "space_ga", "lgbm", 48.0, 0.1, null]
+["reg", "non-SE", "Food_Delivery_Time", "lgbm", 19.2, 0.1, null]
+planned BankChurners lgbm 0.3
+planned Loan lgbm 0.2
+planned home_data_for_ml_course lgbm 0.3
+planned re_21 tabicl 10.5
+planned re_22 tabicl 5.5
+planned re_23 tabicl 7.3
+planned re_25 tabicl 5.9
+planned re_31 tabicl 6.0
+planned re_32 tabicl 7.4
+planned re_34 tabicl 7.8
+planned re_35 tabicl 8.8
+planned re_36 tabicl 7.8
+planned re_41 tabicl 8.8
+planned re_42 tabicl 8.4
+planned re_91 tabicl 9.6
+planned dtlz1 tabicl 14.6
+planned dtlz2 tabicl 13.7
+planned dtlz7 tabicl 13.4
+planned wfg4 tabicl 13.6
+planned wfg5 tabicl 13.6
+planned wfg6 tabicl 13.6
+planned wfg7 tabicl 14.0
+planned wfg8 tabicl 13.5
+planned xz_uiq2_16_bin tabicl 18.7
+planned lrzip_deepfield_tar tabicl 10.3
+planned lrzip_uiq2_16_bin tabicl 10.2
+planned z3_QF_AUFBV_891_sql tabicl 10.6
+planned video_transcoding tabicl 12.5
+["reg", "SE", "jump3r_dual_channel_wav", "tabicl", 67.8, 6.4, null]
+["reg", "SE", "jump3r_speech_wav", "tabicl", 74.2, 6.3, null]
+["reg", "SE", "kanzi_artificl", "tabicl", 87.1, 8.1, null]
+["reg", "SE", "batik_cubus", "tabicl", 87.8, 3.4, null]
+["reg", "SE", "batik_strawberry", "tabicl", 86.8, 2.9, null]
+["reg", "SE", "h2_tpcc_2", "tabicl", 71.0, 3.5, null]
+["reg", "SE", "sgemm_gpu", "tabicl", 94.0, 12.2, null]
+["reg", "non-SE", "Moneyball", "tabicl", 77.1, 1.9, null]
+["reg", "non-SE", "auction_verification", "tabicl", 94.0, 2.6, null]
+["reg", "non-SE", "energy_efficiency", "tabicl", 96.7, 1.0, null]
+["reg", "non-SE", "physiochemical_protein", "tabicl", 54.7, 10.9, null]
+["reg", "non-SE", "superconductivity", "tabicl", 78.4, 64.3, null]
+["reg", "non-SE", "naval_propulsion_plant", "tabicl", 99.5, 11.9, null]
+["reg", "non-SE", "QSAR_fish_toxicity", "tabicl", 45.9, 1.1, null]
+["reg", "non-SE", "sarcos", "tabicl", 89.1, 16.5, null]
+["reg", "non-SE", "diamonds", "tabicl", 90.5, 12.8, null]
+["reg", "non-SE", "cps88wages", "tabicl", 26.9, 10.3, null]
+["reg", "non-SE", "socmob", "tabicl", 77.4, 1.4, null]
+["reg", "non-SE", "kings_county", "tabicl", 72.9, 14.9, null]
+["reg", "non-SE", "fps_benchmark", "tabicl", 98.4, 25.0, null]
+["reg", "non-SE", "health_insurance", "tabicl", 35.7, 13.6, null]
+["reg", "non-SE", "cars", "tabicl", 81.7, 1.5, null]
+["reg", "non-SE", "Another_Dataset_on_used_Fiat_500", "tabicl", 68.0, 2.3, null]
+["reg", "non-SE", "healthcare_insurance_expenses", "tabicl", 73.3, 1.7, null]
+["cls", "SE", "mozilla4", "tabicl", 97.0, 10.1, null]
+["cls", "SE", "mc2", "tabicl", 73.9, 0.8, null]
+["cls", "SE", "mc1", "tabicl", 96.8, 28.0, null]
+["cls", "SE", "ar1", "tabicl", 65.7, 0.5, null]
+["cls", "SE", "ar4", "tabicl", 78.4, 0.5, null]
+["cls", "SE", "ar6", "tabicl", 75.7, 0.5, null]
+["cls", "SE", "kc3", "tabicl", 83.1, 1.6, null]
+["cls", "SE", "pc2", "tabicl", 79.3, 16.6, null]
+["cls", "SE", "mw1", "tabicl", 78.6, 1.4, null]
+["cls", "SE", "datatrieve", "tabicl", 69.8, 0.3, null]
+["cls", "non-SE", "Bank_Customer_Churn", "tabicl", 87.5, 12.0, null]
+["cls", "non-SE", "coil2000_insurance_policies", "tabicl", 78.3, 120.0, null]
+["cls", "non-SE", "credit_card_clients_default", "tabicl", 77.9, 14.9, null]
+["cls", "non-SE", "customer_satisfaction_in_airline", "tabicl", 98.8, 14.2, null]
+["cls", "non-SE", "E_CommereShippingData", "tabicl", 73.9, 11.0, null]
+["cls", "non-SE", "Fitness_Club", "tabicl", 82.0, 1.8, null]
+["cls", "non-SE", "GiveMeSomeCredit", "tabicl", 85.2, 10.8, null]
+["cls", "non-SE", "in_vehicle_coupon_recommendation", "tabicl", 81.7, 14.5, null]
+["cls", "non-SE", "Marketing_Campaign", "tabicl", 90.3, 4.5, null]
+["cls", "non-SE", "polish_companies_bankruptcy", "tabicl", 95.1, 22.5, null]
+["cls", "non-SE", "SDSS17", "tabicl", 99.5, 11.3, null]
+["cls", "non-SE", "taiwanese_bankruptcy_prediction", "tabicl", 93.8, 73.5, null]
+["cls", "SE", "jm1", "tabicl", 75.3, 14.1, null]
+["cls", "SE", "kc1", "tabicl", 84.9, 4.3, null]
+["cls", "SE", "kc2", "tabicl", 84.5, 1.2, null]
+["cls", "SE", "pc3", "tabicl", 84.3, 4.4, null]
+["cls", "SE", "pc4", "tabicl", 95.2, 4.1, null]
+planned xomo_flight tabicl 15.1
+planned xomo_ground tabicl 15.7
+planned xomo_osp tabicl 15.8
+planned xomo_osp2 tabicl 14.6
+["reg", "SE", "china_effort", "tabicl", 31.9, 0.7, null]
+["reg", "SE", "usp05_effort", "tabicl", 27.8, 0.5, null]
+["reg", "SE", "xz_enwik8_tar", "tabicl", 91.6, 5.3, null]
+["reg", "SE", "lrzip_enwik8_tar", "tabicl", -0.1, 0.4, null]
+["cls", "non-SE", "banknote-authentication", "tabicl", 100.0, 1.6, null]
+["cls", "non-SE", "jungle_chess_2pcs_raw_endgame_complete", "tabicl", 97.3, 9.8, null]
+["cls", "non-SE", "kr.vs.kp", "tabicl", 100.0, 7.5, null]
+["cls", "non-SE", "mushroom", "tabicl", 100.0, 13.5, null]
+["cls", "non-SE", "optdigits", "tabicl", 100.0, 22.0, null]
+["cls", "non-SE", "page.blocks", "tabicl", 99.4, 7.0, null]
+["cls", "non-SE", "satimage", "tabicl", 99.4, 14.0, null]
+["cls", "non-SE", "segment", "tabicl", 100.0, 3.9, null]
+["cls", "non-SE", "steel-plates-fault", "tabicl", 97.0, 4.2, null]
+["cls", "non-SE", "texture", "tabicl", 100.0, 20.9, null]
+["reg", "non-SE", "airfoil_self_noise", "tabicl", 85.2, 1.7, null]
+["reg", "non-SE", "forest_fires", "tabicl", -9.2, 0.8, null]
+["reg", "non-SE", "grid_stability", "tabicl", 90.6, 11.5, null]
+["reg", "non-SE", "wave_energy", "tabicl", 95.0, 23.9, null]
+["reg", "non-SE", "fifa", "tabicl", 59.1, 15.8, null]
+["reg", "non-SE", "space_ga", "tabicl", 56.9, 3.6, null]
+["reg", "non-SE", "Food_Delivery_Time", "tabicl", 19.1, 10.6, null]
+planned BankChurners tabicl 13.3
+planned Loan tabicl 17.8
+planned home_data_for_ml_course tabicl 34.1
+["opt", "non-SE", "re_21", "ENUF", 61.472674096068, 0.08259916305541992, 4.0]
+["opt", "non-SE", "re_21", "tabicl", 56.99340040402508, 10.468131065368652, 4.0]
+["opt", "non-SE", "re_21", "lgbm", 58.00188801964862, 0.9681236743927002, 4.0]
+["opt", "non-SE", "re_22", "ENUF", 80.87183595265253, 0.04556107521057129, 3.0]
+["opt", "non-SE", "re_22", "tabicl", 85.3135327144403, 5.459527015686035, 3.0]
+["opt", "non-SE", "re_22", "lgbm", 91.7902540602989, 0.06154370307922363, 3.0]
+["opt", "non-SE", "re_23", "ENUF", 53.03451801107354, 0.1043398380279541, 4.0]
+["opt", "non-SE", "re_23", "tabicl", 46.54305167524884, 7.342135190963745, 4.0]
+["opt", "non-SE", "re_23", "lgbm", 74.61760018175094, 0.06651616096496582, 4.0]
+["opt", "non-SE", "re_25", "ENUF", 83.15463518717713, 0.052857160568237305, 3.0]
+["opt", "non-SE", "re_25", "tabicl", 86.30872909407796, 5.902094841003418, 3.0]
+["opt", "non-SE", "re_25", "lgbm", 83.18054194291015, 0.061870574951171875, 3.0]
+["opt", "non-SE", "re_31", "ENUF", 89.16158280743684, 0.028165578842163086, 3.0]
+["opt", "non-SE", "re_31", "tabicl", 91.73140364303472, 6.0150086879730225, 3.0]
+["opt", "non-SE", "re_31", "lgbm", 89.78751313164024, 0.061260223388671875, 3.0]
+["opt", "non-SE", "re_32", "ENUF", 82.72056170735875, 0.03155803680419922, 3.999]
+["opt", "non-SE", "re_32", "tabicl", 82.09252708515447, 7.372793912887573, 4.0]
+["opt", "non-SE", "re_32", "lgbm", 85.12369520407022, 0.06593036651611328, 4.0]
+["opt", "non-SE", "re_34", "ENUF", 59.58599981946835, 0.027436256408691406, 5.0]
+["opt", "non-SE", "re_34", "tabicl", 60.65358339988224, 7.816165447235107, 5.0]
+["opt", "non-SE", "re_34", "lgbm", 56.932794295201575, 0.07108116149902344, 5.0]
+["opt", "non-SE", "re_35", "ENUF", 79.26633475931801, 0.0359804630279541, 5.0]
+["opt", "non-SE", "re_35", "tabicl", 79.56733229982771, 8.8093581199646, 5.0]
+["opt", "non-SE", "re_35", "lgbm", 80.7094195167771, 0.08011698722839355, 5.0]
+["opt", "non-SE", "re_36", "ENUF", 56.755068998470705, 0.02801966667175293, 4.0]
+["opt", "non-SE", "re_36", "tabicl", 53.89621766345618, 7.84153151512146, 4.0]
+["opt", "non-SE", "re_36", "lgbm", 55.63967035292753, 0.06572723388671875, 4.0]
+["opt", "non-SE", "re_41", "ENUF", 43.41500418331956, 0.034948110580444336, 5.0]
+["opt", "non-SE", "re_41", "tabicl", 49.54332825581469, 8.8431236743927, 5.0]
+["opt", "non-SE", "re_41", "lgbm", 44.49187065743123, 0.08023810386657715, 5.0]
+["opt", "non-SE", "re_42", "ENUF", 66.05568414862502, 0.03228616714477539, 5.0]
+["opt", "non-SE", "re_42", "tabicl", 61.73644540112572, 8.401941776275635, 5.0]
+["opt", "non-SE", "re_42", "lgbm", 59.28963662390373, 0.07600188255310059, 5.0]
+["opt", "non-SE", "re_91", "ENUF", 44.568421184037646, 0.03627276420593262, 5.0]
+["opt", "non-SE", "re_91", "tabicl", 45.72786161094297, 9.609229564666748, 5.0]
+["opt", "non-SE", "re_91", "lgbm", 46.975309211295595, 0.08167123794555664, 5.0]
+["opt", "non-SE", "dtlz1", "ENUF", 5.410242172347478, 0.07818984985351562, 7.0]
+["opt", "non-SE", "dtlz1", "tabicl", 3.527570432869088, 14.559299945831299, 7.0]
+["opt", "non-SE", "dtlz1", "lgbm", 4.554548704848745, 0.1413590908050537, 7.0]
+["opt", "non-SE", "dtlz2", "ENUF", 13.457680623896138, 0.07661271095275879, 7.0]
+["opt", "non-SE", "dtlz2", "tabicl", 8.824705159586834, 13.73642110824585, 7.0]
+["opt", "non-SE", "dtlz2", "lgbm", 9.902700148194366, 0.14029479026794434, 7.0]
+["opt", "non-SE", "dtlz7", "ENUF", 28.661063171316094, 0.07078814506530762, 7.0]
+["opt", "non-SE", "dtlz7", "tabicl", 30.653355573085395, 13.431264638900757, 7.0]
+["opt", "non-SE", "dtlz7", "lgbm", 28.329167259655765, 0.13959789276123047, 7.0]
+["opt", "non-SE", "wfg4", "ENUF", 9.633727498530273, 0.07225918769836426, 7.0]
+["opt", "non-SE", "wfg4", "tabicl", 5.3305131399472145, 13.585437536239624, 7.0]
+["opt", "non-SE", "wfg4", "lgbm", 8.13526548994281, 0.14037775993347168, 7.0]
+["opt", "non-SE", "wfg5", "ENUF", 4.313924267809998, 0.07183384895324707, 7.0]
+["opt", "non-SE", "wfg5", "tabicl", 3.8153856643796673, 13.563342809677124, 7.0]
+["opt", "non-SE", "wfg5", "lgbm", 5.468542210266808, 0.13953471183776855, 7.0]
+["opt", "non-SE", "wfg6", "ENUF", 4.824870648708568, 0.07110881805419922, 7.0]
+["opt", "non-SE", "wfg6", "tabicl", 1.8876826547273893, 13.647541522979736, 7.0]
+["opt", "non-SE", "wfg6", "lgbm", 4.5518400766670535, 0.13982295989990234, 7.0]
+["opt", "non-SE", "wfg7", "ENUF", 36.4095707021642, 0.0709528923034668, 7.0]
+["opt", "non-SE", "wfg7", "tabicl", 36.534518034887796, 14.03053092956543, 7.0]
+["opt", "non-SE", "wfg7", "lgbm", 37.141773448761775, 0.1386265754699707, 7.0]
+["opt", "non-SE", "wfg8", "ENUF", 23.185688071177488, 0.0714116096496582, 7.0]
+["opt", "non-SE", "wfg8", "tabicl", 22.40987952332681, 13.468168497085571, 7.0]
+["opt", "non-SE", "wfg8", "lgbm", 24.534497356173105, 0.1401500701904297, 7.0]
+["opt", "SE", "xz_uiq2_16_bin", "ENUF", 86.62338061691747, 0.08081316947937012, 7.793]
+["opt", "SE", "xz_uiq2_16_bin", "tabicl", 63.65521511265826, 18.734801530838013, 8.841]
+["opt", "SE", "xz_uiq2_16_bin", "lgbm", 88.31971570293409, 0.10447120666503906, 8.135]
+["opt", "SE", "lrzip_deepfield_tar", "ENUF", 2.806637237609118, 0.02318739891052246, 3.972774869109948]
+["opt", "SE", "lrzip_deepfield_tar", "tabicl", 18.585181631200594, 10.32861614227295, 3.9643979057591623]
+["opt", "SE", "lrzip_deepfield_tar", "lgbm", 6.146518217347019, 0.06458020210266113, 4.049214659685864]
+["opt", "SE", "lrzip_uiq2_16_bin", "ENUF", -18.801346966012122, 0.01987481117248535, 4.002094240837696]
+["opt", "SE", "lrzip_uiq2_16_bin", "tabicl", -4.878127012375097, 10.207835674285889, 4.008376963350785]
+["opt", "SE", "lrzip_uiq2_16_bin", "lgbm", -7.760519577876094, 0.06469082832336426, 3.9581151832460733]
+["opt", "SE", "z3_QF_AUFBV_891_sql", "ENUF", 82.19671747266185, 0.030823230743408203, 4.578]
+["opt", "SE", "z3_QF_AUFBV_891_sql", "tabicl", 74.45781492596385, 10.572867155075073, 4.591]
+["opt", "SE", "z3_QF_AUFBV_891_sql", "lgbm", 77.38059652157294, 0.06791090965270996, 4.626]
+["opt", "SE", "video_transcoding", "ENUF", 36.97804788089947, 0.1797347068786621, 6.0]
+["opt", "SE", "video_transcoding", "tabicl", 36.07667630901472, 12.513545274734497, 5.921]
+["opt", "SE", "video_transcoding", "lgbm", 35.151374971700555, 0.13095736503601074, 5.987]
+["opt", "SE", "xomo_flight", "ENUF", 41.91662544901162, 0.2182934284210205, 8.0]
+["opt", "SE", "xomo_flight", "tabicl", 44.19656161839975, 15.13175082206726, 8.0]
+["opt", "SE", "xomo_flight", "lgbm", 45.19303433816919, 0.15789294242858887, 8.0]
+["opt", "SE", "xomo_ground", "ENUF", 42.28977583368498, 0.13349151611328125, 8.0]
+["opt", "SE", "xomo_ground", "tabicl", 37.27059223960407, 15.653041362762451, 8.0]
+["opt", "SE", "xomo_ground", "lgbm", 38.579436342361234, 0.15806841850280762, 8.0]
+["opt", "SE", "xomo_osp", "ENUF", 36.29922721625872, 0.10856819152832031, 8.0]
+["opt", "SE", "xomo_osp", "tabicl", 36.00721496699769, 15.839135885238647, 8.0]
+["opt", "SE", "xomo_osp", "lgbm", 35.81302604985621, 0.1563553810119629, 8.0]
+["opt", "SE", "xomo_osp2", "ENUF", 37.25613404385408, 0.0995631217956543, 8.0]
+["opt", "SE", "xomo_osp2", "tabicl", 34.2066393874757, 14.594122171401978, 8.0]
+["opt", "SE", "xomo_osp2", "lgbm", 36.30172950574179, 0.157606840133667, 8.0]
+["opt", "non-SE", "BankChurners", "ENUF", 12.70633701367433, 0.19603562355041504, 7.0]
+["opt", "non-SE", "BankChurners", "tabicl", 18.526394753178288, 13.29715371131897, 7.0]
+["opt", "non-SE", "BankChurners", "lgbm", 12.76815705863741, 0.26690673828125, 7.0]
+["opt", "non-SE", "Loan", "ENUF", 19.884489776898995, 0.1761627197265625, 11.0]
+["opt", "non-SE", "Loan", "tabicl", 17.31041606024008, 17.81989884376526, 11.0]
+["opt", "non-SE", "Loan", "lgbm", 16.92122662217443, 0.19729065895080566, 11.0]
+["opt", "non-SE", "home_data_for_ml_course", "ENUF", 13.925507272063506, 0.28414463996887207, 25.998]
+["opt", "non-SE", "home_data_for_ml_course", "tabicl", 18.770437624607922, 34.14294767379761, 25.992]
+["opt", "non-SE", "home_data_for_ml_course", "lgbm", 10.344053805980534, 0.32302236557006836, 25.997]

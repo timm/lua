@@ -9,7 +9,9 @@ USAGE: python3 -B tex.py paper.tex     (rewrites paper.tex)
 In the paper, '%< file.py name1 name2' starts a listing and '%>' ends
 it. All between is replaced. Complains if a listing uses a name that no
 listing defines, or sets a name that it never uses. Lines such as
-'mean(xs)  # what it does' tell of helpers whose code is not shown."""
+'mean(xs)  # what it does' tell of helpers whose code is not shown.
+In 'code' listings (not 'codefull'), a call to a function shown in some
+other 'code' listing gets a comment '# see line N'."""
 import ast, builtins, keyword, os, re, sys
 
 HERE  = os.path.dirname(os.path.abspath(__file__)) + "/"
@@ -18,6 +20,7 @@ LIST  = (r"^%< ([^\n]*)\n(?:\\par[^\n]*\n)?"
          r"\\begin\{(\w+)\}.*?^%>")
 HIDE  = r"^(\w+)(?:\((.*?)\)| += \S+)? +# "    # a helper, told but not shown
 BOX   = "\\par\\noindent\\begin{minipage}{\\linewidth}\n" # unbroken
+WIDE  = 77                                       # most characters per line
 WORDS = r"\b(" + "|".join(keyword.kwlist) + r")\b"
 
 # name -> (syntax tree, lines of code), for the top level of a file.
@@ -34,6 +37,41 @@ def tex(line):
   code, hash, note = line.partition("#")
   code = re.sub(r"([{}])", r"\\\1", code)
   return re.sub(WORDS, r"\\kw{\1}", code) + hash + note
+
+# {line: {name}}: where to note the calls from n to other functions in
+# `on`. If the call's line is full, try later lines of its statement;
+# failing that, use the first line of n.
+def sees(n, lines, on):
+  out, last = {}, {}
+  for s in ast.walk(n):
+    if isinstance(s, ast.stmt) and not hasattr(s, "body"):
+      for x in ast.walk(s):
+        if isinstance(x, ast.Call): last[x] = s.end_lineno
+  for x in ast.walk(n):
+    if isinstance(x, ast.Call) and getattr(x.func, "id", n.name) != n.name \
+       and x.func.id in on:
+      at   = x.lineno - n.lineno
+      room = lambda i: len(lines[i].rstrip() + see(out.get(i, set())
+                           | {x.func.id}, lambda _: "999")) <= WIDE
+      at   = next((i for i in range(at, last.get(x, x.lineno)-n.lineno+1)
+                   if room(i)), 0)
+      out.setdefault(at, set()).add(x.func.id)
+  return out
+
+# The comment that points to some functions.
+def see(ks, ref=lambda k: f"\\ref{{ln:{k}}}"):
+  return f" # see line{'s' * (len(ks) > 1)} " + ", ".join(map(ref, sorted(ks)))
+
+# Lines of function n as LaTeX, labelled, with pointers to other functions.
+def linked(n, lines, on):
+  if n.name not in on: return [tex(s) for s in lines]
+  at  = sees(n, lines, on)
+  out = [tex(s.rstrip()) for s in lines]
+  out[0] += f"\\label{{ln:{n.name}}}"
+  for i,ks in at.items():
+    out[i] += see(ks) if i else \
+              "  # " + ", ".join(f"{k}: see line \\ref{{ln:{k}}}" for k in ks)
+  return out
 
 # Names set, and names used, by some code.
 def names(tree):
@@ -54,10 +92,12 @@ def heads(n):
 
 if __name__ == "__main__":
   paper = open(sys.argv[1]).read(); shown, bad = {}, 0
+  on = {k for m in re.finditer(LIST, paper, flags=re.S | re.M)
+          if m[2] == "code" for k in m[1].split()[1:]}
   def listing(m):
     file, *todo = m[1].split(); all = parts(file)
     shown.update({k: all[k][0] for k in todo})
-    code = "\n".join(tex(s) for k in todo for s in all[k][1])
+    code = "\n".join(s for k in todo for s in linked(*all[k], on))
     ns   = [all[k][0] for k in todo]
     return (f"%< {m[1]}\n{BOX}\\begin{{{m[2]}}}\n{code}\n"
             f"\\end{{{m[2]}}}\n\\src{{{file}}}{{{ns[0].lineno}--"

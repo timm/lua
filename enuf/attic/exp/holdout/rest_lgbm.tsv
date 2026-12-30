@@ -1,0 +1,2 @@
+task	kind	name	rows	inputs	goals_or_classes	source
+cls	non-SE	in_vehicle_coupon_recommendation	12684	24	2	openml:46937

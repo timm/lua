@@ -1,0 +1,6 @@
+2026-12-29 17:19  freeze committed (6f1c39e); holdout run started.
+2026-12-29 17:25  ENUF stopped on in_vehicle_coupon_recommendation: its missing
+  values were the text "nan", not "?". The table was fixed (old copy: .orig;
+  its hash in final/SHA256 is now out of date). enuf.py was not changed. ENUF
+  then ran on that table and all later ones (rest_enuf.tsv), and LightGBM was
+  rerun on that table; see run_list2.log, which overrides run_list.log.

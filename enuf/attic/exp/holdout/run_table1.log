@@ -1,0 +1,358 @@
+reg ~/gits/moot/optimize/systems/7z.csv 68640 Performance-
+reg ~/gits/moot/optimize/systems/BDBC.csv 2560 PERF-
+reg ~/gits/moot/optimize/systems/HSQLDB.csv 864 Performance-
+reg ~/gits/moot/optimize/systems/LLVM.csv 1024 PERF-
+reg ~/gits/moot/optimize/systems/PostgreSQL.csv 19008 Performance-
+reg ~/gits/moot/optimize/systems/dconvert.csv 6764 Time-
+reg ~/gits/moot/optimize/systems/deeparch.csv 4096 Aws-theano-
+reg ~/gits/moot/optimize/systems/exastencils.csv 86058 Performance-
+reg ~/gits/moot/optimize/systems/javagc.csv 166975 Performance-
+reg ~/gits/moot/optimize/systems/redis.csv 4400 PERF-
+reg ~/gits/moot/optimize/systems/storm.csv 1557 Throughput-
+reg ~/gits/moot/optimize/systems/x264.csv 53662 PSNR-
+["reg", "SE", "7z", "ENUF", 95.92880019262807, 0.11967928409576416]
+["reg", "SE", "BDBC", "ENUF", 99.78882231215623, 0.023762989044189452]
+["reg", "SE", "HSQLDB", "ENUF", 98.36298109651939, 0.010036587715148926]
+["reg", "SE", "LLVM", "ENUF", 77.46755530492301, 0.00556485652923584]
+["reg", "SE", "PostgreSQL", "ENUF", 10.518184517315813, 0.042474102973937986]
+["reg", "SE", "dconvert", "ENUF", 90.4390996683333, 0.049140310287475585]
+["reg", "SE", "deeparch", "ENUF", 91.55707108486847, 0.022801518440246582]
+["reg", "SE", "exastencils", "ENUF", 82.16501454667036, 0.07234735488891601]
+["reg", "SE", "javagc", "ENUF", 83.3626301069273, 0.2683794736862183]
+["reg", "SE", "redis", "ENUF", 0.6206222154845942, 0.0509528636932373]
+["reg", "SE", "storm", "ENUF", 92.80883371173115, 0.01247422695159912]
+["reg", "SE", "x264", "ENUF", 83.7748167149665, 0.12283859252929688]
+["reg", "SE", "7z", "lgbm", 98.0, 0.2, null]
+["reg", "SE", "BDBC", "lgbm", 99.8, 0.1, null]
+["reg", "SE", "HSQLDB", "lgbm", 97.6, 0.0, null]
+["reg", "SE", "LLVM", "lgbm", 81.5, 0.0, null]
+["reg", "SE", "PostgreSQL", "lgbm", 11.6, 0.1, null]
+["reg", "SE", "dconvert", "lgbm", 90.8, 0.1, null]
+["reg", "SE", "deeparch", "lgbm", 91.3, 0.1, null]
+["reg", "SE", "exastencils", "lgbm", 88.6, 0.1, null]
+["reg", "SE", "javagc", "lgbm", 81.7, 0.1, null]
+["reg", "SE", "redis", "lgbm", 9.3, 0.1, null]
+["reg", "SE", "storm", "lgbm", 94.3, 0.1, null]
+["reg", "SE", "x264", "lgbm", 88.8, 0.1, null]
+planned ~/gits/moot/optimize/rl/A2C_Acrobot.csv lgbm 0.1
+planned ~/gits/moot/optimize/rl/A2C_CartPole.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/Apache_AllMeasurements.csv lgbm 0.1
+planned ~/gits/moot/optimize/systems/BDBC.csv lgbm 0.1
+planned ~/gits/moot/optimize/misc/Car_price_cleaned.csv lgbm 0.2
+planned ~/gits/moot/optimize/config/HSMGP_num.csv lgbm 0.1
+planned ~/gits/moot/optimize/systems/HSQLDB.csv lgbm 0.1
+planned ~/gits/moot/optimize/systems/LLVM.csv lgbm 0.1
+planned ~/gits/moot/optimize/health_data/Life_Expectancy_Data.csv lgbm 0.1
+planned ~/gits/moot/optimize/sales_data/Marketing_Analytics.csv lgbm 0.2
+planned ~/gits/moot/optimize/config/SQL_AllMeasurements.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-A.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-B.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-C.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-D.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-E.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-F.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-G.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-H.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-I.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-J.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-K.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-L.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-M.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-O.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-P.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-Q.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-R.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-S.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-T.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-U.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/SS-V.csv lgbm 0.1
+planned ~/gits/moot/optimize/binary_config/Scrum1k.csv lgbm 0.3
+planned ~/gits/moot/optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv lgbm 0.2
+planned ~/gits/moot/optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv lgbm 0.1
+planned ~/gits/moot/optimize/misc/Wine_quality.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/X264_AllMeasurements.csv lgbm 0.1
+planned ~/gits/moot/optimize/sales_data/accessories.csv lgbm 0.1
+planned ~/gits/moot/optimize/behavior_data/all_players.csv lgbm 0.3
+planned ~/gits/moot/optimize/misc/auto93.csv lgbm 0.1
+planned ~/gits/moot/optimize/process/coc1000.csv lgbm 0.1
+planned ~/gits/moot/optimize/test/dataset120.csv lgbm 0.1
+planned ~/gits/moot/optimize/test/dataset600.csv lgbm 0.1
+planned ~/gits/moot/optimize/systems/dconvert.csv lgbm 0.1
+planned ~/gits/moot/optimize/systems/deeparch.csv lgbm 0.1
+planned ~/gits/moot/optimize/sales_data/dress-up.csv lgbm 0.1
+planned ~/gits/moot/optimize/misc/multiLabel.csv lgbm 0.3
+planned ~/gits/moot/optimize/process/nasa93dem.csv lgbm 0.1
+planned ~/gits/moot/optimize/behavior_data/player_statistics_cleaned_final.csv lgbm 0.1
+planned ~/gits/moot/optimize/process/pom3d.csv lgbm 0.1
+planned ~/gits/moot/optimize/systems/redis.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/rs-6d-c3_obj1.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/rs-6d-c3_obj2.csv lgbm 0.1
+planned ~/gits/moot/optimize/sales_data/socks.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/sol-6d-c2-obj1.csv lgbm 0.1
+planned ~/gits/moot/optimize/systems/storm.csv lgbm 0.1
+planned ~/gits/moot/optimize/behavior_data/student_dropout.csv lgbm 0.2
+planned ~/gits/moot/optimize/sales_data/wallpaper.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/wc+rs-3d-c4-obj1.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/wc+sol-3d-c4-obj1.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/wc+wc-3d-c4-obj1.csv lgbm 0.1
+planned ~/gits/moot/optimize/config/wc-6d-c1-obj1.csv lgbm 0.1
+["reg", "SE", "7z", "tabicl", 99.2, 11.4, null]
+["reg", "SE", "BDBC", "tabicl", 99.8, 4.1, null]
+["reg", "SE", "HSQLDB", "tabicl", 98.7, 1.4, null]
+["reg", "SE", "LLVM", "tabicl", 83.8, 1.4, null]
+["reg", "SE", "PostgreSQL", "tabicl", 11.9, 10.3, null]
+["reg", "SE", "dconvert", "tabicl", 91.0, 10.6, null]
+["reg", "SE", "deeparch", "tabicl", 93.0, 5.3, null]
+["reg", "SE", "exastencils", "tabicl", 90.9, 11.0, null]
+["reg", "SE", "javagc", "tabicl", 86.1, 17.9, null]
+["reg", "SE", "redis", "tabicl", 29.6, 5.4, null]
+["reg", "SE", "storm", "tabicl", 96.8, 2.2, null]
+["reg", "SE", "x264", "tabicl", 19.7, 12.5, null]
+planned ~/gits/moot/optimize/rl/A2C_Acrobot.csv tabicl 9.7
+planned ~/gits/moot/optimize/rl/A2C_CartPole.csv tabicl 8.6
+planned ~/gits/moot/optimize/config/Apache_AllMeasurements.csv tabicl 8.5
+planned ~/gits/moot/optimize/systems/BDBC.csv tabicl 12.1
+planned ~/gits/moot/optimize/misc/Car_price_cleaned.csv tabicl 21.4
+planned ~/gits/moot/optimize/config/HSMGP_num.csv tabicl 10.7
+planned ~/gits/moot/optimize/systems/HSQLDB.csv tabicl 11.9
+planned ~/gits/moot/optimize/systems/LLVM.csv tabicl 9.8
+planned ~/gits/moot/optimize/health_data/Life_Expectancy_Data.csv tabicl 13.7
+planned ~/gits/moot/optimize/sales_data/Marketing_Analytics.csv tabicl 16.9
+planned ~/gits/moot/optimize/config/SQL_AllMeasurements.csv tabicl 17.6
+planned ~/gits/moot/optimize/config/SS-A.csv tabicl 5.6
+planned ~/gits/moot/optimize/config/SS-B.csv tabicl 5.6
+planned ~/gits/moot/optimize/config/SS-C.csv tabicl 5.6
+planned ~/gits/moot/optimize/config/SS-D.csv tabicl 5.4
+planned ~/gits/moot/optimize/config/SS-E.csv tabicl 5.6
+planned ~/gits/moot/optimize/config/SS-F.csv tabicl 5.5
+planned ~/gits/moot/optimize/config/SS-G.csv tabicl 5.5
+planned ~/gits/moot/optimize/config/SS-H.csv tabicl 7.5
+planned ~/gits/moot/optimize/config/SS-I.csv tabicl 8.0
+planned ~/gits/moot/optimize/config/SS-J.csv tabicl 8.4
+planned ~/gits/moot/optimize/config/SS-K.csv tabicl 8.4
+planned ~/gits/moot/optimize/config/SS-L.csv tabicl 9.8
+planned ~/gits/moot/optimize/config/SS-M.csv tabicl 11.8
+planned ~/gits/moot/optimize/config/SS-O.csv tabicl 9.9
+planned ~/gits/moot/optimize/config/SS-P.csv tabicl 9.9
+planned ~/gits/moot/optimize/config/SS-Q.csv tabicl 10.5
+planned ~/gits/moot/optimize/config/SS-R.csv tabicl 10.8
+planned ~/gits/moot/optimize/config/SS-S.csv tabicl 8.4
+planned ~/gits/moot/optimize/config/SS-T.csv tabicl 10.6
+planned ~/gits/moot/optimize/config/SS-U.csv tabicl 12.4
+planned ~/gits/moot/optimize/config/SS-V.csv tabicl 12.2
+planned ~/gits/moot/optimize/binary_config/Scrum1k.csv tabicl 11.1
+planned ~/gits/moot/optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv tabicl 17.3
+planned ~/gits/moot/optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv tabicl 13.4
+planned ~/gits/moot/optimize/misc/Wine_quality.csv tabicl 9.9
+planned ~/gits/moot/optimize/config/X264_AllMeasurements.csv tabicl 11.0
+planned ~/gits/moot/optimize/sales_data/accessories.csv tabicl 10.3
+planned ~/gits/moot/optimize/behavior_data/all_players.csv tabicl 23.4
+planned ~/gits/moot/optimize/misc/auto93.csv tabicl 7.5
+planned ~/gits/moot/optimize/process/coc1000.csv tabicl 13.6
+planned ~/gits/moot/optimize/test/dataset120.csv tabicl 9.5
+planned ~/gits/moot/optimize/test/dataset600.csv tabicl 9.5
+planned ~/gits/moot/optimize/systems/dconvert.csv tabicl 12.9
+planned ~/gits/moot/optimize/systems/deeparch.csv tabicl 10.6
+planned ~/gits/moot/optimize/sales_data/dress-up.csv tabicl 12.0
+planned ~/gits/moot/optimize/misc/multiLabel.csv tabicl 24.2
+planned ~/gits/moot/optimize/process/nasa93dem.csv tabicl 6.6
+planned ~/gits/moot/optimize/behavior_data/player_statistics_cleaned_final.csv tabicl 7.2
+planned ~/gits/moot/optimize/process/pom3d.csv tabicl 9.4
+planned ~/gits/moot/optimize/systems/redis.csv tabicl 9.5
+planned ~/gits/moot/optimize/config/rs-6d-c3_obj1.csv tabicl 8.4
+planned ~/gits/moot/optimize/config/rs-6d-c3_obj2.csv tabicl 8.4
+planned ~/gits/moot/optimize/sales_data/socks.csv tabicl 3.9
+planned ~/gits/moot/optimize/config/sol-6d-c2-obj1.csv tabicl 8.4
+planned ~/gits/moot/optimize/systems/storm.csv tabicl 10.7
+planned ~/gits/moot/optimize/behavior_data/student_dropout.csv tabicl 19.1
+planned ~/gits/moot/optimize/sales_data/wallpaper.csv tabicl 14.0
+planned ~/gits/moot/optimize/config/wc+rs-3d-c4-obj1.csv tabicl 5.6
+planned ~/gits/moot/optimize/config/wc+sol-3d-c4-obj1.csv tabicl 5.6
+planned ~/gits/moot/optimize/config/wc+wc-3d-c4-obj1.csv tabicl 5.5
+planned ~/gits/moot/optimize/config/wc-6d-c1-obj1.csv tabicl 8.4
+["opt", "non-SE", "A2C_Acrobot", "ENUF", -0.3771315718186524, 0.10337948799133301, 5.0]
+["opt", "non-SE", "A2C_Acrobot", "tabicl", 4.950727333429019, 9.712581396102905, 5.0]
+["opt", "non-SE", "A2C_Acrobot", "lgbm", 6.524770801533521, 0.0947120189666748, 5.0]
+["opt", "non-SE", "A2C_CartPole", "ENUF", 13.489526611772035, 0.10678958892822266, 5.0]
+["opt", "non-SE", "A2C_CartPole", "tabicl", 12.422923951653276, 8.609555721282959, 5.0]
+["opt", "non-SE", "A2C_CartPole", "lgbm", 13.57510953597597, 0.08161377906799316, 5.0]
+["opt", "SE", "Apache_AllMeasurements", "ENUF", 73.68764338501269, 0.043242692947387695, 3.6510416666666665]
+["opt", "SE", "Apache_AllMeasurements", "tabicl", 66.13066296881279, 8.52104663848877, 3.652083333333333]
+["opt", "SE", "Apache_AllMeasurements", "lgbm", 72.39930380667715, 0.06251239776611328, 3.6885416666666666]
+["opt", "SE", "BDBC", "ENUF", 79.12726110004675, 0.041100263595581055, 5.501]
+["opt", "SE", "BDBC", "tabicl", 88.02139393409962, 12.054989337921143, 5.458]
+["opt", "SE", "BDBC", "lgbm", 75.47792194984129, 0.07527923583984375, 5.567]
+["opt", "non-SE", "Car_price_cleaned", "ENUF", 22.000312327528235, 0.25748515129089355, 13.0]
+["opt", "non-SE", "Car_price_cleaned", "tabicl", 24.68402253179335, 21.425731420516968, 12.97]
+["opt", "non-SE", "Car_price_cleaned", "lgbm", 23.942488004711826, 0.22740912437438965, 12.986]
+["opt", "SE", "HSMGP_num", "ENUF", 70.47327324863998, 0.06860184669494629, 4.547]
+["opt", "SE", "HSMGP_num", "tabicl", 75.26278507577506, 10.725966930389404, 4.594]
+["opt", "SE", "HSMGP_num", "lgbm", 64.75892556755086, 0.08187389373779297, 4.676]
+["opt", "SE", "HSQLDB", "ENUF", 89.15840092738254, 0.027431249618530273, 5.537]
+["opt", "SE", "HSQLDB", "tabicl", 88.54478486190276, 11.899693250656128, 5.508]
+["opt", "SE", "HSQLDB", "lgbm", 83.95086254009657, 0.07755303382873535, 5.545]
+["opt", "SE", "LLVM", "ENUF", 75.21996127890405, 0.02335500717163086, 4.359]
+["opt", "SE", "LLVM", "tabicl", 82.2450476146668, 9.808777093887329, 4.269]
+["opt", "SE", "LLVM", "lgbm", 80.91980805024949, 0.06506896018981934, 4.32]
+["opt", "non-SE", "Life_Expectancy_Data", "ENUF", 74.27024293401087, 0.12554645538330078, 7.0]
+["opt", "non-SE", "Life_Expectancy_Data", "tabicl", 76.5544341222156, 13.663023233413696, 7.0]
+["opt", "non-SE", "Life_Expectancy_Data", "lgbm", 71.08472167028292, 0.13995599746704102, 7.0]
+["opt", "non-SE", "Marketing_Analytics", "ENUF", 23.597952889404393, 0.12209320068359375, 11.0]
+["opt", "non-SE", "Marketing_Analytics", "tabicl", 20.278443147311958, 16.93062114715576, 10.991]
+["opt", "non-SE", "Marketing_Analytics", "lgbm", 18.90103739552106, 0.19454169273376465, 10.992]
+["opt", "SE", "SQL_AllMeasurements", "ENUF", 5.066897691950625, 0.04948878288269043, 8.523]
+["opt", "SE", "SQL_AllMeasurements", "tabicl", 20.697234688952992, 17.647340774536133, 7.807]
+["opt", "SE", "SQL_AllMeasurements", "lgbm", 16.23024294479865, 0.11212301254272461, 7.044]
+["opt", "SE", "SS-A", "ENUF", 82.95689279015252, 0.031014204025268555, 2.7]
+["opt", "SE", "SS-A", "tabicl", 84.57230625907445, 5.563341856002808, 2.696]
+["opt", "SE", "SS-A", "lgbm", 81.29445896012459, 0.061364173889160156, 2.71]
+["opt", "SE", "SS-B", "ENUF", 87.79571885651585, 0.027016162872314453, 2.528]
+["opt", "SE", "SS-B", "tabicl", 85.4809138995393, 5.572906732559204, 2.596]
+["opt", "SE", "SS-B", "lgbm", 80.35987125594133, 0.06033968925476074, 2.857]
+["opt", "SE", "SS-C", "ENUF", 47.98301250956542, 0.020688295364379883, 2.702]
+["opt", "SE", "SS-C", "tabicl", 47.83351526183985, 5.556751728057861, 2.715]
+["opt", "SE", "SS-C", "lgbm", 49.36585943750378, 0.06108403205871582, 2.874]
+["opt", "SE", "SS-D", "ENUF", 46.19065438694332, 0.019093990325927734, 2.4744897959183674]
+["opt", "SE", "SS-D", "tabicl", 33.048984208225846, 5.445514440536499, 2.487755102040816]
+["opt", "SE", "SS-D", "lgbm", 45.22894674121892, 0.05960726737976074, 2.6683673469387754]
+["opt", "SE", "SS-E", "ENUF", 11.547983192898823, 0.024826765060424805, 2.632]
+["opt", "SE", "SS-E", "tabicl", 1.8549883434848122, 5.581812858581543, 2.656]
+["opt", "SE", "SS-E", "lgbm", 12.964098295240857, 0.06126880645751953, 2.726]
+["opt", "SE", "SS-F", "ENUF", 58.597978827850255, 0.020403385162353516, 2.466326530612245]
+["opt", "SE", "SS-F", "tabicl", 23.721374790594375, 5.453202724456787, 2.4785714285714286]
+["opt", "SE", "SS-F", "lgbm", 21.172652234276097, 0.06069636344909668, 2.6285714285714286]
+["opt", "SE", "SS-G", "ENUF", 45.223921156068876, 0.020532608032226562, 2.463265306122449]
+["opt", "SE", "SS-G", "tabicl", 20.692599547733412, 5.456625938415527, 2.479591836734694]
+["opt", "SE", "SS-G", "lgbm", 30.666564151928615, 0.05950284004211426, 2.679591836734694]
+["opt", "SE", "SS-H", "ENUF", 51.62280994752083, 0.019994020462036133, 2.929]
+["opt", "SE", "SS-H", "tabicl", 37.32454014131855, 7.523216724395752, 2.882]
+["opt", "SE", "SS-H", "lgbm", 49.81737178153789, 0.06543087959289551, 2.994]
+["opt", "SE", "SS-I", "ENUF", 77.2267203750828, 0.022243261337280273, 3.712]
+["opt", "SE", "SS-I", "tabicl", 81.87700190914397, 7.974071979522705, 3.843]
+["opt", "SE", "SS-I", "lgbm", 64.59004154698061, 0.0721900463104248, 4.169]
+["opt", "SE", "SS-J", "ENUF", 59.973732117762864, 0.07378411293029785, 4.192]
+["opt", "SE", "SS-J", "tabicl", 32.641663885216516, 8.394155740737915, 4.148]
+["opt", "SE", "SS-J", "lgbm", 67.46124384912618, 0.0773622989654541, 4.467]
+["opt", "SE", "SS-K", "ENUF", 29.617142968148446, 0.0482938289642334, 4.171]
+["opt", "SE", "SS-K", "tabicl", 31.007747034448485, 8.35213327407837, 4.116]
+["opt", "SE", "SS-K", "lgbm", 38.08926207784844, 0.07601809501647949, 4.229]
+["opt", "SE", "SS-L", "ENUF", 72.86097492850075, 0.05260801315307617, 4.313]
+["opt", "SE", "SS-L", "tabicl", 73.32642806489216, 9.829895734786987, 4.311]
+["opt", "SE", "SS-L", "lgbm", 73.00891776164708, 0.0989680290222168, 4.342]
+["opt", "SE", "SS-M", "ENUF", 89.51460196855069, 0.053595542907714844, 5.57]
+["opt", "SE", "SS-M", "tabicl", 87.42072570637447, 11.750539779663086, 5.521]
+["opt", "SE", "SS-M", "lgbm", 78.65954148293311, 0.0764007568359375, 5.521]
+["opt", "SE", "SS-O", "ENUF", 62.62932570853369, 0.029380083084106445, 4.532]
+["opt", "SE", "SS-O", "tabicl", 74.29500439026933, 9.900383949279785, 4.425]
+["opt", "SE", "SS-O", "lgbm", 50.55593623469675, 0.07634782791137695, 4.596]
+["opt", "SE", "SS-P", "ENUF", 62.33474542546457, 0.02567315101623535, 4.307]
+["opt", "SE", "SS-P", "tabicl", 54.07490563274129, 9.903243780136108, 4.164]
+["opt", "SE", "SS-P", "lgbm", 54.37277987392286, 0.06679105758666992, 4.201]
+["opt", "SE", "SS-Q", "ENUF", 81.54146256077925, 0.03401947021484375, 4.713]
+["opt", "SE", "SS-Q", "tabicl", 82.87262052132287, 10.518759489059448, 4.684]
+["opt", "SE", "SS-Q", "lgbm", 77.90919189552129, 0.08384990692138672, 4.809]
+["opt", "SE", "SS-R", "ENUF", 60.508740179602434, 0.04392504692077637, 4.729]
+["opt", "SE", "SS-R", "tabicl", 55.945478069175195, 10.835354566574097, 4.658]
+["opt", "SE", "SS-R", "lgbm", 60.72172746505286, 0.08190488815307617, 4.8]
+["opt", "SE", "SS-S", "ENUF", 39.213646826161266, 0.035651206970214844, 4.221]
+["opt", "SE", "SS-S", "tabicl", 51.847296554942965, 8.375831604003906, 4.146]
+["opt", "SE", "SS-S", "lgbm", 50.57081395907858, 0.07665348052978516, 4.266]
+["opt", "SE", "SS-T", "ENUF", 63.17552540806223, 0.03131461143493652, 4.661]
+["opt", "SE", "SS-T", "tabicl", 74.6478615587925, 10.556085109710693, 4.547]
+["opt", "SE", "SS-T", "lgbm", 54.37585437484846, 0.07820987701416016, 4.743]
+["opt", "SE", "SS-U", "ENUF", 68.85063525458769, 0.027956008911132812, 6.474]
+["opt", "SE", "SS-U", "tabicl", 62.03765431005301, 12.42678689956665, 6.348]
+["opt", "SE", "SS-U", "lgbm", 37.04661136780061, 0.08373689651489258, 6.415]
+["opt", "SE", "SS-V", "ENUF", 56.881278671601244, 0.03353285789489746, 5.717]
+["opt", "SE", "SS-V", "tabicl", 65.5834622796117, 12.159964323043823, 5.81]
+["opt", "SE", "SS-V", "lgbm", 51.32305274550921, 0.08010673522949219, 5.669]
+["opt", "SE", "Scrum1k", "ENUF", 24.89040893111677, 0.04791712760925293, 6.324]
+["opt", "SE", "Scrum1k", "tabicl", 42.51640934375215, 11.115443229675293, 6.426]
+["opt", "SE", "Scrum1k", "lgbm", 39.22471903488785, 0.2516751289367676, 6.386]
+["opt", "non-SE", "WA_Fn-UseC_-HR-Employee-Attrition", "ENUF", 32.360413098525996, 0.1521008014678955, 11.0]
+["opt", "non-SE", "WA_Fn-UseC_-HR-Employee-Attrition", "tabicl", 28.227202648297048, 17.34601879119873, 11.0]
+["opt", "non-SE", "WA_Fn-UseC_-HR-Employee-Attrition", "lgbm", 25.624835035086644, 0.1820530891418457, 11.0]
+["opt", "non-SE", "WA_Fn-UseC_-Telco-Customer-Churn", "ENUF", 86.46231411809315, 0.060184478759765625, 6.484]
+["opt", "non-SE", "WA_Fn-UseC_-Telco-Customer-Churn", "tabicl", 67.41791273673165, 13.419195413589478, 6.689]
+["opt", "non-SE", "WA_Fn-UseC_-Telco-Customer-Churn", "lgbm", 51.14354957730567, 0.08656883239746094, 6.641]
+["opt", "non-SE", "Wine_quality", "ENUF", 16.450221605719733, 0.08307719230651855, 5.0]
+["opt", "non-SE", "Wine_quality", "tabicl", 19.06260120014823, 9.939275741577148, 4.995]
+["opt", "non-SE", "Wine_quality", "lgbm", 16.871202695589453, 0.09470224380493164, 5.0]
+["opt", "SE", "X264_AllMeasurements", "ENUF", 91.74928388895438, 0.019865751266479492, 5.351]
+["opt", "SE", "X264_AllMeasurements", "tabicl", 91.9867386655462, 11.029553174972534, 5.158]
+["opt", "SE", "X264_AllMeasurements", "lgbm", 70.68707675437554, 0.07367348670959473, 5.302]
+["opt", "non-SE", "accessories", "ENUF", 0.1772132383222476, 0.03912472724914551, 3.66]
+["opt", "non-SE", "accessories", "tabicl", 6.158456135839845, 10.308021545410156, 4.977]
+["opt", "non-SE", "accessories", "lgbm", 5.561468854374381, 0.07786059379577637, 4.998]
+["opt", "non-SE", "all_players", "ENUF", 49.90290237334891, 0.19977068901062012, 19.0]
+["opt", "non-SE", "all_players", "tabicl", 56.26197143323233, 23.391159296035767, 19.0]
+["opt", "non-SE", "all_players", "lgbm", 52.05475881201785, 0.3046278953552246, 19.0]
+["opt", "non-SE", "auto93", "ENUF", 66.30899095860717, 0.023178815841674805, 3.202]
+["opt", "non-SE", "auto93", "tabicl", 65.25325337340477, 7.534390926361084, 3.212]
+["opt", "non-SE", "auto93", "lgbm", 54.394252227539376, 0.06383490562438965, 3.175]
+["opt", "SE", "coc1000", "ENUF", 10.496563364973758, 0.09246540069580078, 7.0]
+["opt", "SE", "coc1000", "tabicl", 9.656499131125745, 13.619385957717896, 7.0]
+["opt", "SE", "coc1000", "lgbm", 10.413738829494248, 0.14119720458984375, 7.0]
+["opt", "non-SE", "dataset120", "ENUF", 25.812251068105645, 0.07621169090270996, 5.0]
+["opt", "non-SE", "dataset120", "tabicl", 23.746879262400295, 9.538309097290039, 4.996]
+["opt", "non-SE", "dataset120", "lgbm", 21.42707362749648, 0.08980846405029297, 4.994]
+["opt", "non-SE", "dataset600", "ENUF", 21.753897664420744, 0.05145549774169922, 5.0]
+["opt", "non-SE", "dataset600", "tabicl", 17.156314065822716, 9.525403261184692, 4.995]
+["opt", "non-SE", "dataset600", "lgbm", 20.230964318826736, 0.08837103843688965, 5.0]
+["opt", "SE", "dconvert", "ENUF", 76.80317441748097, 0.02645707130432129, 5.55]
+["opt", "SE", "dconvert", "tabicl", 78.47511067242552, 12.858352184295654, 5.554]
+["opt", "SE", "dconvert", "lgbm", 72.2588864998073, 0.07793283462524414, 5.587]
+["opt", "SE", "deeparch", "ENUF", 55.24068083780309, 0.018944978713989258, 4.727]
+["opt", "SE", "deeparch", "tabicl", 67.8952934572842, 10.622920274734497, 4.674]
+["opt", "SE", "deeparch", "lgbm", 73.55431435399069, 0.06850314140319824, 4.683]
+["opt", "non-SE", "dress-up", "ENUF", 11.778505010891218, 0.06124138832092285, 6.547]
+["opt", "non-SE", "dress-up", "tabicl", 8.41029133764587, 11.97021484375, 6.947]
+["opt", "non-SE", "dress-up", "lgbm", 2.9170061100390416, 0.08567452430725098, 6.992]
+["opt", "non-SE", "multiLabel", "ENUF", 98.05504044115274, 0.14667916297912598, 16.0]
+["opt", "non-SE", "multiLabel", "tabicl", 94.63732648527917, 24.189038276672363, 15.993]
+["opt", "non-SE", "multiLabel", "lgbm", 94.1132052121189, 0.262876033782959, 16.0]
+["opt", "SE", "nasa93dem", "ENUF", 27.981208823085506, 0.03198671340942383, 6.333333333333333]
+["opt", "SE", "nasa93dem", "tabicl", 22.379920400947093, 6.6406073570251465, 6.640860215053763]
+["opt", "SE", "nasa93dem", "lgbm", 31.6100707871045, 0.06286931037902832, 6.432258064516129]
+["opt", "non-SE", "player_statistics_cleaned_final", "ENUF", 57.16342245036107, 0.06949877738952637, 9.0]
+["opt", "non-SE", "player_statistics_cleaned_final", "tabicl", 39.373391948537744, 7.198354482650757, 9.0]
+["opt", "non-SE", "player_statistics_cleaned_final", "lgbm", 52.40037391310801, 0.08967995643615723, 9.0]
+["opt", "SE", "pom3d", "ENUF", 15.51247750909806, 0.05621910095214844, 5.0]
+["opt", "SE", "pom3d", "tabicl", 16.131578814857374, 9.435189962387085, 5.0]
+["opt", "SE", "pom3d", "lgbm", 10.953469293375942, 0.08889198303222656, 5.0]
+["opt", "SE", "redis", "ENUF", -0.19044478583887073, 0.04284501075744629, 5.0]
+["opt", "SE", "redis", "tabicl", 1.9146314530791462, 9.450279951095581, 5.0]
+["opt", "SE", "redis", "lgbm", -2.145713396154566, 0.08904099464416504, 5.0]
+["opt", "SE", "rs-6d-c3_obj1", "ENUF", 47.98924858988128, 0.027655601501464844, 4.262]
+["opt", "SE", "rs-6d-c3_obj1", "tabicl", 57.97501556902474, 8.381335020065308, 4.184]
+["opt", "SE", "rs-6d-c3_obj1", "lgbm", 68.6053115694299, 0.07433485984802246, 4.257]
+["opt", "SE", "rs-6d-c3_obj2", "ENUF", 83.05117909212824, 0.030625343322753906, 4.169]
+["opt", "SE", "rs-6d-c3_obj2", "tabicl", 77.68802127050348, 8.433164596557617, 4.203]
+["opt", "SE", "rs-6d-c3_obj2", "lgbm", 81.68344081883531, 0.07366061210632324, 4.362]
+["opt", "non-SE", "socks", "ENUF", 77.01719699524254, 0.016847848892211914, 1.947]
+["opt", "non-SE", "socks", "tabicl", 96.69883245556139, 3.893580675125122, 1.979]
+["opt", "non-SE", "socks", "lgbm", 77.31330948826412, 0.13155698776245117, 1.973]
+["opt", "SE", "sol-6d-c2-obj1", "ENUF", 93.90450272738936, 0.026669740676879883, 4.156]
+["opt", "SE", "sol-6d-c2-obj1", "tabicl", 76.38949033947358, 8.448379278182983, 4.081]
+["opt", "SE", "sol-6d-c2-obj1", "lgbm", 97.21136479617218, 0.07359695434570312, 4.135]
+["opt", "SE", "storm", "ENUF", 65.50408902973291, 0.042623043060302734, 4.659]
+["opt", "SE", "storm", "tabicl", 38.08956421364442, 10.66911244392395, 4.315]
+["opt", "SE", "storm", "lgbm", 54.88956551096157, 0.09790921211242676, 4.718]
+["opt", "non-SE", "student_dropout", "ENUF", 34.75519125683061, 0.10712051391601562, 10.999]
+["opt", "non-SE", "student_dropout", "tabicl", 21.75154826958106, 19.146135807037354, 10.998]
+["opt", "non-SE", "student_dropout", "lgbm", 18.32331511839709, 0.16209030151367188, 11.0]
+["opt", "non-SE", "wallpaper", "ENUF", 35.58500367926235, 0.05117321014404297, 7.92]
+["opt", "non-SE", "wallpaper", "tabicl", 38.330398869948525, 14.036452770233154, 7.989]
+["opt", "non-SE", "wallpaper", "lgbm", 33.04428666344373, 0.09688210487365723, 7.996]
+["opt", "SE", "wc+rs-3d-c4-obj1", "ENUF", 74.18722598234346, 0.01828289031982422, 2.466326530612245]
+["opt", "SE", "wc+rs-3d-c4-obj1", "tabicl", 53.96802699203712, 5.5701210498809814, 2.4591836734693877]
+["opt", "SE", "wc+rs-3d-c4-obj1", "lgbm", 31.544169300515836, 0.060265541076660156, 2.5673469387755103]
+["opt", "SE", "wc+sol-3d-c4-obj1", "ENUF", 74.72677053362564, 0.020886898040771484, 2.466326530612245]
+["opt", "SE", "wc+sol-3d-c4-obj1", "tabicl", 50.74913918734032, 5.559415102005005, 2.454081632653061]
+["opt", "SE", "wc+sol-3d-c4-obj1", "lgbm", 27.746979272462095, 0.058884382247924805, 2.5642857142857145]
+["opt", "SE", "wc+wc-3d-c4-obj1", "ENUF", 71.01380235608036, 0.016737937927246094, 2.466326530612245]
+["opt", "SE", "wc+wc-3d-c4-obj1", "tabicl", 62.73985994060769, 5.548628807067871, 2.4591836734693877]
+["opt", "SE", "wc+wc-3d-c4-obj1", "lgbm", 35.3101963839274, 0.05869340896606445, 2.5714285714285716]
+["opt", "SE", "wc-6d-c1-obj1", "ENUF", 37.78934131447911, 0.031839847564697266, 4.179]
+["opt", "SE", "wc-6d-c1-obj1", "tabicl", 43.02798051827502, 8.40779447555542, 4.09]
+["opt", "SE", "wc-6d-c1-obj1", "lgbm", 42.16464407460635, 0.07534432411193848, 4.335]
