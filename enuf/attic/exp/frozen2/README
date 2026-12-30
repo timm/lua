@@ -1,0 +1,5 @@
+y.py as frozen Wed Dec 30 13:05:57 EST 2026, before it was scored on the 104 holdout problems.
+It is the second learner tried on them (the first: ../frozen/enuf.py).
+Yes/no test, fixed in advance: (1) per task, mean no more than 1 point below
+the frozen enuf.py; (2) in each of the 6 groups (SE, non-SE by task), rank
+against TabICL and LightGBM no worse than that of enuf.py.
