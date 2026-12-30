@@ -1,0 +1,700 @@
+regress	regression/echomonths.csv	frozen	26.439	0.0297	0.00
+regress	regression/echomonths.csv	y	25.836	0.0151	0.00
+regress	regression/lowbwt.csv	frozen	34.310	0.0099	0.00
+regress	regression/lowbwt.csv	y	34.280	0.0094	0.00
+optimize	optimize/systems/dconvert.csv	frozen	76.803	0.0128	5.55
+optimize	optimize/systems/dconvert.csv	y	76.803	0.0079	5.55
+classify	classify/heart.c.csv	frozen	90.689	0.0260	0.00
+classify	classify/heart.c.csv	y	88.673	0.0411	0.00
+classify	classify/heart.c.csv	y leaf10	89.485	0.0144	0.00
+classify	classify/heart.c.csv	y points only	90.559	0.0324	0.00
+classify	classify/se/defect/velocity-1.4.csv	frozen	78.530	0.0251	0.00
+classify	classify/se/defect/velocity-1.4.csv	y	81.351	0.0381	0.00
+classify	classify/se/defect/velocity-1.4.csv	y leaf10	79.482	0.0172	0.00
+classify	classify/se/defect/velocity-1.4.csv	y points only	79.981	0.0363	0.00
+regress	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	59.653	0.0149	0.00
+regress	optimize/config/wc+sol-3d-c4-obj1.csv	y	59.653	0.0122	0.00
+regress	optimize/config/SS-L.csv	frozen	85.866	0.0286	0.00
+regress	optimize/config/SS-L.csv	y	85.866	0.0392	0.00
+classify	classify/se/defect/jedit-4.3.csv	frozen	72.123	0.0274	0.00
+classify	classify/se/defect/jedit-4.3.csv	y	72.373	0.0426	0.00
+classify	classify/se/defect/jedit-4.3.csv	y leaf10	72.027	0.0249	0.00
+classify	classify/se/defect/jedit-4.3.csv	y points only	72.029	0.0310	0.00
+classify	classify/se/defect/lucene-2.4.csv	frozen	74.221	0.0350	0.00
+classify	classify/se/defect/lucene-2.4.csv	y	74.196	0.0723	0.00
+classify	classify/se/defect/lucene-2.4.csv	y leaf10	74.907	0.0270	0.00
+classify	classify/se/defect/lucene-2.4.csv	y points only	73.327	0.0627	0.00
+optimize	optimize/systems/redis.csv	frozen	-0.190	0.0127	5.00
+optimize	optimize/systems/redis.csv	y	-0.190	0.0111	5.00
+classify	classify/se/defect/tomcat.csv	frozen	81.097	0.0333	0.00
+classify	classify/se/defect/tomcat.csv	y	78.825	0.0872	0.00
+classify	classify/se/defect/tomcat.csv	y leaf10	78.774	0.0487	0.00
+classify	classify/se/defect/tomcat.csv	y points only	77.817	0.0781	0.00
+optimize	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	74.187	0.0103	2.47
+optimize	optimize/config/wc+rs-3d-c4-obj1.csv	y	74.187	0.0065	2.47
+optimize	optimize/config/SS-G.csv	frozen	45.224	0.0141	2.46
+optimize	optimize/config/SS-G.csv	y	45.224	0.0070	2.46
+regress	regression/hungarian.csv	frozen	48.483	0.0169	0.00
+regress	regression/hungarian.csv	y	47.441	0.0155	0.00
+optimize	optimize/systems/HSQLDB.csv	frozen	89.158	0.0140	5.54
+optimize	optimize/systems/HSQLDB.csv	y	89.158	0.0072	5.54
+classify	classify/se/defect/ivy-1.4.csv	frozen	67.403	0.0142	0.00
+classify	classify/se/defect/ivy-1.4.csv	y	69.387	0.0346	0.00
+classify	classify/se/defect/ivy-1.4.csv	y leaf10	67.083	0.0174	0.00
+classify	classify/se/defect/ivy-1.4.csv	y points only	71.693	0.0192	0.00
+classify	classify/se/defect/log4j-1.0.csv	frozen	82.009	0.0098	0.00
+classify	classify/se/defect/log4j-1.0.csv	y	79.767	0.0122	0.00
+classify	classify/se/defect/log4j-1.0.csv	y leaf10	80.797	0.0073	0.00
+classify	classify/se/defect/log4j-1.0.csv	y points only	80.448	0.0131	0.00
+classify	classify/se/issues/7/cocoon.csv	frozen	89.551	0.0217	0.00
+classify	classify/se/issues/7/cocoon.csv	y	88.026	0.0833	0.00
+classify	classify/se/issues/7/cocoon.csv	y leaf10	88.377	0.0443	0.00
+classify	classify/se/issues/7/cocoon.csv	y points only	86.897	0.0581	0.00
+optimize	optimize/config/rs-6d-c3_obj1.csv	frozen	47.989	0.0113	4.26
+optimize	optimize/config/rs-6d-c3_obj1.csv	y	47.989	0.0084	4.26
+regress	regression/autoprice.csv	frozen	58.115	0.0145	0.00
+regress	regression/autoprice.csv	y	58.515	0.0165	0.00
+classify	classify/se/defect/velocity-1.6.csv	frozen	75.003	0.0046	0.00
+classify	classify/se/defect/velocity-1.6.csv	y	75.063	0.0462	0.00
+classify	classify/se/defect/velocity-1.6.csv	y leaf10	75.496	0.0217	0.00
+classify	classify/se/defect/velocity-1.6.csv	y points only	74.290	0.0256	0.00
+classify	classify/se/issues/7/cloudstack.csv	frozen	61.345	0.0266	0.00
+classify	classify/se/issues/7/cloudstack.csv	y	65.817	0.1596	0.00
+classify	classify/se/issues/7/cloudstack.csv	y leaf10	63.793	0.0827	0.00
+classify	classify/se/issues/7/cloudstack.csv	y points only	65.338	0.1380	0.00
+regress	optimize/config/sol-6d-c2-obj1.csv	frozen	92.363	0.0379	0.00
+regress	optimize/config/sol-6d-c2-obj1.csv	y	92.363	0.0434	0.00
+regress	regression/house16H.csv	frozen	35.042	0.2306	0.00
+regress	regression/house16H.csv	y	35.035	0.3069	0.00
+regress	optimize/config/rs-6d-c3_obj1.csv	frozen	94.919	0.0480	0.00
+regress	optimize/config/rs-6d-c3_obj1.csv	y	94.919	0.0752	0.00
+classify	classify/se/defect/xerces-1.4.csv	frozen	94.354	0.0242	0.00
+classify	classify/se/defect/xerces-1.4.csv	y	94.406	0.0571	0.00
+classify	classify/se/defect/xerces-1.4.csv	y leaf10	94.403	0.0285	0.00
+classify	classify/se/defect/xerces-1.4.csv	y points only	94.603	0.0324	0.00
+classify	classify/se/smells/FeatureEnvy.csv	frozen	97.759	0.0173	0.00
+classify	classify/se/smells/FeatureEnvy.csv	y	99.300	0.0329	0.00
+classify	classify/se/smells/FeatureEnvy.csv	y leaf10	98.904	0.0273	0.00
+classify	classify/se/smells/FeatureEnvy.csv	y points only	98.319	0.0394	0.00
+classify	classify/breast.cancer.csv	frozen	69.729	0.0069	0.00
+classify	classify/breast.cancer.csv	y	65.990	0.0318	0.00
+classify	classify/breast.cancer.csv	y leaf10	69.453	0.0165	0.00
+classify	classify/breast.cancer.csv	y points only	70.559	0.0187	0.00
+regress	regression/triazines.csv	frozen	10.585	0.0076	0.00
+regress	regression/triazines.csv	y	10.842	0.0173	0.00
+optimize	optimize/config/SS-O.csv	frozen	62.629	0.0175	4.53
+optimize	optimize/config/SS-O.csv	y	62.629	0.0124	4.53
+regress	regression/sensory.csv	frozen	1.073	0.0227	0.00
+regress	regression/sensory.csv	y	1.541	0.0190	0.00
+regress	optimize/config/SS-T.csv	frozen	88.138	0.0965	0.00
+regress	optimize/config/SS-T.csv	y	88.138	0.2305	0.00
+classify	classify/se/defect/redaktor.csv	frozen	67.615	0.0095	0.00
+classify	classify/se/defect/redaktor.csv	y	68.074	0.0442	0.00
+classify	classify/se/defect/redaktor.csv	y leaf10	66.958	0.0145	0.00
+classify	classify/se/defect/redaktor.csv	y points only	66.114	0.0213	0.00
+classify	classify/se/defect/poi-2.0.csv	frozen	73.498	0.0077	0.00
+classify	classify/se/defect/poi-2.0.csv	y	72.691	0.0217	0.00
+classify	classify/se/defect/poi-2.0.csv	y leaf10	74.867	0.0254	0.00
+classify	classify/se/defect/poi-2.0.csv	y points only	73.051	0.0212	0.00
+classify	classify/se/defect/jedit-4.1.csv	frozen	79.738	0.0128	0.00
+classify	classify/se/defect/jedit-4.1.csv	y	78.451	0.0613	0.00
+classify	classify/se/defect/jedit-4.1.csv	y leaf10	79.005	0.0212	0.00
+classify	classify/se/defect/jedit-4.1.csv	y points only	80.496	0.0302	0.00
+classify	classify/diabetes.csv	frozen	81.660	0.0069	0.00
+classify	classify/diabetes.csv	y	79.836	0.0455	0.00
+classify	classify/diabetes.csv	y leaf10	81.459	0.0234	0.00
+classify	classify/diabetes.csv	y points only	78.733	0.0299	0.00
+classify	classify/se/static/cooked/tomcat.csv	frozen	74.641	0.0584	0.00
+classify	classify/se/static/cooked/tomcat.csv	y	87.669	0.2446	0.00
+classify	classify/se/static/cooked/tomcat.csv	y leaf10	85.530	0.1890	0.00
+classify	classify/se/static/cooked/tomcat.csv	y points only	85.841	0.2372	0.00
+optimize	optimize/test/dataset120.csv	frozen	25.275	0.0126	5.00
+optimize	optimize/test/dataset120.csv	y	24.736	0.0088	5.00
+regress	optimize/config/SS-R.csv	frozen	94.568	0.0665	0.00
+regress	optimize/config/SS-R.csv	y	94.568	0.1223	0.00
+classify	classify/autos.csv	frozen	88.967	0.0168	0.00
+classify	classify/autos.csv	y	89.649	0.0584	0.00
+classify	classify/autos.csv	y leaf10	88.032	0.0258	0.00
+classify	classify/autos.csv	y points only	89.551	0.0360	0.00
+classify	classify/se/issues/7/hive.csv	frozen	75.724	0.0477	0.00
+classify	classify/se/issues/7/hive.csv	y	82.477	0.1417	0.00
+classify	classify/se/issues/7/hive.csv	y leaf10	79.993	0.1116	0.00
+classify	classify/se/issues/7/hive.csv	y points only	78.406	0.1134	0.00
+regress	optimize/config/X264_AllMeasurements.csv	frozen	97.876	0.0148	0.00
+regress	optimize/config/X264_AllMeasurements.csv	y	97.876	0.0188	0.00
+regress	regression/vineyard.csv	frozen	30.572	0.0004	0.00
+regress	regression/vineyard.csv	y	30.282	0.0006	0.00
+optimize	optimize/config/SS-Q.csv	frozen	81.541	0.0105	4.71
+optimize	optimize/config/SS-Q.csv	y	81.541	0.0082	4.71
+classify	classify/churn.csv	frozen	85.027	0.0527	0.00
+classify	classify/churn.csv	y	90.008	0.3981	0.00
+classify	classify/churn.csv	y leaf10	90.005	0.3092	0.00
+classify	classify/churn.csv	y points only	81.772	0.3153	0.00
+regress	optimize/config/SS-K.csv	frozen	92.805	0.0318	0.00
+regress	optimize/config/SS-K.csv	y	92.805	0.0514	0.00
+optimize	optimize/config/SS-C.csv	frozen	47.983	0.0061	2.70
+optimize	optimize/config/SS-C.csv	y	47.983	0.0034	2.70
+regress	regression/bank32nh.csv	frozen	26.628	0.4733	0.00
+regress	regression/bank32nh.csv	y	26.690	0.4597	0.00
+regress	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	63.846	0.0118	0.00
+regress	optimize/config/wc+rs-3d-c4-obj1.csv	y	63.846	0.0086	0.00
+optimize	optimize/config/SS-J.csv	frozen	59.974	0.0069	4.19
+optimize	optimize/config/SS-J.csv	y	59.974	0.0059	4.19
+regress	regression/fruitfly.csv	frozen	-8.048	0.0057	0.00
+regress	regression/fruitfly.csv	y	-8.043	0.0045	0.00
+regress	regression/diabetes.numeric.csv	frozen	9.841	0.0008	0.00
+regress	regression/diabetes.numeric.csv	y	9.806	0.0018	0.00
+classify	classify/se/static/cooked/cassandra.csv	frozen	87.488	0.0636	0.00
+classify	classify/se/static/cooked/cassandra.csv	y	92.574	0.2891	0.00
+classify	classify/se/static/cooked/cassandra.csv	y leaf10	91.908	0.1822	0.00
+classify	classify/se/static/cooked/cassandra.csv	y points only	91.533	0.2342	0.00
+classify	classify/se/defect/prop.csv	frozen	69.066	0.0124	0.00
+classify	classify/se/defect/prop.csv	y	70.045	0.0457	0.00
+classify	classify/se/defect/prop.csv	y leaf10	70.525	0.0320	0.00
+classify	classify/se/defect/prop.csv	y points only	69.334	0.0483	0.00
+regress	optimize/config/Apache_AllMeasurements.csv	frozen	80.116	0.0067	0.00
+regress	optimize/config/Apache_AllMeasurements.csv	y	80.116	0.0068	0.00
+classify	classify/se/defect/poi-2.5.csv	frozen	87.202	0.0121	0.00
+classify	classify/se/defect/poi-2.5.csv	y	87.438	0.0379	0.00
+classify	classify/se/defect/poi-2.5.csv	y leaf10	87.437	0.0247	0.00
+classify	classify/se/defect/poi-2.5.csv	y points only	88.103	0.0403	0.00
+optimize	optimize/config/SS-K.csv	frozen	29.617	0.0052	4.17
+optimize	optimize/config/SS-K.csv	y	29.617	0.0035	4.17
+classify	classify/se/defect/xalan-2.5.csv	frozen	66.531	0.0297	0.00
+classify	classify/se/defect/xalan-2.5.csv	y	69.386	0.1182	0.00
+classify	classify/se/defect/xalan-2.5.csv	y leaf10	68.905	0.0633	0.00
+classify	classify/se/defect/xalan-2.5.csv	y points only	67.817	0.0956	0.00
+regress	regression/cpu.csv	frozen	52.775	0.0146	0.00
+regress	regression/cpu.csv	y	52.781	0.0124	0.00
+optimize	optimize/config/SS-P.csv	frozen	62.335	0.0072	4.31
+optimize	optimize/config/SS-P.csv	y	62.335	0.0059	4.31
+optimize	optimize/systems/LLVM.csv	frozen	75.220	0.0051	4.36
+optimize	optimize/systems/LLVM.csv	y	75.220	0.0033	4.36
+regress	optimize/config/SS-S.csv	frozen	96.075	0.0865	0.00
+regress	optimize/config/SS-S.csv	y	96.074	0.1062	0.00
+classify	classify/se/smells/LongMethod.csv	frozen	65.140	0.0117	0.00
+classify	classify/se/smells/LongMethod.csv	y	66.230	0.0593	0.00
+classify	classify/se/smells/LongMethod.csv	y leaf10	63.022	0.0259	0.00
+classify	classify/se/smells/LongMethod.csv	y points only	63.183	0.0295	0.00
+regress	regression/mbagrade.csv	frozen	1.307	0.0056	0.00
+regress	regression/mbagrade.csv	y	1.307	0.0028	0.00
+classify	classify/se/defect/synapse-1.2.csv	frozen	78.106	0.0064	0.00
+classify	classify/se/defect/synapse-1.2.csv	y	76.902	0.0204	0.00
+classify	classify/se/defect/synapse-1.2.csv	y leaf10	77.783	0.0147	0.00
+classify	classify/se/defect/synapse-1.2.csv	y points only	76.954	0.0179	0.00
+classify	classify/se/smells/DataClass.csv	frozen	64.066	0.0092	0.00
+classify	classify/se/smells/DataClass.csv	y	62.490	0.0634	0.00
+classify	classify/se/smells/DataClass.csv	y leaf10	59.114	0.0247	0.00
+classify	classify/se/smells/DataClass.csv	y points only	63.232	0.0357	0.00
+regress	regression/2dplanes.csv	frozen	75.302	0.0961	0.00
+regress	regression/2dplanes.csv	y	75.304	0.1188	0.00
+classify	classify/solar.flare2.csv	frozen	81.387	0.0130	0.00
+classify	classify/solar.flare2.csv	y	81.301	0.0245	0.00
+classify	classify/solar.flare2.csv	y leaf10	80.690	0.0106	0.00
+classify	classify/solar.flare2.csv	y points only	81.519	0.0108	0.00
+regress	regression/ailerons.csv	frozen	53.377	0.4089	0.00
+regress	regression/ailerons.csv	y	53.413	0.5927	0.00
+regress	regression/abalone.csv	frozen	25.532	0.0734	0.00
+regress	regression/abalone.csv	y	25.458	0.0983	0.00
+optimize	optimize/config/SS-L.csv	frozen	72.861	0.0093	4.31
+optimize	optimize/config/SS-L.csv	y	72.861	0.0062	4.31
+regress	optimize/config/SS-U.csv	frozen	95.553	0.1123	0.00
+regress	optimize/config/SS-U.csv	y	95.553	0.2646	0.00
+optimize	optimize/config/SS-M.csv	frozen	89.515	0.0098	5.57
+optimize	optimize/config/SS-M.csv	y	89.515	0.0070	5.57
+classify	classify/se/defect/poi-3.0.csv	frozen	86.982	0.0101	0.00
+classify	classify/se/defect/poi-3.0.csv	y	87.658	0.0623	0.00
+classify	classify/se/defect/poi-3.0.csv	y leaf10	87.970	0.0215	0.00
+classify	classify/se/defect/poi-3.0.csv	y points only	87.559	0.0349	0.00
+optimize	optimize/config/SS-B.csv	frozen	87.796	0.0058	2.53
+optimize	optimize/config/SS-B.csv	y	87.796	0.0045	2.53
+regress	regression/cleveland.csv	frozen	29.485	0.0138	0.00
+regress	regression/cleveland.csv	y	28.322	0.0125	0.00
+regress	optimize/config/SS-X.csv	frozen	90.009	0.1537	0.00
+regress	optimize/config/SS-X.csv	y	90.008	0.2845	0.00
+regress	regression/detroit.csv	frozen	14.489	0.0020	0.00
+regress	regression/detroit.csv	y	12.722	0.0010	0.00
+classify	classify/colic.csv	frozen	86.838	0.0133	0.00
+classify	classify/colic.csv	y	87.831	0.0416	0.00
+classify	classify/colic.csv	y leaf10	88.805	0.0196	0.00
+classify	classify/colic.csv	y points only	83.830	0.0271	0.00
+regress	regression/meta.csv	frozen	12.133	0.0523	0.00
+regress	regression/meta.csv	y	9.142	0.0369	0.00
+regress	optimize/config/SS-E.csv	frozen	83.661	0.0226	0.00
+regress	optimize/config/SS-E.csv	y	83.722	0.0177	0.00
+optimize	optimize/config/SS-D.csv	frozen	46.191	0.0151	2.47
+optimize	optimize/config/SS-D.csv	y	46.191	0.0077	2.47
+regress	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	62.385	0.0034	0.00
+regress	optimize/config/wc+wc-3d-c4-obj1.csv	y	62.385	0.0056	0.00
+regress	regression/house8L.csv	frozen	42.329	0.1403	0.00
+regress	regression/house8L.csv	y	42.388	0.2143	0.00
+optimize	optimize/config/SS-A.csv	frozen	82.957	0.0026	2.70
+optimize	optimize/config/SS-A.csv	y	82.957	0.0017	2.70
+optimize	optimize/systems/deeparch.csv	frozen	55.241	0.0043	4.73
+optimize	optimize/systems/deeparch.csv	y	55.241	0.0051	4.73
+optimize	optimize/config/SS-T.csv	frozen	63.176	0.0048	4.66
+optimize	optimize/config/SS-T.csv	y	63.176	0.0033	4.66
+optimize	optimize/misc/Car_price_cleaned.csv	frozen	22.000	0.0459	13.00
+optimize	optimize/misc/Car_price_cleaned.csv	y	22.000	0.0252	13.00
+optimize	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	71.014	0.0050	2.47
+optimize	optimize/config/wc+wc-3d-c4-obj1.csv	y	71.014	0.0038	2.47
+optimize	optimize/test/dataset600.csv	frozen	20.886	0.0184	5.00
+optimize	optimize/test/dataset600.csv	y	21.994	0.0087	5.00
+optimize	optimize/misc/multiLabel.csv	frozen	98.055	0.0242	16.00
+optimize	optimize/misc/multiLabel.csv	y	98.055	0.0144	16.00
+regress	optimize/config/SS-J.csv	frozen	96.406	0.0526	0.00
+regress	optimize/config/SS-J.csv	y	96.405	0.0751	0.00
+classify	classify/balance.scale.csv	frozen	78.018	0.0062	0.00
+classify	classify/balance.scale.csv	y	83.144	0.0192	0.00
+classify	classify/balance.scale.csv	y leaf10	81.907	0.0072	0.00
+classify	classify/balance.scale.csv	y points only	78.018	0.0101	0.00
+classify	classify/se/defect/poi-1.5.csv	frozen	76.422	0.0061	0.00
+classify	classify/se/defect/poi-1.5.csv	y	75.181	0.0138	0.00
+classify	classify/se/defect/poi-1.5.csv	y leaf10	75.400	0.0098	0.00
+classify	classify/se/defect/poi-1.5.csv	y points only	75.217	0.0142	0.00
+regress	regression/gascons.csv	frozen	50.134	0.0007	0.00
+regress	regression/gascons.csv	y	50.134	0.0007	0.00
+regress	regression/strike.csv	frozen	29.454	0.0160	0.00
+regress	regression/strike.csv	y	29.330	0.0252	0.00
+regress	regression/machine.cpu.csv	frozen	49.548	0.0024	0.00
+regress	regression/machine.cpu.csv	y	49.548	0.0022	0.00
+optimize	optimize/config/SS-R.csv	frozen	60.509	0.0108	4.73
+optimize	optimize/config/SS-R.csv	y	60.509	0.0060	4.73
+regress	regression/housing.csv	frozen	52.946	0.0230	0.00
+regress	regression/housing.csv	y	52.850	0.0258	0.00
+regress	regression/bodyfat.csv	frozen	88.355	0.0227	0.00
+regress	regression/bodyfat.csv	y	88.167	0.0235	0.00
+optimize	optimize/misc/Wine_quality.csv	frozen	16.450	0.0131	5.00
+optimize	optimize/misc/Wine_quality.csv	y	16.450	0.0095	5.00
+classify	classify/cylinder.bands.csv	frozen	81.872	0.0287	0.00
+classify	classify/cylinder.bands.csv	y	80.244	0.0836	0.00
+classify	classify/cylinder.bands.csv	y leaf10	79.483	0.0418	0.00
+classify	classify/cylinder.bands.csv	y points only	82.864	0.0613	0.00
+classify	classify/blood-transfusion-service-center.csv	frozen	70.262	0.0069	0.00
+classify	classify/blood-transfusion-service-center.csv	y	70.709	0.0268	0.00
+classify	classify/blood-transfusion-service-center.csv	y leaf10	71.688	0.0100	0.00
+classify	classify/blood-transfusion-service-center.csv	y points only	68.732	0.0182	0.00
+optimize	optimize/behavior_data/student_dropout.csv	frozen	34.755	0.0174	11.00
+optimize	optimize/behavior_data/student_dropout.csv	y	34.873	0.0061	11.00
+classify	classify/se/defect/ant.csv	frozen	81.522	0.0189	0.00
+classify	classify/se/defect/ant.csv	y	80.663	0.0672	0.00
+classify	classify/se/defect/ant.csv	y leaf10	81.735	0.0383	0.00
+classify	classify/se/defect/ant.csv	y points only	81.255	0.0530	0.00
+classify	classify/se/defect/synapse-1.0.csv	frozen	78.177	0.0067	0.00
+classify	classify/se/defect/synapse-1.0.csv	y	73.307	0.0074	0.00
+classify	classify/se/defect/synapse-1.0.csv	y leaf10	78.090	0.0069	0.00
+classify	classify/se/defect/synapse-1.0.csv	y points only	75.669	0.0106	0.00
+regress	regression/puma8NH.csv	frozen	42.559	0.1285	0.00
+regress	regression/puma8NH.csv	y	42.496	0.1476	0.00
+classify	classify/se/defect/log4j-1.1.csv	frozen	82.394	0.0066	0.00
+classify	classify/se/defect/log4j-1.1.csv	y	83.957	0.0057	0.00
+classify	classify/se/defect/log4j-1.1.csv	y leaf10	84.253	0.0099	0.00
+classify	classify/se/defect/log4j-1.1.csv	y points only	84.424	0.0067	0.00
+classify	classify/se/defect/xerces-1.2.csv	frozen	69.484	0.0102	0.00
+classify	classify/se/defect/xerces-1.2.csv	y	73.130	0.0301	0.00
+classify	classify/se/defect/xerces-1.2.csv	y leaf10	72.445	0.0173	0.00
+classify	classify/se/defect/xerces-1.2.csv	y points only	72.237	0.0251	0.00
+optimize	optimize/rl/A2C_Acrobot.csv	frozen	-0.377	0.0071	5.00
+optimize	optimize/rl/A2C_Acrobot.csv	y	-0.377	0.0187	5.00
+regress	optimize/config/SS-F.csv	frozen	69.202	0.0050	0.00
+regress	optimize/config/SS-F.csv	y	69.202	0.0039	0.00
+classify	classify/breast.w.csv	frozen	99.251	0.0054	0.00
+classify	classify/breast.w.csv	y	98.993	0.0143	0.00
+classify	classify/breast.w.csv	y leaf10	98.905	0.0075	0.00
+classify	classify/breast.w.csv	y points only	99.167	0.0086	0.00
+classify	classify/vehicle.csv	frozen	84.574	0.0239	0.00
+classify	classify/vehicle.csv	y	88.737	0.0888	0.00
+classify	classify/vehicle.csv	y leaf10	89.019	0.0566	0.00
+classify	classify/vehicle.csv	y points only	83.903	0.1326	0.00
+regress	optimize/config/SS-H.csv	frozen	91.325	0.0052	0.00
+regress	optimize/config/SS-H.csv	y	91.328	0.0034	0.00
+classify	classify/se/static/cooked/lucene-solr.csv	frozen	74.944	0.0853	0.00
+classify	classify/se/static/cooked/lucene-solr.csv	y	87.357	0.4697	0.00
+classify	classify/se/static/cooked/lucene-solr.csv	y leaf10	85.434	0.3599	0.00
+classify	classify/se/static/cooked/lucene-solr.csv	y points only	84.323	0.4850	0.00
+regress	optimize/config/SS-V.csv	frozen	92.310	0.1239	0.00
+regress	optimize/config/SS-V.csv	y	92.310	0.4066	0.00
+classify	classify/primary.tumor.csv	frozen	75.388	0.0337	0.00
+classify	classify/primary.tumor.csv	y	74.295	0.0504	0.00
+classify	classify/primary.tumor.csv	y leaf10	74.460	0.0265	0.00
+classify	classify/primary.tumor.csv	y points only	75.704	0.0316	0.00
+optimize	optimize/config/SS-V.csv	frozen	56.881	0.0040	5.72
+optimize	optimize/config/SS-V.csv	y	56.881	0.0030	5.72
+regress	regression/elevators.csv	frozen	43.605	0.3189	0.00
+regress	regression/elevators.csv	y	43.567	0.3223	0.00
+regress	regression/fried.csv	frozen	56.973	0.1605	0.00
+regress	regression/fried.csv	y	56.943	0.1798	0.00
+classify	classify/bank-marketing.csv	frozen	88.879	0.0691	0.00
+classify	classify/bank-marketing.csv	y	89.046	0.4371	0.00
+classify	classify/bank-marketing.csv	y leaf10	89.887	0.3679	0.00
+classify	classify/bank-marketing.csv	y points only	84.974	0.3493	0.00
+classify	classify/se/defect/jedit-4.2.csv	frozen	81.060	0.0063	0.00
+classify	classify/se/defect/jedit-4.2.csv	y	79.357	0.0186	0.00
+classify	classify/se/defect/jedit-4.2.csv	y leaf10	80.230	0.0133	0.00
+classify	classify/se/defect/jedit-4.2.csv	y points only	81.926	0.0165	0.00
+optimize	optimize/sales_data/socks.csv	frozen	77.017	0.0033	1.95
+optimize	optimize/sales_data/socks.csv	y	77.017	0.0024	1.95
+regress	regression/pol.csv	frozen	91.243	0.1683	0.00
+regress	regression/pol.csv	y	91.219	0.3109	0.00
+optimize	optimize/config/SS-H.csv	frozen	51.623	0.0025	2.93
+optimize	optimize/config/SS-H.csv	y	51.623	0.0019	2.93
+optimize	optimize/rl/A2C_CartPole.csv	frozen	13.490	0.0086	5.00
+optimize	optimize/rl/A2C_CartPole.csv	y	13.490	0.0044	5.00
+regress	regression/servo.csv	frozen	63.035	0.0056	0.00
+regress	regression/servo.csv	y	62.994	0.0026	0.00
+classify	classify/se/issues/7/deeplearning.csv	frozen	67.824	0.0181	0.00
+classify	classify/se/issues/7/deeplearning.csv	y	66.926	0.1163	0.00
+classify	classify/se/issues/7/deeplearning.csv	y leaf10	68.388	0.0661	0.00
+classify	classify/se/issues/7/deeplearning.csv	y points only	63.605	0.0749	0.00
+classify	classify/se/defect/arc.csv	frozen	66.556	0.0030	0.00
+classify	classify/se/defect/arc.csv	y	64.870	0.0082	0.00
+classify	classify/se/defect/arc.csv	y leaf10	63.931	0.0066	0.00
+classify	classify/se/defect/arc.csv	y points only	66.223	0.0082	0.00
+classify	classify/hepatitis.csv	frozen	86.951	0.0029	0.00
+classify	classify/hepatitis.csv	y	83.313	0.0086	0.00
+classify	classify/hepatitis.csv	y leaf10	84.295	0.0073	0.00
+classify	classify/hepatitis.csv	y points only	87.077	0.0059	0.00
+regress	optimize/config/wc-6d-c1-obj1.csv	frozen	88.765	0.0257	0.00
+regress	optimize/config/wc-6d-c1-obj1.csv	y	88.765	0.0401	0.00
+regress	optimize/config/SS-W.csv	frozen	44.611	0.1144	0.00
+regress	optimize/config/SS-W.csv	y	44.611	0.3268	0.00
+regress	regression/cloud.csv	frozen	48.178	0.0058	0.00
+regress	regression/cloud.csv	y	48.155	0.0040	0.00
+regress	optimize/config/SS-D.csv	frozen	63.222	0.0057	0.00
+regress	optimize/config/SS-D.csv	y	63.222	0.0067	0.00
+classify	classify/tic-tac-toe.csv	frozen	75.678	0.0104	0.00
+classify	classify/tic-tac-toe.csv	y	95.131	0.0199	0.00
+classify	classify/tic-tac-toe.csv	y leaf10	93.435	0.0148	0.00
+classify	classify/tic-tac-toe.csv	y points only	75.678	0.0203	0.00
+regress	regression/pbc.csv	frozen	10.681	0.0263	0.00
+regress	regression/pbc.csv	y	7.970	0.0212	0.00
+classify	classify/se/static/cooked/ant.csv	frozen	84.988	0.0511	0.00
+classify	classify/se/static/cooked/ant.csv	y	92.326	0.1607	0.00
+classify	classify/se/static/cooked/ant.csv	y leaf10	91.421	0.1388	0.00
+classify	classify/se/static/cooked/ant.csv	y points only	91.653	0.1546	0.00
+optimize	optimize/systems/BDBC.csv	frozen	79.127	0.0049	5.50
+optimize	optimize/systems/BDBC.csv	y	79.127	0.0024	5.50
+regress	regression/longley.csv	frozen	24.881	0.0010	0.00
+regress	regression/longley.csv	y	24.881	0.0016	0.00
+optimize	optimize/config/SS-U.csv	frozen	68.851	0.0051	6.47
+optimize	optimize/config/SS-U.csv	y	68.851	0.0029	6.47
+classify	classify/spect.test.csv	frozen	77.459	0.0043	0.00
+classify	classify/spect.test.csv	y	76.638	0.0178	0.00
+classify	classify/spect.test.csv	y leaf10	75.657	0.0046	0.00
+classify	classify/spect.test.csv	y points only	76.956	0.0080	0.00
+regress	regression/cholesterol.csv	frozen	-13.002	0.0258	0.00
+regress	regression/cholesterol.csv	y	-12.890	0.0199	0.00
+optimize	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	74.727	0.0047	2.47
+optimize	optimize/config/wc+sol-3d-c4-obj1.csv	y	74.727	0.0038	2.47
+regress	regression/pyrim.csv	frozen	24.757	0.0016	0.00
+regress	regression/pyrim.csv	y	24.611	0.0027	0.00
+classify	classify/se/issues/7/camel.csv	frozen	82.549	0.1037	0.00
+classify	classify/se/issues/7/camel.csv	y	85.182	0.3634	0.00
+classify	classify/se/issues/7/camel.csv	y leaf10	84.825	0.2159	0.00
+classify	classify/se/issues/7/camel.csv	y points only	83.836	0.2923	0.00
+regress	regression/autohorse.csv	frozen	62.236	0.0175	0.00
+regress	regression/autohorse.csv	y	61.936	0.0244	0.00
+optimize	optimize/config/rs-6d-c3_obj2.csv	frozen	83.051	0.0125	4.17
+optimize	optimize/config/rs-6d-c3_obj2.csv	y	83.051	0.0074	4.17
+classify	classify/ilpd.csv	frozen	71.750	0.0059	0.00
+classify	classify/ilpd.csv	y	71.434	0.0516	0.00
+classify	classify/ilpd.csv	y leaf10	71.312	0.0235	0.00
+classify	classify/ilpd.csv	y points only	72.460	0.0295	0.00
+regress	optimize/config/SS-O.csv	frozen	42.647	0.0238	0.00
+regress	optimize/config/SS-O.csv	y	42.647	0.0349	0.00
+regress	regression/quake.csv	frozen	-8.640	0.0323	0.00
+regress	regression/quake.csv	y	-8.809	0.0328	0.00
+classify	classify/se/defect/ivy-2.0.csv	frozen	79.745	0.0077	0.00
+classify	classify/se/defect/ivy-2.0.csv	y	78.681	0.0159	0.00
+classify	classify/se/defect/ivy-2.0.csv	y leaf10	79.239	0.0099	0.00
+classify	classify/se/defect/ivy-2.0.csv	y points only	78.286	0.0136	0.00
+optimize	optimize/config/sol-6d-c2-obj1.csv	frozen	93.905	0.0063	4.16
+optimize	optimize/config/sol-6d-c2-obj1.csv	y	93.905	0.0040	4.16
+classify	classify/se/issues/7/hadoop.csv	frozen	81.193	0.0611	0.00
+classify	classify/se/issues/7/hadoop.csv	y	87.430	0.1871	0.00
+classify	classify/se/issues/7/hadoop.csv	y leaf10	83.886	0.1680	0.00
+classify	classify/se/issues/7/hadoop.csv	y points only	86.070	0.1763	0.00
+optimize	optimize/config/wc-6d-c1-obj1.csv	frozen	37.789	0.0053	4.18
+optimize	optimize/config/wc-6d-c1-obj1.csv	y	37.789	0.0034	4.18
+optimize	optimize/config/HSMGP_num.csv	frozen	70.473	0.0154	4.55
+optimize	optimize/config/HSMGP_num.csv	y	70.473	0.0104	4.55
+classify	classify/sonar.csv	frozen	82.703	0.0121	0.00
+classify	classify/sonar.csv	y	83.390	0.0327	0.00
+classify	classify/sonar.csv	y leaf10	83.386	0.0222	0.00
+classify	classify/sonar.csv	y points only	83.450	0.0330	0.00
+classify	classify/se/defect/xalan-2.6.csv	frozen	82.017	0.0236	0.00
+classify	classify/se/defect/xalan-2.6.csv	y	81.702	0.0546	0.00
+classify	classify/se/defect/xalan-2.6.csv	y leaf10	81.957	0.0423	0.00
+classify	classify/se/defect/xalan-2.6.csv	y points only	81.968	0.0652	0.00
+classify	classify/german.csv	frozen	76.855	0.0312	0.00
+classify	classify/german.csv	y	74.064	0.0636	0.00
+classify	classify/german.csv	y leaf10	74.272	0.0284	0.00
+classify	classify/german.csv	y points only	77.133	0.0409	0.00
+optimize	optimize/systems/storm.csv	frozen	65.504	0.0062	4.66
+optimize	optimize/systems/storm.csv	y	65.504	0.0033	4.66
+classify	classify/se/defect/lucene-2.2.csv	frozen	63.952	0.0064	0.00
+classify	classify/se/defect/lucene-2.2.csv	y	63.153	0.0136	0.00
+classify	classify/se/defect/lucene-2.2.csv	y leaf10	62.711	0.0093	0.00
+classify	classify/se/defect/lucene-2.2.csv	y points only	65.700	0.0125	0.00
+regress	optimize/config/SS-Q.csv	frozen	95.511	0.0438	0.00
+regress	optimize/config/SS-Q.csv	y	95.511	0.0942	0.00
+classify	classify/se/defect/camel-1.4.csv	frozen	70.823	0.0195	0.00
+classify	classify/se/defect/camel-1.4.csv	y	68.478	0.0547	0.00
+classify	classify/se/defect/camel-1.4.csv	y leaf10	68.791	0.0416	0.00
+classify	classify/se/defect/camel-1.4.csv	y points only	67.973	0.0595	0.00
+regress	optimize/config/SS-I.csv	frozen	89.016	0.0148	0.00
+regress	optimize/config/SS-I.csv	y	89.016	0.0224	0.00
+regress	regression/pollution.csv	frozen	10.539	0.0007	0.00
+regress	regression/pollution.csv	y	10.754	0.0013	0.00
+optimize	optimize/process/nasa93dem.csv	frozen	27.981	0.0131	6.33
+optimize	optimize/process/nasa93dem.csv	y	27.981	0.0066	6.33
+regress	regression/fishcatch.csv	frozen	72.662	0.0163	0.00
+regress	regression/fishcatch.csv	y	73.030	0.0167	0.00
+classify	classify/se/static/cooked/jmeter.csv	frozen	81.760	0.0241	0.00
+classify	classify/se/static/cooked/jmeter.csv	y	86.185	0.0729	0.00
+classify	classify/se/static/cooked/jmeter.csv	y leaf10	84.768	0.0601	0.00
+classify	classify/se/static/cooked/jmeter.csv	y points only	83.498	0.0697	0.00
+classify	classify/se/defect/xalan-2.4.csv	frozen	78.504	0.0177	0.00
+classify	classify/se/defect/xalan-2.4.csv	y	77.145	0.0370	0.00
+classify	classify/se/defect/xalan-2.4.csv	y leaf10	77.649	0.0286	0.00
+classify	classify/se/defect/xalan-2.4.csv	y points only	78.178	0.0423	0.00
+regress	regression/puma32H.csv	frozen	66.773	0.4688	0.00
+regress	regression/puma32H.csv	y	66.793	0.5447	0.00
+classify	classify/adult.csv	frozen	88.379	0.0630	0.00
+classify	classify/adult.csv	y	88.941	0.3301	0.00
+classify	classify/adult.csv	y leaf10	89.378	0.2348	0.00
+classify	classify/adult.csv	y points only	90.332	0.3016	0.00
+regress	optimize/config/SS-N.csv	frozen	82.906	0.2106	0.00
+regress	optimize/config/SS-N.csv	y	82.938	0.6006	0.00
+optimize	optimize/sales_data/accessories.csv	frozen	0.177	0.0073	3.66
+optimize	optimize/sales_data/accessories.csv	y	0.177	0.0055	3.66
+classify	classify/ionosphere.csv	frozen	94.683	0.0102	0.00
+classify	classify/ionosphere.csv	y	96.270	0.0291	0.00
+classify	classify/ionosphere.csv	y leaf10	95.729	0.0213	0.00
+classify	classify/ionosphere.csv	y points only	95.648	0.0258	0.00
+regress	regression/pwlinear.csv	frozen	55.680	0.0039	0.00
+regress	regression/pwlinear.csv	y	55.666	0.0050	0.00
+regress	regression/kin8nm.csv	frozen	30.672	0.1287	0.00
+regress	regression/kin8nm.csv	y	30.640	0.1358	0.00
+regress	optimize/config/SS-M.csv	frozen	96.548	0.0214	0.00
+regress	optimize/config/SS-M.csv	y	96.548	0.0384	0.00
+regress	regression/elusage.csv	frozen	51.192	0.0017	0.00
+regress	regression/elusage.csv	y	51.193	0.0005	0.00
+regress	regression/cpu.small.csv	frozen	74.528	0.1982	0.00
+regress	regression/cpu.small.csv	y	74.529	0.2844	0.00
+classify	classify/credit.g.csv	frozen	77.915	0.0142	0.00
+classify	classify/credit.g.csv	y	74.961	0.0430	0.00
+classify	classify/credit.g.csv	y leaf10	75.778	0.0338	0.00
+classify	classify/credit.g.csv	y points only	77.307	0.0833	0.00
+regress	optimize/config/rs-6d-c3_obj2.csv	frozen	94.578	0.0419	0.00
+regress	optimize/config/rs-6d-c3_obj2.csv	y	94.578	0.0883	0.00
+classify	classify/se/defect/xerces-1.3.csv	frozen	80.508	0.0384	0.00
+classify	classify/se/defect/xerces-1.3.csv	y	81.163	0.0290	0.00
+classify	classify/se/defect/xerces-1.3.csv	y leaf10	80.758	0.0194	0.00
+classify	classify/se/defect/xerces-1.3.csv	y points only	82.474	0.0220	0.00
+optimize	optimize/misc/auto93.csv	frozen	66.309	0.0047	3.20
+optimize	optimize/misc/auto93.csv	y	66.309	0.0029	3.20
+classify	classify/vote.csv	frozen	98.759	0.0058	0.00
+classify	classify/vote.csv	y	99.036	0.0211	0.00
+classify	classify/vote.csv	y leaf10	99.000	0.0090	0.00
+classify	classify/vote.csv	y points only	98.006	0.0079	0.00
+optimize	optimize/process/coc1000.csv	frozen	10.497	0.0165	7.00
+optimize	optimize/process/coc1000.csv	y	10.497	0.0064	7.00
+regress	optimize/config/SS-C.csv	frozen	92.737	0.0192	0.00
+regress	optimize/config/SS-C.csv	y	92.737	0.0285	0.00
+classify	classify/se/defect/lucene-2.0.csv	frozen	72.636	0.0044	0.00
+classify	classify/se/defect/lucene-2.0.csv	y	71.122	0.0098	0.00
+classify	classify/se/defect/lucene-2.0.csv	y leaf10	72.478	0.0093	0.00
+classify	classify/se/defect/lucene-2.0.csv	y points only	73.563	0.0102	0.00
+classify	classify/se/static/cooked/derby.csv	frozen	83.376	0.0825	0.00
+classify	classify/se/static/cooked/derby.csv	y	92.726	0.4000	0.00
+classify	classify/se/static/cooked/derby.csv	y leaf10	91.637	0.3369	0.00
+classify	classify/se/static/cooked/derby.csv	y points only	91.740	0.4352	0.00
+regress	regression/bank8FM.csv	frozen	77.448	0.1474	0.00
+regress	regression/bank8FM.csv	y	77.462	0.1260	0.00
+classify	classify/se/defect/log4j-1.2.csv	frozen	75.523	0.0038	0.00
+classify	classify/se/defect/log4j-1.2.csv	y	77.379	0.0075	0.00
+classify	classify/se/defect/log4j-1.2.csv	y leaf10	75.228	0.0065	0.00
+classify	classify/se/defect/log4j-1.2.csv	y points only	77.499	0.0071	0.00
+classify	classify/se/defect/camel-1.0.csv	frozen	70.996	0.0068	0.00
+classify	classify/se/defect/camel-1.0.csv	y	72.252	0.0100	0.00
+classify	classify/se/defect/camel-1.0.csv	y leaf10	72.759	0.0090	0.00
+classify	classify/se/defect/camel-1.0.csv	y points only	73.724	0.0091	0.00
+classify	classify/glass.csv	frozen	86.315	0.0060	0.00
+classify	classify/glass.csv	y	86.662	0.0196	0.00
+classify	classify/glass.csv	y leaf10	85.203	0.0121	0.00
+classify	classify/glass.csv	y points only	84.511	0.0150	0.00
+classify	classify/cmc.csv	frozen	70.435	0.0190	0.00
+classify	classify/cmc.csv	y	70.267	0.0681	0.00
+classify	classify/cmc.csv	y leaf10	71.346	0.0247	0.00
+classify	classify/cmc.csv	y points only	69.518	0.0420	0.00
+optimize	optimize/sales_data/dress-up.csv	frozen	11.779	0.0106	6.55
+optimize	optimize/sales_data/dress-up.csv	y	11.779	0.0082	6.55
+regress	regression/sleep.csv	frozen	5.273	0.0036	0.00
+regress	regression/sleep.csv	y	5.801	0.0038	0.00
+classify	classify/credit.a.csv	frozen	92.202	0.0099	0.00
+classify	classify/credit.a.csv	y	92.026	0.0274	0.00
+classify	classify/credit.a.csv	y leaf10	92.314	0.0183	0.00
+classify	classify/credit.a.csv	y points only	89.830	0.0275	0.00
+regress	optimize/config/HSMGP_num.csv	frozen	92.949	0.0694	0.00
+regress	optimize/config/HSMGP_num.csv	y	92.949	0.0726	0.00
+classify	classify/se/smells/GodClass.csv	frozen	99.745	0.0080	0.00
+classify	classify/se/smells/GodClass.csv	y	99.693	0.0143	0.00
+classify	classify/se/smells/GodClass.csv	y leaf10	99.755	0.0101	0.00
+classify	classify/se/smells/GodClass.csv	y points only	99.730	0.0115	0.00
+optimize	optimize/config/SS-E.csv	frozen	11.548	0.0104	2.63
+optimize	optimize/config/SS-E.csv	y	11.548	0.0047	2.63
+regress	regression/pharynx.csv	frozen	28.882	0.0044	0.00
+regress	regression/pharynx.csv	y	28.738	0.0036	0.00
+classify	classify/se/defect/jedit-3.2.csv	frozen	83.470	0.0050	0.00
+classify	classify/se/defect/jedit-3.2.csv	y	83.086	0.0131	0.00
+classify	classify/se/defect/jedit-3.2.csv	y leaf10	83.758	0.0087	0.00
+classify	classify/se/defect/jedit-3.2.csv	y points only	83.631	0.0132	0.00
+classify	classify/soybean.csv	frozen	99.312	0.0998	0.00
+classify	classify/soybean.csv	y	99.476	0.1380	0.00
+classify	classify/soybean.csv	y leaf10	99.282	0.1119	0.00
+classify	classify/soybean.csv	y points only	99.309	0.1136	0.00
+optimize	optimize/config/Apache_AllMeasurements.csv	frozen	73.688	0.0033	3.65
+optimize	optimize/config/Apache_AllMeasurements.csv	y	73.688	0.0019	3.65
+classify	classify/ecoli.csv	frozen	86.725	0.0097	0.00
+classify	classify/ecoli.csv	y	86.926	0.0269	0.00
+classify	classify/ecoli.csv	y leaf10	87.250	0.0119	0.00
+classify	classify/ecoli.csv	y points only	85.752	0.0165	0.00
+regress	regression/baskball.csv	frozen	10.055	0.0006	0.00
+regress	regression/baskball.csv	y	10.055	0.0011	0.00
+classify	classify/se/defect/camel-1.6.csv	frozen	68.140	0.0300	0.00
+classify	classify/se/defect/camel-1.6.csv	y	68.248	0.0609	0.00
+classify	classify/se/defect/camel-1.6.csv	y leaf10	67.562	0.0442	0.00
+classify	classify/se/defect/camel-1.6.csv	y points only	67.959	0.0566	0.00
+optimize	optimize/config/X264_AllMeasurements.csv	frozen	91.749	0.0059	5.35
+optimize	optimize/config/X264_AllMeasurements.csv	y	91.749	0.0032	5.35
+regress	regression/auto93.csv	frozen	32.252	0.0094	0.00
+regress	regression/auto93.csv	y	32.347	0.0077	0.00
+optimize	optimize/config/SQL_AllMeasurements.csv	frozen	5.067	0.0263	8.52
+optimize	optimize/config/SQL_AllMeasurements.csv	y	5.067	0.0103	8.52
+classify	classify/sick.csv	frozen	95.145	0.0433	0.00
+classify	classify/sick.csv	y	97.856	0.1185	0.00
+classify	classify/sick.csv	y leaf10	97.934	0.1172	0.00
+classify	classify/sick.csv	y points only	96.146	0.1954	0.00
+classify	classify/se/defect/ivy-1.1.csv	frozen	72.351	0.0027	0.00
+classify	classify/se/defect/ivy-1.1.csv	y	70.472	0.0049	0.00
+classify	classify/se/defect/ivy-1.1.csv	y leaf10	71.294	0.0034	0.00
+classify	classify/se/defect/ivy-1.1.csv	y points only	73.227	0.0044	0.00
+regress	regression/cpu.act.csv	frozen	77.283	0.2700	0.00
+regress	regression/cpu.act.csv	y	77.315	0.4650	0.00
+optimize	optimize/sales_data/wallpaper.csv	frozen	35.585	0.0253	7.92
+optimize	optimize/sales_data/wallpaper.csv	y	35.585	0.0101	7.92
+classify	classify/eucalyptus.csv	frozen	85.643	0.0299	0.00
+classify	classify/eucalyptus.csv	y	86.982	0.1582	0.00
+classify	classify/eucalyptus.csv	y leaf10	87.438	0.0566	0.00
+classify	classify/eucalyptus.csv	y points only	85.005	0.0624	0.00
+classify	classify/se/defect/camel-1.2.csv	frozen	59.134	0.0130	0.00
+classify	classify/se/defect/camel-1.2.csv	y	62.066	0.0481	0.00
+classify	classify/se/defect/camel-1.2.csv	y leaf10	60.401	0.0324	0.00
+classify	classify/se/defect/camel-1.2.csv	y points only	59.116	0.0518	0.00
+regress	regression/schlvote.csv	frozen	14.563	0.0003	0.00
+regress	regression/schlvote.csv	y	14.563	0.0004	0.00
+classify	classify/hypothyroid.csv	frozen	94.230	0.0819	0.00
+classify	classify/hypothyroid.csv	y	92.708	0.2330	0.00
+classify	classify/hypothyroid.csv	y leaf10	93.005	0.1197	0.00
+classify	classify/hypothyroid.csv	y points only	92.049	0.1209	0.00
+regress	regression/breasttumor.csv	frozen	-8.276	0.0072	0.00
+regress	regression/breasttumor.csv	y	-8.735	0.0078	0.00
+optimize	optimize/sales_data/Marketing_Analytics.csv	frozen	23.598	0.0159	11.00
+optimize	optimize/sales_data/Marketing_Analytics.csv	y	23.598	0.0103	11.00
+classify	classify/se/issues/7/node.csv	frozen	68.273	0.0395	0.00
+classify	classify/se/issues/7/node.csv	y	67.196	0.7174	0.00
+classify	classify/se/issues/7/node.csv	y leaf10	68.584	0.5100	0.00
+classify	classify/se/issues/7/node.csv	y points only	66.884	0.7784	0.00
+regress	optimize/config/SQL_AllMeasurements.csv	frozen	29.197	0.1306	0.00
+regress	optimize/config/SQL_AllMeasurements.csv	y	29.197	0.1235	0.00
+optimize	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	frozen	32.360	0.0183	11.00
+optimize	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	y	32.360	0.0073	11.00
+regress	regression/bolts.csv	frozen	49.745	0.0003	0.00
+regress	regression/bolts.csv	y	49.745	0.0003	0.00
+classify	classify/se/defect/jedit-4.0.csv	frozen	79.779	0.0055	0.00
+classify	classify/se/defect/jedit-4.0.csv	y	78.930	0.0140	0.00
+classify	classify/se/defect/jedit-4.0.csv	y leaf10	79.158	0.0094	0.00
+classify	classify/se/defect/jedit-4.0.csv	y points only	79.600	0.0120	0.00
+optimize	optimize/behavior_data/player_statistics_cleaned_final.csv	frozen	57.163	0.0052	9.00
+optimize	optimize/behavior_data/player_statistics_cleaned_final.csv	y	57.163	0.0064	9.00
+classify	classify/se/defect/velocity-1.5.csv	frozen	73.910	0.0034	0.00
+classify	classify/se/defect/velocity-1.5.csv	y	75.534	0.0128	0.00
+classify	classify/se/defect/velocity-1.5.csv	y leaf10	75.591	0.0091	0.00
+classify	classify/se/defect/velocity-1.5.csv	y points only	75.047	0.0105	0.00
+regress	optimize/config/SS-G.csv	frozen	67.759	0.0030	0.00
+regress	optimize/config/SS-G.csv	y	67.759	0.0038	0.00
+regress	regression/veteran.csv	frozen	10.168	0.0035	0.00
+regress	regression/veteran.csv	y	10.130	0.0024	0.00
+classify	classify/car.csv	frozen	95.429	0.0143	0.00
+classify	classify/car.csv	y	98.981	0.0503	0.00
+classify	classify/car.csv	y leaf10	97.999	0.0254	0.00
+classify	classify/car.csv	y points only	95.429	0.0223	0.00
+regress	optimize/config/SS-P.csv	frozen	85.857	0.0090	0.00
+regress	optimize/config/SS-P.csv	y	85.857	0.0260	0.00
+optimize	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	frozen	86.462	0.0081	6.48
+optimize	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	y	86.462	0.0051	6.48
+optimize	optimize/config/SS-S.csv	frozen	39.214	0.0046	4.22
+optimize	optimize/config/SS-S.csv	y	39.214	0.0019	4.22
+regress	optimize/config/SS-B.csv	frozen	71.934	0.0008	0.00
+regress	optimize/config/SS-B.csv	y	71.934	0.0017	0.00
+classify	classify/wdbc.csv	frozen	98.906	0.0209	0.00
+classify	classify/wdbc.csv	y	98.799	0.0565	0.00
+classify	classify/wdbc.csv	y leaf10	98.842	0.0340	0.00
+classify	classify/wdbc.csv	y points only	98.941	0.0376	0.00
+optimize	optimize/process/pom3d.csv	frozen	15.512	0.0061	5.00
+optimize	optimize/process/pom3d.csv	y	15.512	0.0023	5.00
+regress	regression/autompg.csv	frozen	55.084	0.0152	0.00
+regress	regression/autompg.csv	y	54.772	0.0203	0.00
+regress	optimize/config/SS-A.csv	frozen	88.079	0.0144	0.00
+regress	optimize/config/SS-A.csv	y	88.078	0.0190	0.00
+regress	regression/cal.housing.csv	frozen	48.982	0.1327	0.00
+regress	regression/cal.housing.csv	y	48.990	0.1592	0.00
+regress	regression/stock.csv	frozen	81.593	0.0369	0.00
+regress	regression/stock.csv	y	81.604	0.0518	0.00
+classify	classify/audiology.csv	frozen	85.666	0.0660	0.00
+classify	classify/audiology.csv	y	83.072	0.0414	0.00
+classify	classify/audiology.csv	y leaf10	81.864	0.0220	0.00
+classify	classify/audiology.csv	y points only	80.133	0.0362	0.00
+classify	classify/se/static/cooked/maven.csv	frozen	89.663	0.0290	0.00
+classify	classify/se/static/cooked/maven.csv	y	95.618	0.0652	0.00
+classify	classify/se/static/cooked/maven.csv	y leaf10	94.491	0.0553	0.00
+classify	classify/se/static/cooked/maven.csv	y points only	95.008	0.0657	0.00
+optimize	optimize/config/SS-F.csv	frozen	58.598	0.0027	2.47
+optimize	optimize/config/SS-F.csv	y	58.598	0.0022	2.47
+classify	classify/se/defect/synapse-1.1.csv	frozen	73.890	0.0043	0.00
+classify	classify/se/defect/synapse-1.1.csv	y	72.497	0.0098	0.00
+classify	classify/se/defect/synapse-1.1.csv	y leaf10	73.981	0.0080	0.00
+classify	classify/se/defect/synapse-1.1.csv	y points only	73.522	0.0109	0.00
+classify	classify/se/static/cooked/commons.csv	frozen	97.117	0.0030	0.00
+classify	classify/se/static/cooked/commons.csv	y	97.169	0.0053	0.00
+classify	classify/se/static/cooked/commons.csv	y leaf10	96.778	0.0042	0.00
+classify	classify/se/static/cooked/commons.csv	y points only	97.571	0.0056	0.00
+optimize	optimize/health_data/Life_Expectancy_Data.csv	frozen	74.270	0.0200	7.00
+optimize	optimize/health_data/Life_Expectancy_Data.csv	y	74.270	0.0121	7.00
+regress	regression/wisconsin.csv	frozen	-7.230	0.0160	0.00
+regress	regression/wisconsin.csv	y	-6.886	0.0157	0.00
+optimize	optimize/config/SS-I.csv	frozen	77.227	0.0030	3.71
+optimize	optimize/config/SS-I.csv	y	77.227	0.0021	3.71
+classify	classify/se/defect/xalan-2.7.csv	frozen	86.390	0.0322	0.00
+classify	classify/se/defect/xalan-2.7.csv	y	88.663	0.0250	0.00
+classify	classify/se/defect/xalan-2.7.csv	y leaf10	90.140	0.0165	0.00
+classify	classify/se/defect/xalan-2.7.csv	y points only	87.480	0.0172	0.00
+classify	classify/se/issues/7/qpid.csv	frozen	68.230	0.0461	0.00
+classify	classify/se/issues/7/qpid.csv	y	68.563	0.2400	0.00
+classify	classify/se/issues/7/qpid.csv	y leaf10	69.727	0.2014	0.00
+classify	classify/se/issues/7/qpid.csv	y points only	67.215	0.2036	0.00
+regress	regression/mv.csv	frozen	97.062	0.1634	0.00
+regress	regression/mv.csv	y	97.057	0.1433	0.00
+classify	classify/COMPAS53.csv	frozen	77.440	1.8890	0.00
+classify	classify/COMPAS53.csv	y	72.498	0.8768	0.00
+classify	classify/COMPAS53.csv	y leaf10	73.048	0.3896	0.00
+classify	classify/COMPAS53.csv	y points only	73.454	0.5244	0.00
+classify	classify/se/issues/7/ofbiz.csv	frozen	59.852	0.0420	0.00
+classify	classify/se/issues/7/ofbiz.csv	y	61.756	0.5629	0.00
+classify	classify/se/issues/7/ofbiz.csv	y leaf10	63.205	0.2806	0.00
+classify	classify/se/issues/7/ofbiz.csv	y points only	60.720	0.3728	0.00
+classify	classify/electricity.csv	frozen	81.269	0.0303	0.00
+classify	classify/electricity.csv	y	87.829	0.5519	0.00
+classify	classify/electricity.csv	y leaf10	87.264	0.2404	0.00
+classify	classify/electricity.csv	y points only	81.786	0.3547	0.00
