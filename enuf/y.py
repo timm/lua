@@ -1,15 +1,23 @@
 #!/usr/bin/env python3 -B
-# vim: set et ts=2 sw=2 sts=2 cc=75 :
+# vim: set et ts=2 sw=2 sts=2 cc=69 :
 """
-y.py : one tree for optimization, regression, classification
+y.py : grow one tree, then use it to classify, regress or optimize
 (c)2027 Tim Menzies, <timm@ieee.org> MIT License
 
-USAGE: ./y.py [OPTIONS] [COMMANDS]              (read left to right)
+USAGE: ./y.py [OPTIONS] [COMMANDS]        (read left to right)
 
 OPTIONS:
   --seed    random number seed  = 1234567891
   --leaf    fewest rows in leaf = 3
-  --budget  rows to label       = 45
+  --bins    most bins per numeric column = 7
+  --budget  rows to label       = 50
+  --doubt   distrust leaves smaller than this = 5
+  --few     distrust bins smaller than this   = 20
+  --rounds  passes over the bins              = 5
+  --rate    error fixed per pass              = 0.1
+  --top     use at least this many effects    = 5
+  --part    or 1/part of the x columns        = 3
+  --tiny    hide splits worth under this %    = 3
   --show    width.decimals      = 6.0f
   --file    data, as csv = ~/gits/moot/optimize/misc/auto93.csv
 
@@ -17,10 +25,11 @@ COMMANDS:
   --all     run all of the following"""
 
 import os, random, re, sys, traceback
-from math import exp
+from functools import cache
+from math import ceil, exp
 from types import SimpleNamespace as o
 
-# -- read: text to settings, rows ----------------------------------------
+# -- read: text to settings, rows -----------------------------------
 BIG = 1E32
 
 def coerce(s):
@@ -32,34 +41,36 @@ def coerce(s):
 the = o(**{k: coerce(v) for k,v in
            re.findall(r"--(\w+)[^=\n]*= *(\S+)", __doc__)})
 
-def pretty(x):                         # any nested thing, as a string
+def pretty(x):                 # any nested thing, as a string
   if type(x) is float: return format(x, the.show).strip()
   if type(x) is dict:
-    return "{" + ", ".join(f"{k}: {pretty(v)}" for k,v in x.items()) + "}"
-  if type(x) in (list,tuple,set): return f"[{', '.join(map(pretty, x))}]"
+    kvs = [f"{k}: {pretty(v)}" for k,v in x.items()]
+    return "{" + ", ".join(kvs) + "}"
+  if type(x) in (list,tuple,set):
+    return "[" + ", ".join(map(pretty, x)) + "]"
   return str(x)
 
-def cell(x):                           # x, padded to the.show's width
+def cell(x):                   # x, padded to the.show's width
   w = int(the.show.split(".")[0] or 6)
   return f"{x[:w] if type(x) is str else pretty(x):>{w}}"
 
 def csv(f):
   with open(os.path.expanduser(f), encoding="utf-8") as fp:
     for line in fp:
-      if s1:= line.strip(): 
+      if s1 := line.strip():
         yield tuple(coerce(s2.strip()) for s2 in s1.split(","))
 
 def adds(vs, i):
   for v in vs: i.add(v)
   return i
 
-# -- classes: anything polymorphic ---------------------------------------
+# -- classes: anything polymorphic ----------------------------------
 class Pretty:
   def __repr__(i): return i.__class__.__name__ + pretty(i.__dict__)
 
 class Num(Pretty):
   def __init__(i)  : i.n, i.mu, i.m2 = 0, 0, 0
-  def __sub__(i, j):                   # i, without the things in j
+  def __sub__(i, j):           # i, without the things in j
     k    = Num()
     k.n  = i.n - j.n
     k.mu = (i.n*i.mu - j.n*j.mu) / k.n
@@ -70,13 +81,17 @@ class Num(Pretty):
     d     = v - i.mu
     i.mu += d / i.n
     i.m2 += d * (v - i.mu)
-  def spread(i): return i.m2           # n * variance
+  def spread(i): return i.m2   # n * variance
   def mid(i)   : return i.mu
+  def guess(i, _)  : return i.mu
+  def gap(i, a, b) : return abs(norm(i, a) - norm(i, b))
   def show(i)  : return cell(i.mu)
-  def cut(i, xys, of):                 # split is lo <= x < hi
+  def cut(i, xys, of):         # split is lo <= x < hi
     xys, yes = sorted(xys, key=lambda xy: xy[0]), of()
+    step = max(1, len(xys) // the.bins)
+    ok   = {x for x,_ in xys[::step][:the.bins]}
     for n,(x,y) in enumerate(xys):
-      if n and x != xys[n-1][0]: yield yes, -BIG, x
+      if n and x != xys[n-1][0] and x in ok: yield yes, -BIG, x
       yes.add(y)
 
 class Sym(Pretty):
@@ -89,64 +104,63 @@ class Sym(Pretty):
   def add(i, v): i.n += 1; i.has[v] = i.has.get(v, 0) + 1
   def spread(i): return i.n - sum(n*n for n in i.has.values()) / i.n
   def mid(i)   : return max(i.has, key=i.has.get)
-  def show(i)  : k = i.mid(); return f"{cell(100*i.has[k] / i.n)}% {k}"
-  def cut(i, xys, of):                 # split is x == lo == hi
+  def guess(i, k)  : return i.has.get(k, 0) / i.n
+  def gap(i, a, b) : return a != b
+  def show(i):
+    k = i.mid(); return f"{cell(100*i.has[k] / i.n)}% {k}"
+  def cut(i, xys, of):         # split is x == lo == hi
     seen = {}
     for x,y in xys: seen.setdefault(x, of()).add(y)
     for x,yes in seen.items(): yield yes, x, x
 
 class Tbl(Pretty):
-  def __init__(i, src):                # first row of src is the names
+  def __init__(i, src):        # first row of src is the names
     i.names, *rows = src
     i.rows = []
     i.cols = [Num() if s[0].isupper() else Sym() for s in i.names]
-    i.x    = [at for at,s in enumerate(i.names) if s[-1] not in "+-!X"]
-    i.y    = [at for at,s in enumerate(i.names) if s[-1] in "+-"]
+    at_s   = list(enumerate(i.names))
+    i.x    = [at for at,s in at_s if s[-1] not in "+-!X"]
+    i.y    = [at for at,s in at_s if s[-1] in "+-"]
     adds(rows, i)
   def add(i, row):
     i.rows.append(row)
     for col,v in zip(i.cols, row):
       if v != "?": col.add(v)
 
-# -- goals: row to y value ---------------------------------------
-def cache(f):
-    d={}
-    def worker(x):
-       if x not in d: d[x] = f(x)
-       return d[x]
-    return worker
-
+# -- goals: row to y value ------------------------------------------
 def norm(num, v):
   z = (v - num.mu) / ((num.m2 / max(1, num.n - 1)) ** .5 + 1E-32)
   return 1 / (1 + exp(-1.7 * max(-3, min(3, z))))
 
-def yfun(tbl):                         # optimize: 0..100, ideal=0
+def yfun(tbl):                 # optimize: 0..100, ideal=0
   ys = [(at, tbl.names[at][-1] == "+") for at in tbl.y]
   def d2h(row):
     d = [norm(tbl.cols[at], row[at]) - best for at,best in ys]
     return 100 * (sum(x*x for x in d) / len(d)) ** .5
   return cache(d2h)
 
-def klass(tbl):                        # regress, classify: the ! column
+def klass(tbl):                # regress, classify: the ! column
   at = [s[-1] for s in tbl.names].index("!")
   return lambda r: r[at]
 
-# -- tree: split, recurse, show ------------------------------------------
-def bestCut(tbl, y, of):                # best cut of any x column
-  most, out = 1E-12, None
+# -- tree: split, recurse, show -------------------------------------
+def cuts(tbl, y, of):          # {column: (gain, best cut)}
+  out = {}
   for at in tbl.x:
-    xys = [(r[at], y(r)) for r in tbl.rows if r[at] != "?"]
-    all = adds((v for _,v in xys), of())
+    xys  = [(r[at], y(r)) for r in tbl.rows if r[at] != "?"]
+    all  = adds((v for _,v in xys), of())
+    most = 1E-12
     for yes,lo,hi in tbl.cols[at].cut(xys, of):
       if min(yes.n, all.n - yes.n) >= the.leaf:
         g = all.spread() - yes.spread() - (all - yes).spread()
-        if g > most: most, out = g, (at, lo, hi)
+        if g > most: most, out[at] = g, (g, (at, lo, hi))
   return out
 
-def Tree(tbl, y, of):                  # of = Num or Sym; summarizes y
+def Tree(tbl, y, of):          # of = Num or Sym; summarizes y
   tree = o(here=adds(map(y, tbl.rows), of()), tbl=tbl,
-           bin=bestCut(tbl, y, of))
-  if tree.bin:
+           seen=cuts(tbl, y, of), bin=None)
+  if tree.seen:
+    tree.bin = max(tree.seen.values(), key=lambda gc: gc[0])[1]
     yes, no = Tbl([tbl.names]), Tbl([tbl.names])
     for r in tbl.rows: (yes if has(tree.bin, r) else no).add(r)
     tree.yes = Tree(yes, y, of)
@@ -158,26 +172,152 @@ def has(bin, row):
   if row[at] == "?": return False
   return row[at] == lo if lo == hi else lo <= row[at] < hi
 
-def mids(tbl, ats):                    # {column name: middle value}
-  return {tbl.names[at]: tbl.cols[at].mid() for at in ats}
+def gain(tree):                # spread removed by this split
+  if not tree.bin: return 0
+  return tree.here.spread() - (tree.yes.here.spread() +
+                               tree.no.here.spread())
 
-def show(tree, txt="", lvl=0):
+def share(tree, root):         # % of root's spread removed below
+  some = sum(map(gain, nodes(tree)))
+  return 100 * some / (root.here.spread() + 1E-32)
+
+def show(tree, txt="", lvl=0, root=None):
+  root  = root or tree         # skips splits that matter little
   tbl   = tree.tbl
-  goals = mids(tbl, tbl.y)
+  goals = {tbl.names[at]: tbl.cols[at].mid() for at in tbl.y}
+  big   = share(tree, root)
   if lvl == 0:
     y = ([s for s in tbl.names if s[-1] == "!"] or ["d2h"])[0]
     w = len(tree.here.show())
-    print(f"{y[:w]:>{w}} {'n':>4}", *map(cell, goals))
+    print(f"{y[:w]:>{w}} {'n':>4} {'%':>4}", *map(cell, goals))
   print(f"{tree.here.show()} {tree.here.n:4}",
+        f"{big:4.0f}" if big >= the.tiny else "    ",
         *map(cell, goals.values()),
         f" {'|  ' * (lvl-1)}{txt}")
-  if tree.bin:
+  if tree.bin and big >= the.tiny:
     at, lo, hi = tree.bin
     a, b = ("==", "!=") if lo == hi else ("<", ">=")
-    show(tree.yes, f"{tbl.names[at]} {a} {hi}", lvl+1)
-    show(tree.no,  f"{tbl.names[at]} {b} {hi}", lvl+1)
+    show(tree.yes, f"{tbl.names[at]} {a} {hi}", lvl+1, root)
+    show(tree.no,  f"{tbl.names[at]} {b} {hi}", lvl+1, root)
 
-# -- tests: demos ------------------------------------------------------
+def strategy(tree):            # {column: % of spread removed}
+  out = {}
+  for t in nodes(tree):
+    if t.bin:
+      s = tree.tbl.names[t.bin[0]]
+      out[s] = out.get(s, 0) + 100*gain(t) / tree.here.spread()
+  return dict(sorted(out.items(), key=lambda kv: -kv[1]))
+
+# -- use the tree: all return {column: effect} ------------------
+def nodes(tree):
+  yield tree
+  if tree.bin: yield from nodes(tree.yes); yield from nodes(tree.no)
+
+def bins(tree):                # from all cuts seen, all nodes
+  seen = {}
+  for t in nodes(tree):
+    for _,(at,lo,hi) in t.seen.values():
+      seen.setdefault((at, lo == hi), set()).add(hi)
+  for (at,sym),vs in seen.items():
+    vs = list(vs) if sym else [-BIG, *sorted(vs), BIG]
+    for lo,hi in zip(vs, vs if sym else vs[1:]): yield at, lo, hi
+
+def steps(tree, row, k=None):  # moves, from root to row's leaf
+  v, out = tree.here.guess(k), {}
+  while tree.bin:
+    at   = tree.bin[0]
+    tree = tree.yes if has(tree.bin, row) else tree.no
+    n    = tree.here.n
+    step = (tree.here.guess(k) - v) * n / (n + the.doubt)
+    out[at] = out.get(at, 0) + step
+    v   += step
+  return out
+
+def Points(rows, y, bins):     # {bin: points}; sums to y
+  mu     = sum(map(y, rows)) / len(rows)
+  error  = [y(r) - mu for r in rows]
+  inside = {b: [n for n,r in enumerate(rows) if has(b, r)]
+            for b in bins}
+  points = dict.fromkeys(inside, 0)
+  for _ in range(the.rounds):
+    for b,ns in inside.items():
+      d = the.rate * sum(error[n] for n in ns) / (len(ns) + the.few)
+      points[b] += d
+      for n in ns: error[n] -= d
+  return points
+
+def gaps(tree, row, want):     # gains, times distance to want
+  return {at: g * (1 if row[at] == "?" else
+                   tree.tbl.cols[at].gap(row[at], want[at]))
+          for at,(g,_) in tree.seen.items() if at in want}
+
+def top(tree, e):              # just the largest effects
+  most = max(the.top, ceil(len(tree.tbl.x) / the.part))
+  ats  = sorted(e, key=lambda at: -abs(e[at]))
+  return {at: e[at] for at in ats[:most] if e[at]}
+
+# -- three tasks: tree first, then add, vote, or set ----------------
+# why(row) = the effects used. Answers come only from those.
+def total(start, effects): return start + sum(effects.values())
+
+def regressor(tbl, y):         # row -> start, effects
+  tree = Tree(tbl, y, Num)
+  return lambda row: (tree.here.mu, top(tree, steps(tree, row)))
+
+def classifier(tbl, y):        # row -> {class: (start, effects)}
+  tree   = Tree(tbl, y, Sym)
+  bs     = list(bins(tree))
+  points = {k: Points(tbl.rows, lambda r: y(r) == k, bs)
+            for k in tree.here.has}
+  def one(row, k, held):
+    e = {at: v/2 for at,v in steps(tree, row, k).items()}
+    for b in held: e[b[0]] = e.get(b[0], 0) + points[k][b]
+    return tree.here.guess(k), top(tree, e)
+  def why(row):
+    held = [b for b in bs if has(b, row)]
+    return {k: one(row, k, held) for k in points}
+  return why
+
+def optimizer(tbl, y):         # row -> {column: (gap, new value)}
+  tree = best = Tree(tbl, y, Num)
+  while best.bin:
+    best = min(best.yes, best.no, key=lambda t: t.here.mu)
+  want = {at: snap(tbl, at, best.tbl.cols[at].mid())
+          for at in tree.seen if best.tbl.cols[at].n}
+  def why(row):
+    e = top(tree, gaps(tree, row, want))
+    return {at: (e[at], want[at]) for at in e}
+  return why
+
+def regress(tbl, y):           # row -> number
+  why = regressor(tbl, y)
+  return lambda row: total(*why(row))
+
+def classify(tbl, y):          # row -> {class: score}
+  why = classifier(tbl, y)
+  return lambda row: {k: total(*why1) for k,why1 in why(row).items()}
+
+def optimize(tbl, y):          # row -> better row
+  why = optimizer(tbl, y)
+  def plan(row):
+    new = why(row)
+    return [new[at][1] if at in new else v
+            for at,v in enumerate(row)]
+  return plan
+
+def tactics(tbl, row, start, effects, scale=1): # print the sum
+  v = start
+  print(f"{'':>8} {scale*v:8.1f}  start: the average")
+  for at,d in effects.items():
+    v += d
+    print(f"{scale*d:+8.1f} {scale*v:8.1f} ",
+          f"{tbl.names[at]} = {row[at]}")
+
+def snap(tbl, at, v):          # nearest value seen in column
+  return min((r[at] for r in tbl.rows if r[at] != "?"),
+             key=lambda u: tbl.cols[at].gap(u, v))
+
+# -- tests: demos ---------------------------------------------------
 def test_h():
   "show help"
   print(__doc__)
@@ -198,8 +338,10 @@ def test_tbl():
 
 def demo(file, goal, of):
   names,*rows = csv(file)
-  tbl = Tbl([names, *random.sample(rows, min(the.budget, len(rows)))])
-  show(Tree(tbl, goal(tbl), of))
+  few  = random.sample(rows, min(the.budget, len(rows)))
+  tbl  = Tbl([names, *few])
+  tree = Tree(tbl, goal(tbl), of)
+  show(tree); print("\n%:", pretty(strategy(tree)))
 
 def test_ytree():
   "optimize: goals are the + and - columns"
@@ -213,7 +355,46 @@ def test_ktree():
   "classify: goal is a symbolic ! column"
   demo("~/gits/moot/classify/diabetes.csv", klass, Sym)
 
-# -- main: run the command line ------------------------------------------
+def half(file):                # train table, test rows
+  names,*rows = csv(file)
+  random.shuffle(rows)
+  n = min(1000, len(rows) // 2)
+  return Tbl([names, *rows[:n]]), rows[n:2*n]
+
+def test_regress():
+  "test error, as % of guessing the mean; why, for one row"
+  tbl,rows = half("~/gits/moot/regression/housing.csv")
+  y = klass(tbl); mu = tbl.cols[tbl.names.index("CLASS!")].mu
+  why = regressor(tbl, y)
+  print(cell(100 * sum(abs(total(*why(r)) - y(r)) for r in rows)
+                 / sum(abs(mu - y(r)) for r in rows)), "% error\n")
+  tactics(tbl, rows[0], *why(rows[0]))
+  print("actual:", y(rows[0]))
+
+def test_classify():
+  "% of test rows given the right class; why, for one row"
+  tbl,rows = half("~/gits/moot/classify/diabetes.csv")
+  y = klass(tbl); why = classifier(tbl, y)
+  def best(r): d = why(r); return max(d, key=lambda k: total(*d[k]))
+  right = sum(best(r) == y(r) for r in rows)
+  print(cell(100 * right / len(rows)), "% right")
+  for k,why1 in why(rows[0]).items():
+    print("\n" + k); tactics(tbl, rows[0], *why1, 100)
+  print("\nguess:", best(rows[0]), "actual:", y(rows[0]))
+
+def test_optimize():
+  "what to change, for a few test rows"
+  tbl,rows = half(the.file)
+  few = Tbl([tbl.names, *tbl.rows[:the.budget]])
+  y   = yfun(few); why = optimizer(few, y)
+  all = Tree(few, y, Num).here
+  for r in rows[:3]:
+    print(f"\nnow {y(r):.0f} (0 = ideal, average = {all.mu:.0f})")
+    for at,(g,new) in why(r).items():
+      print(f"  {100*g/all.spread():4.0f} ",
+            f"{few.names[at]}: {r[at]} -> {new}")
+
+# -- main: run the command line ------------------------------------
 def run(f, the, pre=""):
   print(pre, end=""); random.seed(the.seed)
   try: f(); return 0
@@ -223,7 +404,8 @@ def cli(the, g):
   d, todo, bad = vars(the), sys.argv[1:] or ['-h'], 0
   while todo:
     k = todo.pop(0).lstrip('-')
-    if k == 'all': todo = [s[5:] for s in g if s[:5] == 'test_'] + todo
+    if k == 'all':
+      todo = [s[5:] for s in g if s[:5] == 'test_'] + todo
     elif f := g.get('test_' + k) : bad += run(f, the, f'\n# {k}\n')
     elif type(d.get(k)) is bool  : d[k] = not d[k]
     elif k in d and todo         : d[k] = coerce(todo.pop(0))
