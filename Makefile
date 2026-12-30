@@ -128,6 +128,8 @@ docs/%.tex : docs/%.md ## render markdown -> latex (uses fun listings)
 	 } > $@
 	@echo "wrote $@ (companion: etc/fun-listings.tex -> upload as fun.tex)"
 
+~/tmp/%.pdf : Font = 4.5
+
 ~/tmp/%.pdf : %.lua Makefile $I/etc/lua.ssh
 	@echo "pdfing : $@ ... "
 	@a2ps -Bj --landscape --line-numbers=1 --highlight-level=normal \
@@ -136,6 +138,15 @@ docs/%.tex : docs/%.md ## render markdown -> latex (uses fun listings)
 		--font-size=$(Font) --columns $(Cols) \
 		-o - $< | ps2pdf - $@
 	open $@
+
+~/tmp/%.pdf : %.py
+	@echo "pdfing : $@ ... "
+	@a2ps -Bj --landscape --line-numbers=1 --highlight-level=normal \
+		--borders=no --pro=color --right-footer="" --left-footer=""  \
+		--pretty-print=python --footer="page %p." -M letter \
+		--font-size=$(Font) --columns $(Cols) \
+		-o - $< | ps2pdf - $@
+	@open $@
 
 F ?= at.lua
 check: ## luacheck a .lua file (var: F)
