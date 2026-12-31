@@ -1,0 +1,30 @@
+% Real rows from https://github.com/timm/moot: optimize/misc/auto93.csv, classify/weather.csv
+% (Spaces were added to line up the columns.)
+\begin{table}[!t]
+\caption{Samples of our data. Names say how to use each column.}\label{tab:moot}
+\footnotesize
+{\bf (a) Optimize:} find lighter, faster, thriftier cars.
+\begin{verbatim}
+Clndrs,Volume,HpX,Model,origin,Lbs-,Acc+,Mpg+
+8,     318,   150,73,   1,     4237,14.5,10
+6,     200,   ?,  74,   1,     2875,17,  20
+4,     97,    88, 73,   3,     2279,19,  20
+4,     86,    65, 80,   3,     2110,17.9,50
+\end{verbatim}
+{\bf (b) Classify:} is this a good day to play golf?
+\begin{verbatim}
+outlook, Temp,Humid,windy,play!
+sunny,   85,  85,   FALSE,no
+overcast,83,  86,   FALSE,yes
+\end{verbatim}
+\begin{tabular}{@{}ll@{}}\toprule
+in a column name & means\\\midrule
+upper case first letter ({\tt Volume}) & numbers\\
+lower case first letter ({\tt origin}) & symbols (1,2,3 = USA, EU, Japan)\\
+ends with {\tt +} or {\tt -} ({\tt Mpg+}, {\tt Lbs-}) & goals: maximize, or minimize\\
+ends with {\tt !} ({\tt play!}) & goal: the value to predict\\
+ends with {\tt X} ({\tt HpX}) & ignore this column\\
+anything else & an input\\\midrule
+{\tt ?} (in a row) & unknown value\\\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,35 @@
+\subsection{Score: the details}\label{c3:read}
+Recall that scores say how much each column matters for one row.
+
+\noindent{\bf Regression} scores the branches. As seen above, each branch moves our guess towards the
+mean $\mu$ of the rows in that branch. But a mean from only a few rows is hard to trust. So, for a branch with $n$ rows:
+\[ \mathit{score} = (\mu - \mathit{guess})\cdot\frac{n}{n+\text{\tt DOUBT}} \]
+Here, {\em guess} starts at the mean of all the training rows, then each score is added to it. With {\tt DOUBT}${=}5$, a
+branch of 3 rows moves the guess by only $3/8=38\%$ of the way, while large branches are hardly changed (in the
+above example, the $-6.4$ and $-2.4$ become $-6.3$ and $-2.5$, so we predict 15.1 and not 15.0).
+If a column is used many times on the way to a leaf, we add up its scores.
+
+\noindent{\bf Classification} scores the branches and the bins. Branches are scored as above, once per class, using
+the frequency of that class instead of the mean. Those scores are then halved, since the bins also get a say.
+
+Bins let us score columns that the tree never used. While growing the tree, ENUF tries every column at every node.
+Most learners only keep the winner. ENUF remembers the best division found for each column. These divide
+each column into bins (and symbolic columns have one bin per remembered symbol). To score those bins for one class,
+we give each training row an {\em error}; i.e.\ 1 if it is in that class (else 0), less the frequency of that class.
+Then we visit each bin and, if it holds $n$ rows, compute
+\[ d = \text{\tt RATE}\cdot\frac{\sum \mathit{error}}{n+\text{\tt FEW}} \]
+We add $d$ to the score of that bin, then subtract $d$ from the error of its rows. Hence, later bins
+only score what earlier bins could not explain. This repeats {\tt ROUNDS}${=}5$ times. Note that all this is done once, using just the training rows.
+After that, each test row looks up the scores of the bins that hold it.
+
+\noindent{\bf Optimization} scores each column by how much it matters, times how far it has to move:
+\[ \mathit{score} = \mathit{gain}\cdot\mathit{gap} \]
+Here, {\em gain} is how much spread is removed by the best division of that column at the root.
+The {\em gap} is the distance, 0 to 1, from this row to the middle value of the best leaf\footnote{Numbers are
+first normalized 0..1, as done above for the goals. For symbols, the gap is 0 if they are the same,
+else 1. For unknown values, the gap is 1.}.
+For example, our large car has 8 cylinders while the best leaf has 4. That gap is .74, so {\tt Clndrs} scores $47\times.74\approx 35$.
+Columns that are already at the middle value score zero.
+
+\noindent{\bf Keep a few:} Finally, all tasks sort the columns by the size of their scores (ignoring the sign), then keep the largest
+$\max(\text{\tt TOP},\lceil |x|/\text{\tt PART}\rceil)$; i.e.\ five or, if more, a third of the $x$ columns.
