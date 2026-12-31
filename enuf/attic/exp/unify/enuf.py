@@ -155,6 +155,7 @@ def norm(num, v):
   return 1 / (1 + exp(-1.7 * max(-3, min(3, z))))
 
 def yfun(tbl):                 # optimize: 0..100, ideal=0
+  # y(r) = 100 * √( Σj (v'j - wj)² / m )                   (Sec. 3.1)
   ys = [(at, tbl.names[at][-1] == "+") for at in tbl.y]
   def d2h(row):
     d = [norm(tbl.cols[at], row[at]) - best for at,best in ys]
@@ -186,6 +187,8 @@ def Tree(tbl, y, of, at=None): # at = column tested to get here
   return tree
 
 def treeSplit(tbl, y, of):     # removes most spread; None if none do
+  # spread(b) - (|b1|*spread(b1) + |b2|*spread(b2)) / |b|     (Eq. 4)
+  # (here, all spreads are already multiplied by their |b|)
   most, out = 1E-12, None
   for at in tbl.x:
     xys = [(r[at], y(r)) for r in tbl.rows if r[at] != "?"]
@@ -211,6 +214,7 @@ def Bin(at, test=None):        # rows and score are filled in later
 
 # -- 2. score: how much of its rows' errors can each bin fix? ------
 def modelScore(model, y):
+  # at first, error(r) = y(r) - μ                             (Eq. 5)
   rows, here = model.tbl.rows, model.tree.here
   for n,row in enumerate(rows):
     for b in modelBins(model, row): b.rows.append(n)
@@ -239,6 +243,8 @@ def treeNodes(tree):           # parents before children
     yield from treeNodes(tree.no)
 
 def modelScoreFix(bins, error, rate, k): # the one rule, all tasks
+  # d(b) = RATE * Σ[r∈b] error(r)/|b| * |b|/(|b| + FEW)       (Eq. 6)
+  # score(b) ← score(b) + d(b); error(r) ← error(r) - d(b)     (Eq. 7)
   for b in bins: b.score[k] = 0
   for _ in range(the.rounds):
     for b in bins:
@@ -260,15 +266,18 @@ def classify(tbl, y):          # row -> {class: total}
                       for k in model.tree.here.klasses()}
 
 def modelGuess(model, row, k=None): # average, plus top totals
+  # guess(r) = μ + Σa total(a,r), for the top columns a       (Eq. 9)
   return model.tree.here.mean(k) + sum(
            modelTop(model, modelTotals(model, row, k)).values())
 
 def modelTop(model, totals):   # just the largest totals
+  # keep = max(TOP, ⌈|x|/PART⌉)                              (Eq. 10)
   keep = max(the.top, ceil(len(model.tbl.x) / the.part))
   ats  = sorted(totals, key=lambda at: -abs(totals[at]))
   return {at: totals[at] for at in ats[:keep] if totals[at]}
 
 def modelTotals(model, row, k=None): # {column: total}
+  # total(a,r) = Σ score(b), for bins b∋r that test a         (Eq. 8)
   out = {}
   for b in modelBins(model, row):
     out[b.at] = out.get(b.at, 0) + b.score.get(k, 0)
