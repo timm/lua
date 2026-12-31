@@ -126,7 +126,7 @@ def pmap(f, xs):               # run f on many cores, biggest first
 ALL, C, O = TASKS, TASKS[1:2], TASKS[2:]
 MANY      = 10**6
 
-def justColumnBins(model, row):    # as modelBins, but skip the tree
+def justColumnBins(model, row): # as modelBins, but skip the tree
   return [b for b in model.columnBins if has(b.test, row)]
 
 MAIN = {"ENUF"          : (ALL, {}, {}),
@@ -186,6 +186,12 @@ def rivals(rows):              # saved scores, for the same tables
       if r[:4] in seen: out[r[:5]] = r
   return list(out.values())
 
+def runtimes(rows):            # secs to learn, then apply; all folds
+  print("\ntotal secs, over all tables")
+  for (who,),rs in groups(rows, 4).items():
+    print(f"  {who:15}{10 * sum(r[6] for r in rs):9.1f}  "
+          f"({len({(r[1], r[3]) for r in rs})} problems)")
+
 def run_all(set, file, f=main):
   t0   = time.time()
   rows = [r for rs in pmap(f, jobs(set)) for r in rs]
@@ -201,7 +207,7 @@ def groups(rows, *ats):        # {(values of ats): rows}
 
 def report(rows):              # who wins, for each task and kind?
   print(f"\n{'task':9}{'kind':6}{'sets':>5}  {'who':9}{'rank':>4}",
-        f"{'mean':>6}{'sd':>5}{'secs':>9}{'changes':>8}")
+        f"{'mean':>6}{'sd':>5}{'secs':>9}{'total':>9}{'changes':>8}")
   for (task,kind),rs in sorted(groups(rows, 1, 2).items()):
     who  = {k[0]: v for k,v in groups(rs, 4).items()}
     ranks = rank({k: [-r[5] for r in v] for k,v in who.items()})
@@ -210,7 +216,8 @@ def report(rows):              # who wins, for each task and kind?
       xs = adds([r[5] for r in who[k]], Num())
       sd = (xs.m2 / max(1, xs.n - 1)) ** .5
       print(f"{task:9}{kind:6}{xs.n:5}  {k:9}{ranks[k]:4}",
-            f"{xs.mu:6.1f}{sd:5.0f}{median(r[6] for r in who[k]):9.3f}",
+            f"{xs.mu:6.1f}{sd:5.0f}{median(r[6] for r in who[k]):9.3f}"
+            f"{10 * sum(r[6] for r in who[k]):9.1f}", # all folds
             f"{mean(r[7] for r in who[k]):7.1f}" if task[0] == "o"
             else "")
 
@@ -243,7 +250,7 @@ def test_rq2():
   "is enuf fast? secs per fold, one table at a time (slow to run)"
   was, the.jobs = the.jobs, 1
   rows = run_all("design", "rq2"); the.jobs = was
-  rows += rivals(rows)
+  rows += rivals(rows); report(rows); runtimes(rows)
   for (task,),rs in groups(rows, 1).items():
     print(f"\n{task}, median secs per fold")
     for (who,),rs1 in groups(rs, 4).items():
@@ -295,6 +302,8 @@ def test_rq5():
 
 def test_rq6():
   "do these results hold on tables never used to design enuf?"
-  rows = run_all("holdout", "rq6"); report(rows + rivals(rows))
+  was, the.jobs = the.jobs, 1  # one at a time, for clean runtimes
+  rows = run_all("holdout", "rq6"); the.jobs = was
+  rows += rivals(rows); report(rows); runtimes(rows)
 
 if __name__ == "__main__": cli(the, globals())

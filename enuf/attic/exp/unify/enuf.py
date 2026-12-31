@@ -281,7 +281,7 @@ def optimize(tbl, y):          # row -> better row
   def plan(row):
     worse = {at: s - goal.get(at, 0)
              for at,s in modelTotals(model, row).items()
-             if s > goal.get(at, 0) and want[at] not in ("?", row[at])}
+             if s > goal.get(at,0) and want[at] not in ("?",row[at])}
     new = modelTop(model, worse)
     return [want[at] if at in new else v for at,v in enumerate(row)]
   return plan
@@ -301,12 +301,12 @@ def optimizeSnap(tbl, at, v):  # nearest value seen in column
   return min((r[at] for r in tbl.rows if r[at] != "?"),
              key=lambda u: tbl.cols[at].gap(u, v))
 
-# -- show the tree; explain one guess ------------------------------
-def treeShow(tree, txt="", lvl=0, root=None):
+# -- explain: all the data (strategy), one row (tactics) -----------
+def strategy(tree, txt="", lvl=0, root=None):
   root  = root or tree         # skips splits that matter little
   tbl   = tree.tbl
   goals = {tbl.names[at]: tbl.cols[at].mid() for at in tbl.y}
-  big   = treeShowShare(tree, root)
+  big   = strategyShare(tree, root)
   if lvl == 0:
     y = ([s for s in tbl.names if s[-1] == "!"] or ["d2h"])[0]
     w = len(tree.here.show())
@@ -318,19 +318,19 @@ def treeShow(tree, txt="", lvl=0, root=None):
   if tree.split and big >= the.tiny:
     at, lo, hi = tree.split
     a, b = ("==", "!=") if lo == hi else ("<", ">=")
-    treeShow(tree.yes, f"{tbl.names[at]} {a} {hi}", lvl+1, root)
-    treeShow(tree.no,  f"{tbl.names[at]} {b} {hi}", lvl+1, root)
+    strategy(tree.yes, f"{tbl.names[at]} {a} {hi}", lvl+1, root)
+    strategy(tree.no,  f"{tbl.names[at]} {b} {hi}", lvl+1, root)
 
-def treeShowShare(tree, root): # % of root's spread removed below
-  some = sum(map(treeShowWorth, treeNodes(tree)))
+def strategyShare(tree, root): # % of root's spread removed below
+  some = sum(map(strategyWorth, treeNodes(tree)))
   return 100 * some / (root.here.spread() + 1E-32)
 
-def treeShowWorth(tree):       # spread removed by this split
+def strategyWorth(tree):       # spread removed by this split
   if not tree.split: return 0
   return tree.here.spread() - (tree.yes.here.spread() +
                                tree.no.here.spread())
 
-def modelExplain(model, row, k=None, scale=1): # why that guess?
+def tactics(model, row, k=None, scale=1): # why that guess?
   v = model.tree.here.mean(k)
   print(f"{'':>8} {scale*v:8.1f}  start: the average")
   for at,d in modelTop(model, modelTotals(model, row, k)).items():

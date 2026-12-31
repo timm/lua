@@ -66,7 +66,7 @@ def demo(file, goal, of):
   names,*rows = csv(file)
   few  = random.sample(rows, min(the.budget, len(rows)))
   tbl  = Tbl([names, *few])
-  treeShow(Tree(tbl, goal(tbl), of))
+  strategy(Tree(tbl, goal(tbl), of))
 
 def test_ytree():
   "show a tree for optimization (goals: + and - columns)"
@@ -94,7 +94,7 @@ def test_regress():
   err = 100 * (sum(abs(modelGuess(model, r) - y(r)) for r in rows) /
                sum(abs(mu - y(r)) for r in rows))
   print(cell(err), "% error\n")
-  modelExplain(model, rows[0])
+  tactics(model, rows[0])
   print("actual:", y(rows[0]))
   assert err < 100
 
@@ -107,7 +107,7 @@ def test_classify():
   print(cell(right), "% right")
   model = Model(tbl, y, Sym)
   for k in model.tree.here.klasses():
-    print(f"\n{k}"); modelExplain(model, rows[0], k, 100)
+    print(f"\n{k}"); tactics(model, rows[0], k, 100)
   print("\nguess:", best(rows[0]), "actual:", y(rows[0]))
   assert right > 50
 
