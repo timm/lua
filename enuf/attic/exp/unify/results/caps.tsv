@@ -1,0 +1,720 @@
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	frozen	1	9.4345	0.0242	1.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	frozen	2	15.2252	0.0111	2.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	frozen	3	19.3442	0.0100	3.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	frozen	4	23.9828	0.0075	4.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	frozen	5	27.4771	0.0078	5.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	frozen	all	32.3604	0.0073	11.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	one rule	1	9.5796	0.0321	1.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	one rule	2	13.4455	0.0196	2.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	one rule	3	16.0279	0.0124	3.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	one rule	4	16.9647	0.0121	4.0000
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	one rule	5	22.4047	0.0113	4.9990
+nonse	optimize/behavior_data/WA_Fn-UseC_-HR-Employee-Attrition.csv	one rule	all	30.0004	0.0119	10.4660
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	frozen	1	14.1153	0.0062	1.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	frozen	2	21.9771	0.0044	2.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	frozen	3	32.6143	0.0034	3.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	frozen	4	43.6894	0.0045	4.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	frozen	5	48.7864	0.0041	5.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	frozen	all	57.0954	0.0043	9.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	one rule	1	11.5708	0.0089	1.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	one rule	2	19.7550	0.0063	2.0000
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	one rule	3	21.4079	0.0070	2.9951
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	one rule	4	26.2568	0.0060	3.9679
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	one rule	5	33.6173	0.0046	4.9088
+nonse	optimize/behavior_data/player_statistics_cleaned_final.csv	one rule	all	51.8498	0.0059	8.1375
+nonse	optimize/behavior_data/student_dropout.csv	frozen	1	5.3197	0.0040	1.0000
+nonse	optimize/behavior_data/student_dropout.csv	frozen	2	9.8118	0.0032	2.0000
+nonse	optimize/behavior_data/student_dropout.csv	frozen	3	13.8311	0.0035	3.0000
+nonse	optimize/behavior_data/student_dropout.csv	frozen	4	19.9783	0.0029	4.0000
+nonse	optimize/behavior_data/student_dropout.csv	frozen	5	21.5151	0.0027	5.0000
+nonse	optimize/behavior_data/student_dropout.csv	frozen	all	34.8734	0.0030	10.9990
+nonse	optimize/behavior_data/student_dropout.csv	one rule	1	3.5464	0.0079	1.0000
+nonse	optimize/behavior_data/student_dropout.csv	one rule	2	8.7479	0.0071	2.0000
+nonse	optimize/behavior_data/student_dropout.csv	one rule	3	12.5308	0.0048	3.0000
+nonse	optimize/behavior_data/student_dropout.csv	one rule	4	17.6140	0.0053	4.0000
+nonse	optimize/behavior_data/student_dropout.csv	one rule	5	20.8058	0.0056	5.0000
+nonse	optimize/behavior_data/student_dropout.csv	one rule	all	31.7998	0.0055	10.6380
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	frozen	1	2.7416	0.0138	1.0000
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	frozen	2	6.3965	0.0060	1.9950
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	frozen	3	20.8262	0.0056	2.9740
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	frozen	4	55.6745	0.0051	3.9190
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	frozen	5	81.1777	0.0048	4.8150
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	frozen	all	86.4623	0.0049	6.4840
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	one rule	1	10.1619	0.0167	0.9800
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	one rule	2	18.2032	0.0102	1.9270
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	one rule	3	27.8298	0.0087	2.8230
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	one rule	4	45.2594	0.0072	3.6770
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	one rule	5	68.7674	0.0064	4.4840
+nonse	optimize/financial_data/WA_Fn-UseC_-Telco-Customer-Churn.csv	one rule	all	89.3113	0.0098	5.9850
+nonse	optimize/health_data/Life_Expectancy_Data.csv	frozen	1	13.1896	0.0230	1.0000
+nonse	optimize/health_data/Life_Expectancy_Data.csv	frozen	2	27.5369	0.0129	2.0000
+nonse	optimize/health_data/Life_Expectancy_Data.csv	frozen	3	42.8992	0.0107	3.0000
+nonse	optimize/health_data/Life_Expectancy_Data.csv	frozen	4	56.5065	0.0098	4.0000
+nonse	optimize/health_data/Life_Expectancy_Data.csv	frozen	5	64.6862	0.0108	5.0000
+nonse	optimize/health_data/Life_Expectancy_Data.csv	frozen	all	74.2702	0.0086	7.0000
+nonse	optimize/health_data/Life_Expectancy_Data.csv	one rule	1	9.3244	0.0323	1.0000
+nonse	optimize/health_data/Life_Expectancy_Data.csv	one rule	2	18.0453	0.0186	1.9990
+nonse	optimize/health_data/Life_Expectancy_Data.csv	one rule	3	25.3924	0.0219	2.9950
+nonse	optimize/health_data/Life_Expectancy_Data.csv	one rule	4	34.6748	0.0137	3.9770
+nonse	optimize/health_data/Life_Expectancy_Data.csv	one rule	5	44.0427	0.0137	4.9390
+nonse	optimize/health_data/Life_Expectancy_Data.csv	one rule	all	59.4445	0.0125	6.7500
+nonse	optimize/misc/Car_price_cleaned.csv	frozen	1	0.1502	0.0195	1.0000
+nonse	optimize/misc/Car_price_cleaned.csv	frozen	2	0.1866	0.0151	2.0000
+nonse	optimize/misc/Car_price_cleaned.csv	frozen	3	0.8883	0.0151	3.0000
+nonse	optimize/misc/Car_price_cleaned.csv	frozen	4	1.2662	0.0105	4.0000
+nonse	optimize/misc/Car_price_cleaned.csv	frozen	5	2.6336	0.0096	5.0000
+nonse	optimize/misc/Car_price_cleaned.csv	frozen	all	22.0003	0.0111	13.0000
+nonse	optimize/misc/Car_price_cleaned.csv	one rule	1	0.2767	0.0241	1.0000
+nonse	optimize/misc/Car_price_cleaned.csv	one rule	2	0.4378	0.0166	2.0000
+nonse	optimize/misc/Car_price_cleaned.csv	one rule	3	1.0293	0.0167	2.9990
+nonse	optimize/misc/Car_price_cleaned.csv	one rule	4	1.4120	0.0181	3.9940
+nonse	optimize/misc/Car_price_cleaned.csv	one rule	5	2.0051	0.0165	4.9880
+nonse	optimize/misc/Car_price_cleaned.csv	one rule	all	17.6326	0.0145	12.5930
+nonse	optimize/misc/Wine_quality.csv	frozen	1	7.1483	0.0122	1.0000
+nonse	optimize/misc/Wine_quality.csv	frozen	2	12.1644	0.0073	2.0000
+nonse	optimize/misc/Wine_quality.csv	frozen	3	13.6898	0.0055	3.0000
+nonse	optimize/misc/Wine_quality.csv	frozen	4	16.4677	0.0043	4.0000
+nonse	optimize/misc/Wine_quality.csv	frozen	5	16.4502	0.0040	5.0000
+nonse	optimize/misc/Wine_quality.csv	frozen	all	16.4502	0.0041	5.0000
+nonse	optimize/misc/Wine_quality.csv	one rule	1	5.6175	0.0176	1.0000
+nonse	optimize/misc/Wine_quality.csv	one rule	2	10.0282	0.0097	2.0000
+nonse	optimize/misc/Wine_quality.csv	one rule	3	11.8552	0.0106	2.9860
+nonse	optimize/misc/Wine_quality.csv	one rule	4	15.8189	0.0083	3.9380
+nonse	optimize/misc/Wine_quality.csv	one rule	5	16.4843	0.0080	4.8080
+nonse	optimize/misc/Wine_quality.csv	one rule	all	16.4843	0.0070	4.8080
+nonse	optimize/misc/auto93.csv	frozen	1	21.9117	0.0018	0.9990
+nonse	optimize/misc/auto93.csv	frozen	2	50.4495	0.0019	1.9710
+nonse	optimize/misc/auto93.csv	frozen	3	61.2700	0.0020	2.7570
+nonse	optimize/misc/auto93.csv	frozen	4	66.3090	0.0022	3.2020
+nonse	optimize/misc/auto93.csv	frozen	5	66.3090	0.0017	3.2020
+nonse	optimize/misc/auto93.csv	frozen	all	66.3090	0.0017	3.2020
+nonse	optimize/misc/auto93.csv	one rule	1	27.2432	0.0044	0.9740
+nonse	optimize/misc/auto93.csv	one rule	2	48.5596	0.0029	1.8510
+nonse	optimize/misc/auto93.csv	one rule	3	56.9202	0.0047	2.5070
+nonse	optimize/misc/auto93.csv	one rule	4	66.2817	0.0029	2.9190
+nonse	optimize/misc/auto93.csv	one rule	5	66.2817	0.0031	2.9190
+nonse	optimize/misc/auto93.csv	one rule	all	66.2817	0.0030	2.9190
+nonse	optimize/misc/multiLabel.csv	frozen	1	6.4539	0.0082	1.0000
+nonse	optimize/misc/multiLabel.csv	frozen	2	11.8573	0.0065	2.0000
+nonse	optimize/misc/multiLabel.csv	frozen	3	20.8518	0.0087	3.0000
+nonse	optimize/misc/multiLabel.csv	frozen	4	33.1738	0.0052	4.0000
+nonse	optimize/misc/multiLabel.csv	frozen	5	49.2980	0.0063	5.0000
+nonse	optimize/misc/multiLabel.csv	frozen	all	98.0550	0.0046	16.0000
+nonse	optimize/misc/multiLabel.csv	one rule	1	4.0535	0.0162	1.0000
+nonse	optimize/misc/multiLabel.csv	one rule	2	8.5855	0.0109	2.0000
+nonse	optimize/misc/multiLabel.csv	one rule	3	14.6302	0.0092	2.9990
+nonse	optimize/misc/multiLabel.csv	one rule	4	24.4911	0.0104	3.9970
+nonse	optimize/misc/multiLabel.csv	one rule	5	35.5182	0.0079	4.9950
+nonse	optimize/misc/multiLabel.csv	one rule	all	96.3071	0.0059	14.7910
+nonse	optimize/rl/A2C_Acrobot.csv	frozen	1	5.3200	0.0037	1.0000
+nonse	optimize/rl/A2C_Acrobot.csv	frozen	2	5.6954	0.0033	2.0000
+nonse	optimize/rl/A2C_Acrobot.csv	frozen	3	5.5552	0.0035	3.0000
+nonse	optimize/rl/A2C_Acrobot.csv	frozen	4	2.5018	0.0031	4.0000
+nonse	optimize/rl/A2C_Acrobot.csv	frozen	5	-0.3771	0.0035	5.0000
+nonse	optimize/rl/A2C_Acrobot.csv	frozen	all	-0.3771	0.0037	5.0000
+nonse	optimize/rl/A2C_Acrobot.csv	one rule	1	6.9038	0.0058	1.0000
+nonse	optimize/rl/A2C_Acrobot.csv	one rule	2	5.7212	0.0078	1.9980
+nonse	optimize/rl/A2C_Acrobot.csv	one rule	3	6.0291	0.0065	2.9710
+nonse	optimize/rl/A2C_Acrobot.csv	one rule	4	4.1003	0.0051	3.8850
+nonse	optimize/rl/A2C_Acrobot.csv	one rule	5	4.8667	0.0049	4.6480
+nonse	optimize/rl/A2C_Acrobot.csv	one rule	all	4.8667	0.0063	4.6480
+nonse	optimize/rl/A2C_CartPole.csv	frozen	1	12.9110	0.0076	1.0000
+nonse	optimize/rl/A2C_CartPole.csv	frozen	2	17.0488	0.0063	2.0000
+nonse	optimize/rl/A2C_CartPole.csv	frozen	3	18.7262	0.0036	3.0000
+nonse	optimize/rl/A2C_CartPole.csv	frozen	4	17.0428	0.0029	4.0000
+nonse	optimize/rl/A2C_CartPole.csv	frozen	5	13.4895	0.0027	5.0000
+nonse	optimize/rl/A2C_CartPole.csv	frozen	all	13.4895	0.0025	5.0000
+nonse	optimize/rl/A2C_CartPole.csv	one rule	1	10.6420	0.0109	0.9990
+nonse	optimize/rl/A2C_CartPole.csv	one rule	2	15.5131	0.0071	1.9820
+nonse	optimize/rl/A2C_CartPole.csv	one rule	3	17.4900	0.0049	2.9240
+nonse	optimize/rl/A2C_CartPole.csv	one rule	4	19.3640	0.0052	3.7420
+nonse	optimize/rl/A2C_CartPole.csv	one rule	5	19.8821	0.0059	4.3390
+nonse	optimize/rl/A2C_CartPole.csv	one rule	all	19.8821	0.0052	4.3390
+nonse	optimize/sales_data/Marketing_Analytics.csv	frozen	1	4.2515	0.0348	1.0000
+nonse	optimize/sales_data/Marketing_Analytics.csv	frozen	2	9.1727	0.0073	2.0000
+nonse	optimize/sales_data/Marketing_Analytics.csv	frozen	3	13.7562	0.0048	3.0000
+nonse	optimize/sales_data/Marketing_Analytics.csv	frozen	4	17.0482	0.0060	4.0000
+nonse	optimize/sales_data/Marketing_Analytics.csv	frozen	5	20.4662	0.0062	5.0000
+nonse	optimize/sales_data/Marketing_Analytics.csv	frozen	all	23.5980	0.0060	11.0000
+nonse	optimize/sales_data/Marketing_Analytics.csv	one rule	1	2.6987	0.0247	1.0000
+nonse	optimize/sales_data/Marketing_Analytics.csv	one rule	2	5.1056	0.0124	1.9950
+nonse	optimize/sales_data/Marketing_Analytics.csv	one rule	3	8.0317	0.0098	2.9820
+nonse	optimize/sales_data/Marketing_Analytics.csv	one rule	4	11.1294	0.0074	3.9560
+nonse	optimize/sales_data/Marketing_Analytics.csv	one rule	5	13.8781	0.0087	4.9020
+nonse	optimize/sales_data/Marketing_Analytics.csv	one rule	all	24.5611	0.0093	8.8500
+nonse	optimize/sales_data/accessories.csv	frozen	1	1.7249	0.0083	0.9990
+nonse	optimize/sales_data/accessories.csv	frozen	2	-0.3307	0.0040	1.9830
+nonse	optimize/sales_data/accessories.csv	frozen	3	-0.7855	0.0031	2.8790
+nonse	optimize/sales_data/accessories.csv	frozen	4	0.6623	0.0032	3.4560
+nonse	optimize/sales_data/accessories.csv	frozen	5	0.1772	0.0028	3.6600
+nonse	optimize/sales_data/accessories.csv	frozen	all	0.1772	0.0036	3.6600
+nonse	optimize/sales_data/accessories.csv	one rule	1	0.8362	0.0117	0.9850
+nonse	optimize/sales_data/accessories.csv	one rule	2	2.3077	0.0069	1.8840
+nonse	optimize/sales_data/accessories.csv	one rule	3	3.2351	0.0072	2.5340
+nonse	optimize/sales_data/accessories.csv	one rule	4	2.8304	0.0058	2.8650
+nonse	optimize/sales_data/accessories.csv	one rule	5	2.8222	0.0054	2.9430
+nonse	optimize/sales_data/accessories.csv	one rule	all	2.8222	0.0045	2.9430
+nonse	optimize/sales_data/dress-up.csv	frozen	1	1.5009	0.0090	1.0000
+nonse	optimize/sales_data/dress-up.csv	frozen	2	4.0034	0.0038	2.0000
+nonse	optimize/sales_data/dress-up.csv	frozen	3	6.8883	0.0039	2.9970
+nonse	optimize/sales_data/dress-up.csv	frozen	4	7.9553	0.0043	3.9880
+nonse	optimize/sales_data/dress-up.csv	frozen	5	11.2012	0.0051	4.9570
+nonse	optimize/sales_data/dress-up.csv	frozen	all	11.7785	0.0054	6.5470
+nonse	optimize/sales_data/dress-up.csv	one rule	1	4.8187	0.0128	1.0000
+nonse	optimize/sales_data/dress-up.csv	one rule	2	7.6249	0.0095	1.9570
+nonse	optimize/sales_data/dress-up.csv	one rule	3	10.2036	0.0085	2.8260
+nonse	optimize/sales_data/dress-up.csv	one rule	4	10.7391	0.0055	3.5560
+nonse	optimize/sales_data/dress-up.csv	one rule	5	9.9336	0.0062	4.0660
+nonse	optimize/sales_data/dress-up.csv	one rule	all	10.4022	0.0079	4.4430
+nonse	optimize/sales_data/socks.csv	frozen	1	74.9143	0.0024	1.0000
+nonse	optimize/sales_data/socks.csv	frozen	2	77.0172	0.0023	1.9470
+nonse	optimize/sales_data/socks.csv	frozen	3	77.0172	0.0023	1.9470
+nonse	optimize/sales_data/socks.csv	frozen	4	77.0172	0.0019	1.9470
+nonse	optimize/sales_data/socks.csv	frozen	5	77.0172	0.0026	1.9470
+nonse	optimize/sales_data/socks.csv	frozen	all	77.0172	0.0045	1.9470
+nonse	optimize/sales_data/socks.csv	one rule	1	74.7126	0.0055	0.9430
+nonse	optimize/sales_data/socks.csv	one rule	2	78.3804	0.0049	1.6510
+nonse	optimize/sales_data/socks.csv	one rule	3	78.3804	0.0033	1.6510
+nonse	optimize/sales_data/socks.csv	one rule	4	78.3804	0.0031	1.6510
+nonse	optimize/sales_data/socks.csv	one rule	5	78.3804	0.0030	1.6510
+nonse	optimize/sales_data/socks.csv	one rule	all	78.3804	0.0045	1.6510
+nonse	optimize/sales_data/wallpaper.csv	frozen	1	5.9430	0.0065	1.0000
+nonse	optimize/sales_data/wallpaper.csv	frozen	2	14.1689	0.0045	2.0000
+nonse	optimize/sales_data/wallpaper.csv	frozen	3	17.7831	0.0043	3.0000
+nonse	optimize/sales_data/wallpaper.csv	frozen	4	20.2701	0.0044	4.0000
+nonse	optimize/sales_data/wallpaper.csv	frozen	5	23.2972	0.0034	4.9990
+nonse	optimize/sales_data/wallpaper.csv	frozen	all	35.5850	0.0043	7.9200
+nonse	optimize/sales_data/wallpaper.csv	one rule	1	7.9880	0.0082	1.0000
+nonse	optimize/sales_data/wallpaper.csv	one rule	2	22.7346	0.0078	2.0000
+nonse	optimize/sales_data/wallpaper.csv	one rule	3	26.1428	0.0066	2.9900
+nonse	optimize/sales_data/wallpaper.csv	one rule	4	28.0422	0.0078	3.9640
+nonse	optimize/sales_data/wallpaper.csv	one rule	5	30.0191	0.0062	4.8920
+nonse	optimize/sales_data/wallpaper.csv	one rule	all	36.8882	0.0089	6.8220
+nonse	optimize/test/dataset120.csv	frozen	1	10.0404	0.0139	1.0000
+nonse	optimize/test/dataset120.csv	frozen	2	16.1424	0.0069	2.0000
+nonse	optimize/test/dataset120.csv	frozen	3	15.8960	0.0062	3.0000
+nonse	optimize/test/dataset120.csv	frozen	4	20.0508	0.0058	4.0000
+nonse	optimize/test/dataset120.csv	frozen	5	25.2734	0.0041	5.0000
+nonse	optimize/test/dataset120.csv	frozen	all	25.2734	0.0040	5.0000
+nonse	optimize/test/dataset120.csv	one rule	1	9.6678	0.0207	0.9870
+nonse	optimize/test/dataset120.csv	one rule	2	11.0180	0.0134	1.9340
+nonse	optimize/test/dataset120.csv	one rule	3	13.0934	0.0097	2.8390
+nonse	optimize/test/dataset120.csv	one rule	4	17.5768	0.0081	3.6600
+nonse	optimize/test/dataset120.csv	one rule	5	18.2078	0.0071	4.3370
+nonse	optimize/test/dataset120.csv	one rule	all	18.2078	0.0069	4.3370
+nonse	optimize/test/dataset600.csv	frozen	1	3.6726	0.0142	1.0000
+nonse	optimize/test/dataset600.csv	frozen	2	13.7511	0.0076	2.0000
+nonse	optimize/test/dataset600.csv	frozen	3	13.8530	0.0062	3.0000
+nonse	optimize/test/dataset600.csv	frozen	4	17.6086	0.0042	4.0000
+nonse	optimize/test/dataset600.csv	frozen	5	22.8623	0.0053	5.0000
+nonse	optimize/test/dataset600.csv	frozen	all	22.8623	0.0043	5.0000
+nonse	optimize/test/dataset600.csv	one rule	1	1.6974	0.0208	0.9990
+nonse	optimize/test/dataset600.csv	one rule	2	3.7904	0.0143	1.9830
+nonse	optimize/test/dataset600.csv	one rule	3	6.3999	0.0085	2.9120
+nonse	optimize/test/dataset600.csv	one rule	4	11.0835	0.0089	3.7200
+nonse	optimize/test/dataset600.csv	one rule	5	14.6398	0.0087	4.3600
+nonse	optimize/test/dataset600.csv	one rule	all	14.6398	0.0140	4.3600
+se	optimize/config/Apache_AllMeasurements.csv	frozen	1	59.1283	0.0014	0.9990
+se	optimize/config/Apache_AllMeasurements.csv	frozen	2	64.6750	0.0013	1.9552
+se	optimize/config/Apache_AllMeasurements.csv	frozen	3	69.0493	0.0020	2.7823
+se	optimize/config/Apache_AllMeasurements.csv	frozen	4	71.1911	0.0017	3.3583
+se	optimize/config/Apache_AllMeasurements.csv	frozen	5	73.6876	0.0017	3.6510
+se	optimize/config/Apache_AllMeasurements.csv	frozen	all	73.6876	0.0015	3.6510
+se	optimize/config/Apache_AllMeasurements.csv	one rule	1	65.8000	0.0021	0.9812
+se	optimize/config/Apache_AllMeasurements.csv	one rule	2	74.7540	0.0027	1.8448
+se	optimize/config/Apache_AllMeasurements.csv	one rule	3	78.1749	0.0028	2.4698
+se	optimize/config/Apache_AllMeasurements.csv	one rule	4	78.0450	0.0025	2.8094
+se	optimize/config/Apache_AllMeasurements.csv	one rule	5	78.8650	0.0022	2.9365
+se	optimize/config/Apache_AllMeasurements.csv	one rule	all	78.8650	0.0015	2.9365
+se	optimize/config/HSMGP_num.csv	frozen	1	46.3096	0.0109	1.0000
+se	optimize/config/HSMGP_num.csv	frozen	2	57.6991	0.0063	1.9980
+se	optimize/config/HSMGP_num.csv	frozen	3	63.9472	0.0050	2.9720
+se	optimize/config/HSMGP_num.csv	frozen	4	68.7225	0.0046	3.8510
+se	optimize/config/HSMGP_num.csv	frozen	5	70.4733	0.0036	4.5470
+se	optimize/config/HSMGP_num.csv	frozen	all	70.4733	0.0041	4.5470
+se	optimize/config/HSMGP_num.csv	one rule	1	53.2585	0.0143	0.9880
+se	optimize/config/HSMGP_num.csv	one rule	2	65.2655	0.0072	1.8860
+se	optimize/config/HSMGP_num.csv	one rule	3	69.8482	0.0076	2.5670
+se	optimize/config/HSMGP_num.csv	one rule	4	73.7937	0.0058	2.9460
+se	optimize/config/HSMGP_num.csv	one rule	5	73.1419	0.0047	3.0850
+se	optimize/config/HSMGP_num.csv	one rule	all	73.1419	0.0043	3.0850
+se	optimize/config/SQL_AllMeasurements.csv	frozen	1	2.1783	0.0111	0.9990
+se	optimize/config/SQL_AllMeasurements.csv	frozen	2	2.0597	0.0062	1.9970
+se	optimize/config/SQL_AllMeasurements.csv	frozen	3	3.5168	0.0060	2.9890
+se	optimize/config/SQL_AllMeasurements.csv	frozen	4	3.1124	0.0057	3.9630
+se	optimize/config/SQL_AllMeasurements.csv	frozen	5	7.0255	0.0050	4.8820
+se	optimize/config/SQL_AllMeasurements.csv	frozen	all	5.0669	0.0069	8.5230
+se	optimize/config/SQL_AllMeasurements.csv	one rule	1	1.8107	0.0125	0.9910
+se	optimize/config/SQL_AllMeasurements.csv	one rule	2	5.2483	0.0085	1.9620
+se	optimize/config/SQL_AllMeasurements.csv	one rule	3	7.6115	0.0082	2.8400
+se	optimize/config/SQL_AllMeasurements.csv	one rule	4	10.3831	0.0089	3.5860
+se	optimize/config/SQL_AllMeasurements.csv	one rule	5	10.9675	0.0068	4.1670
+se	optimize/config/SQL_AllMeasurements.csv	one rule	all	13.1352	0.0083	5.8980
+se	optimize/config/SS-A.csv	frozen	1	53.0013	0.0020	1.0000
+se	optimize/config/SS-A.csv	frozen	2	76.5910	0.0013	1.9700
+se	optimize/config/SS-A.csv	frozen	3	82.9569	0.0021	2.7000
+se	optimize/config/SS-A.csv	frozen	4	82.9569	0.0014	2.7000
+se	optimize/config/SS-A.csv	frozen	5	82.9569	0.0013	2.7000
+se	optimize/config/SS-A.csv	frozen	all	82.9569	0.0016	2.7000
+se	optimize/config/SS-A.csv	one rule	1	59.9453	0.0028	0.9640
+se	optimize/config/SS-A.csv	one rule	2	78.1920	0.0023	1.7790
+se	optimize/config/SS-A.csv	one rule	3	81.2110	0.0023	2.2320
+se	optimize/config/SS-A.csv	one rule	4	81.2110	0.0033	2.2320
+se	optimize/config/SS-A.csv	one rule	5	81.2110	0.0021	2.2320
+se	optimize/config/SS-A.csv	one rule	all	81.2110	0.0026	2.2320
+se	optimize/config/SS-B.csv	frozen	1	66.6910	0.0013	0.9960
+se	optimize/config/SS-B.csv	frozen	2	80.3608	0.0015	1.9300
+se	optimize/config/SS-B.csv	frozen	3	87.7957	0.0016	2.5280
+se	optimize/config/SS-B.csv	frozen	4	87.7957	0.0018	2.5280
+se	optimize/config/SS-B.csv	frozen	5	87.7957	0.0021	2.5280
+se	optimize/config/SS-B.csv	frozen	all	87.7957	0.0013	2.5280
+se	optimize/config/SS-B.csv	one rule	1	60.9994	0.0019	0.9590
+se	optimize/config/SS-B.csv	one rule	2	83.3006	0.0018	1.7340
+se	optimize/config/SS-B.csv	one rule	3	87.8698	0.0022	2.0760
+se	optimize/config/SS-B.csv	one rule	4	87.8698	0.0021	2.0760
+se	optimize/config/SS-B.csv	one rule	5	87.8698	0.0021	2.0760
+se	optimize/config/SS-B.csv	one rule	all	87.8698	0.0020	2.0760
+se	optimize/config/SS-C.csv	frozen	1	43.6047	0.0016	0.9990
+se	optimize/config/SS-C.csv	frozen	2	45.5313	0.0015	1.9750
+se	optimize/config/SS-C.csv	frozen	3	47.9830	0.0022	2.7020
+se	optimize/config/SS-C.csv	frozen	4	47.9830	0.0016	2.7020
+se	optimize/config/SS-C.csv	frozen	5	47.9830	0.0018	2.7020
+se	optimize/config/SS-C.csv	frozen	all	47.9830	0.0022	2.7020
+se	optimize/config/SS-C.csv	one rule	1	44.5806	0.0031	0.9510
+se	optimize/config/SS-C.csv	one rule	2	50.6928	0.0035	1.6870
+se	optimize/config/SS-C.csv	one rule	3	50.2750	0.0033	1.9940
+se	optimize/config/SS-C.csv	one rule	4	50.2750	0.0038	1.9940
+se	optimize/config/SS-C.csv	one rule	5	50.2750	0.0027	1.9940
+se	optimize/config/SS-C.csv	one rule	all	50.2750	0.0023	1.9940
+se	optimize/config/SS-D.csv	frozen	1	23.6903	0.0018	0.9959
+se	optimize/config/SS-D.csv	frozen	2	38.3449	0.0025	1.9173
+se	optimize/config/SS-D.csv	frozen	3	46.1907	0.0016	2.4745
+se	optimize/config/SS-D.csv	frozen	4	46.1907	0.0014	2.4745
+se	optimize/config/SS-D.csv	frozen	5	46.1907	0.0012	2.4745
+se	optimize/config/SS-D.csv	frozen	all	46.1907	0.0014	2.4745
+se	optimize/config/SS-D.csv	one rule	1	32.8949	0.0047	0.9786
+se	optimize/config/SS-D.csv	one rule	2	46.5993	0.0040	1.7439
+se	optimize/config/SS-D.csv	one rule	3	46.4614	0.0040	2.0867
+se	optimize/config/SS-D.csv	one rule	4	46.4614	0.0028	2.0867
+se	optimize/config/SS-D.csv	one rule	5	46.4614	0.0030	2.0867
+se	optimize/config/SS-D.csv	one rule	all	46.4614	0.0026	2.0867
+se	optimize/config/SS-E.csv	frozen	1	7.9170	0.0015	0.9990
+se	optimize/config/SS-E.csv	frozen	2	4.3469	0.0019	1.9610
+se	optimize/config/SS-E.csv	frozen	3	11.5480	0.0018	2.6320
+se	optimize/config/SS-E.csv	frozen	4	11.5480	0.0021	2.6320
+se	optimize/config/SS-E.csv	frozen	5	11.5480	0.0017	2.6320
+se	optimize/config/SS-E.csv	frozen	all	11.5480	0.0014	2.6320
+se	optimize/config/SS-E.csv	one rule	1	15.4660	0.0044	0.9880
+se	optimize/config/SS-E.csv	one rule	2	16.7456	0.0047	1.8920
+se	optimize/config/SS-E.csv	one rule	3	14.1182	0.0049	2.3980
+se	optimize/config/SS-E.csv	one rule	4	14.1182	0.0042	2.3980
+se	optimize/config/SS-E.csv	one rule	5	14.1182	0.0024	2.3980
+se	optimize/config/SS-E.csv	one rule	all	14.1182	0.0030	2.3980
+se	optimize/config/SS-F.csv	frozen	1	20.1480	0.0024	0.9949
+se	optimize/config/SS-F.csv	frozen	2	39.3526	0.0019	1.9214
+se	optimize/config/SS-F.csv	frozen	3	58.5980	0.0017	2.4663
+se	optimize/config/SS-F.csv	frozen	4	58.5980	0.0014	2.4663
+se	optimize/config/SS-F.csv	frozen	5	58.5980	0.0015	2.4663
+se	optimize/config/SS-F.csv	frozen	all	58.5980	0.0018	2.4663
+se	optimize/config/SS-F.csv	one rule	1	33.7227	0.0040	0.9867
+se	optimize/config/SS-F.csv	one rule	2	48.1552	0.0044	1.8398
+se	optimize/config/SS-F.csv	one rule	3	50.5287	0.0037	2.2520
+se	optimize/config/SS-F.csv	one rule	4	50.5287	0.0027	2.2520
+se	optimize/config/SS-F.csv	one rule	5	50.5287	0.0030	2.2520
+se	optimize/config/SS-F.csv	one rule	all	50.5287	0.0023	2.2520
+se	optimize/config/SS-G.csv	frozen	1	22.1867	0.0024	0.9939
+se	optimize/config/SS-G.csv	frozen	2	38.1678	0.0022	1.9143
+se	optimize/config/SS-G.csv	frozen	3	45.2239	0.0017	2.4633
+se	optimize/config/SS-G.csv	frozen	4	45.2239	0.0016	2.4633
+se	optimize/config/SS-G.csv	frozen	5	45.2239	0.0013	2.4633
+se	optimize/config/SS-G.csv	frozen	all	45.2239	0.0018	2.4633
+se	optimize/config/SS-G.csv	one rule	1	29.4063	0.0051	0.9724
+se	optimize/config/SS-G.csv	one rule	2	43.5694	0.0042	1.7694
+se	optimize/config/SS-G.csv	one rule	3	44.0375	0.0028	2.1337
+se	optimize/config/SS-G.csv	one rule	4	44.0375	0.0026	2.1337
+se	optimize/config/SS-G.csv	one rule	5	44.0375	0.0031	2.1337
+se	optimize/config/SS-G.csv	one rule	all	44.0375	0.0030	2.1337
+se	optimize/config/SS-H.csv	frozen	1	51.3404	0.0011	0.9970
+se	optimize/config/SS-H.csv	frozen	2	50.9548	0.0015	1.9460
+se	optimize/config/SS-H.csv	frozen	3	50.4803	0.0016	2.6600
+se	optimize/config/SS-H.csv	frozen	4	51.6228	0.0021	2.9290
+se	optimize/config/SS-H.csv	frozen	5	51.6228	0.0015	2.9290
+se	optimize/config/SS-H.csv	frozen	all	51.6228	0.0020	2.9290
+se	optimize/config/SS-H.csv	one rule	1	51.7381	0.0029	0.9760
+se	optimize/config/SS-H.csv	one rule	2	52.9709	0.0026	1.7940
+se	optimize/config/SS-H.csv	one rule	3	51.7819	0.0033	2.2160
+se	optimize/config/SS-H.csv	one rule	4	52.8898	0.0022	2.3070
+se	optimize/config/SS-H.csv	one rule	5	52.8898	0.0028	2.3070
+se	optimize/config/SS-H.csv	one rule	all	52.8898	0.0026	2.3070
+se	optimize/config/SS-I.csv	frozen	1	44.9020	0.0028	0.9990
+se	optimize/config/SS-I.csv	frozen	2	68.8974	0.0022	1.9850
+se	optimize/config/SS-I.csv	frozen	3	75.5591	0.0022	2.8840
+se	optimize/config/SS-I.csv	frozen	4	77.1621	0.0034	3.4960
+se	optimize/config/SS-I.csv	frozen	5	77.2267	0.0025	3.7120
+se	optimize/config/SS-I.csv	frozen	all	77.2267	0.0017	3.7120
+se	optimize/config/SS-I.csv	one rule	1	48.1537	0.0037	0.9930
+se	optimize/config/SS-I.csv	one rule	2	69.3397	0.0042	1.9220
+se	optimize/config/SS-I.csv	one rule	3	75.1529	0.0048	2.6560
+se	optimize/config/SS-I.csv	one rule	4	75.4247	0.0042	3.0400
+se	optimize/config/SS-I.csv	one rule	5	76.1083	0.0035	3.1380
+se	optimize/config/SS-I.csv	one rule	all	76.1083	0.0037	3.1380
+se	optimize/config/SS-J.csv	frozen	1	25.9041	0.0063	0.9970
+se	optimize/config/SS-J.csv	frozen	2	48.7244	0.0027	1.9910
+se	optimize/config/SS-J.csv	frozen	3	52.4463	0.0028	2.9450
+se	optimize/config/SS-J.csv	frozen	4	56.2576	0.0031	3.7400
+se	optimize/config/SS-J.csv	frozen	5	59.9737	0.0028	4.1920
+se	optimize/config/SS-J.csv	frozen	all	59.9737	0.0029	4.1920
+se	optimize/config/SS-J.csv	one rule	1	31.5233	0.0140	0.9830
+se	optimize/config/SS-J.csv	one rule	2	46.1877	0.0092	1.8840
+se	optimize/config/SS-J.csv	one rule	3	50.8544	0.0055	2.5490
+se	optimize/config/SS-J.csv	one rule	4	57.5276	0.0047	2.8970
+se	optimize/config/SS-J.csv	one rule	5	57.0035	0.0057	2.9840
+se	optimize/config/SS-J.csv	one rule	all	57.0035	0.0038	2.9840
+se	optimize/config/SS-K.csv	frozen	1	18.4610	0.0029	1.0000
+se	optimize/config/SS-K.csv	frozen	2	23.6024	0.0021	1.9920
+se	optimize/config/SS-K.csv	frozen	3	27.1298	0.0027	2.9420
+se	optimize/config/SS-K.csv	frozen	4	28.9156	0.0016	3.7240
+se	optimize/config/SS-K.csv	frozen	5	29.6171	0.0016	4.1710
+se	optimize/config/SS-K.csv	frozen	all	29.6171	0.0018	4.1710
+se	optimize/config/SS-K.csv	one rule	1	19.3648	0.0047	0.9880
+se	optimize/config/SS-K.csv	one rule	2	24.4795	0.0054	1.9230
+se	optimize/config/SS-K.csv	one rule	3	24.9215	0.0046	2.6600
+se	optimize/config/SS-K.csv	one rule	4	27.8716	0.0040	3.0870
+se	optimize/config/SS-K.csv	one rule	5	28.2320	0.0029	3.2290
+se	optimize/config/SS-K.csv	one rule	all	28.2320	0.0025	3.2290
+se	optimize/config/SS-L.csv	frozen	1	32.8901	0.0025	0.9980
+se	optimize/config/SS-L.csv	frozen	2	61.1495	0.0032	1.9780
+se	optimize/config/SS-L.csv	frozen	3	71.7355	0.0022	2.9200
+se	optimize/config/SS-L.csv	frozen	4	71.5104	0.0030	3.7330
+se	optimize/config/SS-L.csv	frozen	5	72.8610	0.0022	4.3130
+se	optimize/config/SS-L.csv	frozen	all	72.8610	0.0025	4.3130
+se	optimize/config/SS-L.csv	one rule	1	30.4161	0.0054	0.9910
+se	optimize/config/SS-L.csv	one rule	2	56.4673	0.0045	1.9410
+se	optimize/config/SS-L.csv	one rule	3	71.1158	0.0050	2.7670
+se	optimize/config/SS-L.csv	one rule	4	76.2492	0.0035	3.3830
+se	optimize/config/SS-L.csv	one rule	5	77.2548	0.0025	3.7590
+se	optimize/config/SS-L.csv	one rule	all	77.2548	0.0024	3.7590
+se	optimize/config/SS-M.csv	frozen	1	43.5667	0.0055	0.9990
+se	optimize/config/SS-M.csv	frozen	2	74.6783	0.0043	1.9930
+se	optimize/config/SS-M.csv	frozen	3	80.0110	0.0020	2.9750
+se	optimize/config/SS-M.csv	frozen	4	86.2676	0.0020	3.9250
+se	optimize/config/SS-M.csv	frozen	5	88.6861	0.0037	4.8010
+se	optimize/config/SS-M.csv	frozen	all	89.5146	0.0032	5.5700
+se	optimize/config/SS-M.csv	one rule	1	56.1626	0.0084	0.9900
+se	optimize/config/SS-M.csv	one rule	2	67.6582	0.0050	1.9510
+se	optimize/config/SS-M.csv	one rule	3	80.2758	0.0037	2.8500
+se	optimize/config/SS-M.csv	one rule	4	86.4494	0.0032	3.6310
+se	optimize/config/SS-M.csv	one rule	5	89.7690	0.0037	4.2030
+se	optimize/config/SS-M.csv	one rule	all	90.5383	0.0044	4.5560
+se	optimize/config/SS-O.csv	frozen	1	23.0273	0.0023	1.0000
+se	optimize/config/SS-O.csv	frozen	2	38.8258	0.0020	1.9970
+se	optimize/config/SS-O.csv	frozen	3	47.9846	0.0021	2.9540
+se	optimize/config/SS-O.csv	frozen	4	54.7746	0.0019	3.8240
+se	optimize/config/SS-O.csv	frozen	5	62.6293	0.0021	4.5320
+se	optimize/config/SS-O.csv	frozen	all	62.6293	0.0018	4.5320
+se	optimize/config/SS-O.csv	one rule	1	25.7808	0.0032	0.9920
+se	optimize/config/SS-O.csv	one rule	2	40.0314	0.0034	1.9380
+se	optimize/config/SS-O.csv	one rule	3	52.9003	0.0026	2.7810
+se	optimize/config/SS-O.csv	one rule	4	58.0257	0.0028	3.4370
+se	optimize/config/SS-O.csv	one rule	5	60.9688	0.0034	3.8590
+se	optimize/config/SS-O.csv	one rule	all	60.9688	0.0032	3.8590
+se	optimize/config/SS-P.csv	frozen	1	28.7028	0.0024	1.0000
+se	optimize/config/SS-P.csv	frozen	2	51.3663	0.0015	1.9840
+se	optimize/config/SS-P.csv	frozen	3	60.9499	0.0016	2.9160
+se	optimize/config/SS-P.csv	frozen	4	61.0699	0.0014	3.7280
+se	optimize/config/SS-P.csv	frozen	5	62.3347	0.0021	4.3070
+se	optimize/config/SS-P.csv	frozen	all	62.3347	0.0020	4.3070
+se	optimize/config/SS-P.csv	one rule	1	27.6412	0.0024	0.9920
+se	optimize/config/SS-P.csv	one rule	2	48.2349	0.0025	1.9410
+se	optimize/config/SS-P.csv	one rule	3	60.2238	0.0032	2.7750
+se	optimize/config/SS-P.csv	one rule	4	63.2912	0.0029	3.4030
+se	optimize/config/SS-P.csv	one rule	5	64.7683	0.0046	3.7900
+se	optimize/config/SS-P.csv	one rule	all	64.7683	0.0037	3.7900
+se	optimize/config/SS-Q.csv	frozen	1	38.8818	0.0030	0.9990
+se	optimize/config/SS-Q.csv	frozen	2	67.6637	0.0023	1.9940
+se	optimize/config/SS-Q.csv	frozen	3	74.2660	0.0018	2.9700
+se	optimize/config/SS-Q.csv	frozen	4	78.7639	0.0024	3.9040
+se	optimize/config/SS-Q.csv	frozen	5	81.5415	0.0026	4.7130
+se	optimize/config/SS-Q.csv	frozen	all	81.5415	0.0028	4.7130
+se	optimize/config/SS-Q.csv	one rule	1	38.7653	0.0055	0.9940
+se	optimize/config/SS-Q.csv	one rule	2	54.9132	0.0042	1.9470
+se	optimize/config/SS-Q.csv	one rule	3	73.1467	0.0034	2.8180
+se	optimize/config/SS-Q.csv	one rule	4	80.9922	0.0042	3.5550
+se	optimize/config/SS-Q.csv	one rule	5	81.1580	0.0033	4.0930
+se	optimize/config/SS-Q.csv	one rule	all	81.1580	0.0042	4.0930
+se	optimize/config/SS-R.csv	frozen	1	25.0333	0.0057	1.0000
+se	optimize/config/SS-R.csv	frozen	2	45.5324	0.0041	1.9960
+se	optimize/config/SS-R.csv	frozen	3	56.5983	0.0024	2.9760
+se	optimize/config/SS-R.csv	frozen	4	59.3363	0.0025	3.9030
+se	optimize/config/SS-R.csv	frozen	5	60.5087	0.0025	4.7290
+se	optimize/config/SS-R.csv	frozen	all	60.5087	0.0029	4.7290
+se	optimize/config/SS-R.csv	one rule	1	27.5199	0.0131	0.9960
+se	optimize/config/SS-R.csv	one rule	2	48.2844	0.0079	1.9550
+se	optimize/config/SS-R.csv	one rule	3	55.3973	0.0052	2.8140
+se	optimize/config/SS-R.csv	one rule	4	60.1974	0.0058	3.5040
+se	optimize/config/SS-R.csv	one rule	5	61.8082	0.0049	3.9770
+se	optimize/config/SS-R.csv	one rule	all	61.8082	0.0043	3.9770
+se	optimize/config/SS-S.csv	frozen	1	51.2500	0.0070	1.0000
+se	optimize/config/SS-S.csv	frozen	2	50.0021	0.0045	1.9900
+se	optimize/config/SS-S.csv	frozen	3	49.2839	0.0030	2.9360
+se	optimize/config/SS-S.csv	frozen	4	44.8888	0.0028	3.7400
+se	optimize/config/SS-S.csv	frozen	5	39.2136	0.0021	4.2210
+se	optimize/config/SS-S.csv	frozen	all	39.2136	0.0024	4.2210
+se	optimize/config/SS-S.csv	one rule	1	48.2551	0.0122	0.9950
+se	optimize/config/SS-S.csv	one rule	2	51.4523	0.0077	1.9130
+se	optimize/config/SS-S.csv	one rule	3	50.3928	0.0055	2.6200
+se	optimize/config/SS-S.csv	one rule	4	49.8119	0.0046	3.0240
+se	optimize/config/SS-S.csv	one rule	5	48.2189	0.0044	3.1510
+se	optimize/config/SS-S.csv	one rule	all	48.2189	0.0042	3.1510
+se	optimize/config/SS-T.csv	frozen	1	29.1180	0.0102	0.9990
+se	optimize/config/SS-T.csv	frozen	2	48.6716	0.0041	1.9950
+se	optimize/config/SS-T.csv	frozen	3	59.6197	0.0029	2.9780
+se	optimize/config/SS-T.csv	frozen	4	59.7049	0.0029	3.8960
+se	optimize/config/SS-T.csv	frozen	5	63.1755	0.0027	4.6610
+se	optimize/config/SS-T.csv	frozen	all	63.1755	0.0026	4.6610
+se	optimize/config/SS-T.csv	one rule	1	35.2368	0.0149	0.9790
+se	optimize/config/SS-T.csv	one rule	2	52.7156	0.0068	1.9010
+se	optimize/config/SS-T.csv	one rule	3	61.9808	0.0066	2.7040
+se	optimize/config/SS-T.csv	one rule	4	65.8828	0.0073	3.2750
+se	optimize/config/SS-T.csv	one rule	5	68.3718	0.0059	3.6050
+se	optimize/config/SS-T.csv	one rule	all	68.3718	0.0050	3.6050
+se	optimize/config/SS-U.csv	frozen	1	27.7242	0.0095	1.0000
+se	optimize/config/SS-U.csv	frozen	2	46.1234	0.0043	1.9990
+se	optimize/config/SS-U.csv	frozen	3	56.2057	0.0030	2.9920
+se	optimize/config/SS-U.csv	frozen	4	61.9375	0.0029	3.9660
+se	optimize/config/SS-U.csv	frozen	5	65.0208	0.0032	4.8960
+se	optimize/config/SS-U.csv	frozen	all	68.8506	0.0033	6.4740
+se	optimize/config/SS-U.csv	one rule	1	27.3534	0.0107	0.9960
+se	optimize/config/SS-U.csv	one rule	2	42.9429	0.0047	1.9730
+se	optimize/config/SS-U.csv	one rule	3	54.8463	0.0044	2.9170
+se	optimize/config/SS-U.csv	one rule	4	58.9270	0.0042	3.7560
+se	optimize/config/SS-U.csv	one rule	5	63.6862	0.0030	4.4580
+se	optimize/config/SS-U.csv	one rule	all	64.6088	0.0042	5.3070
+se	optimize/config/SS-V.csv	frozen	1	30.0416	0.0109	1.0000
+se	optimize/config/SS-V.csv	frozen	2	39.0409	0.0044	1.9990
+se	optimize/config/SS-V.csv	frozen	3	47.5540	0.0052	2.9950
+se	optimize/config/SS-V.csv	frozen	4	52.9749	0.0041	3.9650
+se	optimize/config/SS-V.csv	frozen	5	56.5256	0.0024	4.8960
+se	optimize/config/SS-V.csv	frozen	all	56.8813	0.0034	5.7170
+se	optimize/config/SS-V.csv	one rule	1	31.5054	0.0124	1.0000
+se	optimize/config/SS-V.csv	one rule	2	46.4003	0.0071	1.9850
+se	optimize/config/SS-V.csv	one rule	3	54.1692	0.0069	2.9220
+se	optimize/config/SS-V.csv	one rule	4	58.1030	0.0042	3.7520
+se	optimize/config/SS-V.csv	one rule	5	61.7001	0.0057	4.4170
+se	optimize/config/SS-V.csv	one rule	all	61.5711	0.0058	4.8880
+se	optimize/config/X264_AllMeasurements.csv	frozen	1	50.4012	0.0022	0.9990
+se	optimize/config/X264_AllMeasurements.csv	frozen	2	84.3275	0.0024	1.9940
+se	optimize/config/X264_AllMeasurements.csv	frozen	3	86.1664	0.0031	2.9660
+se	optimize/config/X264_AllMeasurements.csv	frozen	4	89.6233	0.0023	3.8880
+se	optimize/config/X264_AllMeasurements.csv	frozen	5	90.7445	0.0021	4.7060
+se	optimize/config/X264_AllMeasurements.csv	frozen	all	91.7493	0.0031	5.3510
+se	optimize/config/X264_AllMeasurements.csv	one rule	1	50.6164	0.0028	0.9940
+se	optimize/config/X264_AllMeasurements.csv	one rule	2	73.9516	0.0036	1.9390
+se	optimize/config/X264_AllMeasurements.csv	one rule	3	84.1969	0.0035	2.7910
+se	optimize/config/X264_AllMeasurements.csv	one rule	4	88.4879	0.0027	3.4710
+se	optimize/config/X264_AllMeasurements.csv	one rule	5	88.8202	0.0036	3.9230
+se	optimize/config/X264_AllMeasurements.csv	one rule	all	88.7948	0.0045	4.1780
+se	optimize/config/rs-6d-c3_obj1.csv	frozen	1	44.4955	0.0102	0.9990
+se	optimize/config/rs-6d-c3_obj1.csv	frozen	2	46.6974	0.0029	1.9930
+se	optimize/config/rs-6d-c3_obj1.csv	frozen	3	49.3151	0.0027	2.9580
+se	optimize/config/rs-6d-c3_obj1.csv	frozen	4	48.4731	0.0020	3.7780
+se	optimize/config/rs-6d-c3_obj1.csv	frozen	5	47.9892	0.0018	4.2620
+se	optimize/config/rs-6d-c3_obj1.csv	frozen	all	47.9892	0.0021	4.2620
+se	optimize/config/rs-6d-c3_obj1.csv	one rule	1	47.2710	0.0105	0.9770
+se	optimize/config/rs-6d-c3_obj1.csv	one rule	2	49.9783	0.0148	1.8080
+se	optimize/config/rs-6d-c3_obj1.csv	one rule	3	50.0930	0.0048	2.3730
+se	optimize/config/rs-6d-c3_obj1.csv	one rule	4	50.2007	0.0035	2.6570
+se	optimize/config/rs-6d-c3_obj1.csv	one rule	5	50.5266	0.0039	2.7470
+se	optimize/config/rs-6d-c3_obj1.csv	one rule	all	50.5266	0.0033	2.7470
+se	optimize/config/rs-6d-c3_obj2.csv	frozen	1	68.4308	0.0043	1.0000
+se	optimize/config/rs-6d-c3_obj2.csv	frozen	2	80.3913	0.0048	1.9880
+se	optimize/config/rs-6d-c3_obj2.csv	frozen	3	82.0253	0.0026	2.9250
+se	optimize/config/rs-6d-c3_obj2.csv	frozen	4	82.7284	0.0016	3.7090
+se	optimize/config/rs-6d-c3_obj2.csv	frozen	5	83.0512	0.0025	4.1690
+se	optimize/config/rs-6d-c3_obj2.csv	frozen	all	83.0512	0.0016	4.1690
+se	optimize/config/rs-6d-c3_obj2.csv	one rule	1	63.0076	0.0097	0.9730
+se	optimize/config/rs-6d-c3_obj2.csv	one rule	2	77.3529	0.0053	1.7880
+se	optimize/config/rs-6d-c3_obj2.csv	one rule	3	78.8621	0.0032	2.2960
+se	optimize/config/rs-6d-c3_obj2.csv	one rule	4	80.1414	0.0037	2.4960
+se	optimize/config/rs-6d-c3_obj2.csv	one rule	5	80.1789	0.0027	2.5380
+se	optimize/config/rs-6d-c3_obj2.csv	one rule	all	80.1789	0.0031	2.5380
+se	optimize/config/sol-6d-c2-obj1.csv	frozen	1	90.8079	0.0052	0.9990
+se	optimize/config/sol-6d-c2-obj1.csv	frozen	2	89.5168	0.0027	1.9900
+se	optimize/config/sol-6d-c2-obj1.csv	frozen	3	91.1795	0.0018	2.9340
+se	optimize/config/sol-6d-c2-obj1.csv	frozen	4	92.8493	0.0021	3.6990
+se	optimize/config/sol-6d-c2-obj1.csv	frozen	5	93.9045	0.0022	4.1560
+se	optimize/config/sol-6d-c2-obj1.csv	frozen	all	93.9045	0.0013	4.1560
+se	optimize/config/sol-6d-c2-obj1.csv	one rule	1	81.5950	0.0060	0.9840
+se	optimize/config/sol-6d-c2-obj1.csv	one rule	2	87.5562	0.0044	1.8650
+se	optimize/config/sol-6d-c2-obj1.csv	one rule	3	90.3816	0.0036	2.5010
+se	optimize/config/sol-6d-c2-obj1.csv	one rule	4	91.8197	0.0031	2.8130
+se	optimize/config/sol-6d-c2-obj1.csv	one rule	5	91.7678	0.0025	2.9170
+se	optimize/config/sol-6d-c2-obj1.csv	one rule	all	91.7678	0.0027	2.9170
+se	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	1	30.7669	0.0015	0.9939
+se	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	2	52.5382	0.0015	1.9143
+se	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	3	74.1872	0.0011	2.4663
+se	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	4	74.1872	0.0008	2.4663
+se	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	5	74.1872	0.0008	2.4663
+se	optimize/config/wc+rs-3d-c4-obj1.csv	frozen	all	74.1872	0.0009	2.4663
+se	optimize/config/wc+rs-3d-c4-obj1.csv	one rule	1	55.4314	0.0038	0.9469
+se	optimize/config/wc+rs-3d-c4-obj1.csv	one rule	2	65.8613	0.0033	1.7031
+se	optimize/config/wc+rs-3d-c4-obj1.csv	one rule	3	72.1482	0.0032	2.0122
+se	optimize/config/wc+rs-3d-c4-obj1.csv	one rule	4	72.1482	0.0022	2.0122
+se	optimize/config/wc+rs-3d-c4-obj1.csv	one rule	5	72.1482	0.0018	2.0122
+se	optimize/config/wc+rs-3d-c4-obj1.csv	one rule	all	72.1482	0.0020	2.0122
+se	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	1	30.9763	0.0020	0.9939
+se	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	2	54.2850	0.0017	1.9143
+se	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	3	74.7268	0.0018	2.4663
+se	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	4	74.7268	0.0018	2.4663
+se	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	5	74.7268	0.0015	2.4663
+se	optimize/config/wc+sol-3d-c4-obj1.csv	frozen	all	74.7268	0.0018	2.4663
+se	optimize/config/wc+sol-3d-c4-obj1.csv	one rule	1	55.7774	0.0043	0.9531
+se	optimize/config/wc+sol-3d-c4-obj1.csv	one rule	2	67.0076	0.0040	1.7255
+se	optimize/config/wc+sol-3d-c4-obj1.csv	one rule	3	72.0569	0.0031	2.0378
+se	optimize/config/wc+sol-3d-c4-obj1.csv	one rule	4	72.0569	0.0023	2.0378
+se	optimize/config/wc+sol-3d-c4-obj1.csv	one rule	5	72.0569	0.0024	2.0378
+se	optimize/config/wc+sol-3d-c4-obj1.csv	one rule	all	72.0569	0.0019	2.0378
+se	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	1	27.6791	0.0014	0.9939
+se	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	2	51.3541	0.0016	1.9143
+se	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	3	71.0138	0.0009	2.4663
+se	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	4	71.0138	0.0009	2.4663
+se	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	5	71.0138	0.0009	2.4663
+se	optimize/config/wc+wc-3d-c4-obj1.csv	frozen	all	71.0138	0.0008	2.4663
+se	optimize/config/wc+wc-3d-c4-obj1.csv	one rule	1	54.0101	0.0026	0.9459
+se	optimize/config/wc+wc-3d-c4-obj1.csv	one rule	2	64.2721	0.0025	1.7153
+se	optimize/config/wc+wc-3d-c4-obj1.csv	one rule	3	68.1121	0.0019	2.0316
+se	optimize/config/wc+wc-3d-c4-obj1.csv	one rule	4	68.1121	0.0027	2.0316
+se	optimize/config/wc+wc-3d-c4-obj1.csv	one rule	5	68.1121	0.0016	2.0316
+se	optimize/config/wc+wc-3d-c4-obj1.csv	one rule	all	68.1121	0.0015	2.0316
+se	optimize/config/wc-6d-c1-obj1.csv	frozen	1	18.8268	0.0030	0.9990
+se	optimize/config/wc-6d-c1-obj1.csv	frozen	2	28.2500	0.0021	1.9900
+se	optimize/config/wc-6d-c1-obj1.csv	frozen	3	35.0316	0.0016	2.9420
+se	optimize/config/wc-6d-c1-obj1.csv	frozen	4	37.0212	0.0024	3.7220
+se	optimize/config/wc-6d-c1-obj1.csv	frozen	5	37.7893	0.0019	4.1790
+se	optimize/config/wc-6d-c1-obj1.csv	frozen	all	37.7893	0.0019	4.1790
+se	optimize/config/wc-6d-c1-obj1.csv	one rule	1	25.3612	0.0041	0.9840
+se	optimize/config/wc-6d-c1-obj1.csv	one rule	2	39.2971	0.0048	1.8500
+se	optimize/config/wc-6d-c1-obj1.csv	one rule	3	38.6675	0.0033	2.4990
+se	optimize/config/wc-6d-c1-obj1.csv	one rule	4	41.1316	0.0046	2.8370
+se	optimize/config/wc-6d-c1-obj1.csv	one rule	5	40.9203	0.0030	2.9510
+se	optimize/config/wc-6d-c1-obj1.csv	one rule	all	40.9203	0.0035	2.9510
+se	optimize/process/coc1000.csv	frozen	1	3.2296	0.0067	1.0000
+se	optimize/process/coc1000.csv	frozen	2	5.7529	0.0043	2.0000
+se	optimize/process/coc1000.csv	frozen	3	6.8540	0.0050	3.0000
+se	optimize/process/coc1000.csv	frozen	4	7.3999	0.0047	4.0000
+se	optimize/process/coc1000.csv	frozen	5	8.1203	0.0038	5.0000
+se	optimize/process/coc1000.csv	frozen	all	10.4966	0.0037	7.0000
+se	optimize/process/coc1000.csv	one rule	1	2.1477	0.0081	1.0000
+se	optimize/process/coc1000.csv	one rule	2	4.8156	0.0051	2.0000
+se	optimize/process/coc1000.csv	one rule	3	6.8853	0.0062	3.0000
+se	optimize/process/coc1000.csv	one rule	4	7.8434	0.0057	3.9960
+se	optimize/process/coc1000.csv	one rule	5	7.8687	0.0066	4.9790
+se	optimize/process/coc1000.csv	one rule	all	10.8461	0.0072	6.7750
+se	optimize/process/nasa93dem.csv	frozen	1	3.3761	0.0051	0.9830
+se	optimize/process/nasa93dem.csv	frozen	2	4.2871	0.0036	1.9488
+se	optimize/process/nasa93dem.csv	frozen	3	5.0689	0.0028	2.8932
+se	optimize/process/nasa93dem.csv	frozen	4	8.2200	0.0052	3.7903
+se	optimize/process/nasa93dem.csv	frozen	5	21.9279	0.0037	4.6380
+se	optimize/process/nasa93dem.csv	frozen	all	27.8593	0.0029	6.3353
+se	optimize/process/nasa93dem.csv	one rule	1	1.3632	0.0058	0.9744
+se	optimize/process/nasa93dem.csv	one rule	2	3.6563	0.0043	1.9058
+se	optimize/process/nasa93dem.csv	one rule	3	8.4612	0.0047	2.7469
+se	optimize/process/nasa93dem.csv	one rule	4	14.9720	0.0045	3.3878
+se	optimize/process/nasa93dem.csv	one rule	5	26.1501	0.0046	3.8333
+se	optimize/process/nasa93dem.csv	one rule	all	35.1692	0.0039	4.3422
+se	optimize/process/pom3d.csv	frozen	1	15.6697	0.0039	1.0000
+se	optimize/process/pom3d.csv	frozen	2	18.2054	0.0025	2.0000
+se	optimize/process/pom3d.csv	frozen	3	17.7673	0.0030	3.0000
+se	optimize/process/pom3d.csv	frozen	4	17.6370	0.0022	4.0000
+se	optimize/process/pom3d.csv	frozen	5	15.5125	0.0024	5.0000
+se	optimize/process/pom3d.csv	frozen	all	15.5125	0.0023	5.0000
+se	optimize/process/pom3d.csv	one rule	1	11.2759	0.0071	0.9990
+se	optimize/process/pom3d.csv	one rule	2	14.2505	0.0059	1.9920
+se	optimize/process/pom3d.csv	one rule	3	14.9826	0.0037	2.9640
+se	optimize/process/pom3d.csv	one rule	4	16.2119	0.0034	3.8620
+se	optimize/process/pom3d.csv	one rule	5	16.5091	0.0038	4.6330
+se	optimize/process/pom3d.csv	one rule	all	16.5091	0.0036	4.6330
+se	optimize/systems/BDBC.csv	frozen	1	65.2637	0.0024	1.0000
+se	optimize/systems/BDBC.csv	frozen	2	79.5386	0.0020	1.9950
+se	optimize/systems/BDBC.csv	frozen	3	79.1026	0.0027	2.9780
+se	optimize/systems/BDBC.csv	frozen	4	81.9938	0.0022	3.9240
+se	optimize/systems/BDBC.csv	frozen	5	82.3399	0.0026	4.7900
+se	optimize/systems/BDBC.csv	frozen	all	79.1273	0.0029	5.5010
+se	optimize/systems/BDBC.csv	one rule	1	70.4366	0.0049	0.9930
+se	optimize/systems/BDBC.csv	one rule	2	80.9243	0.0043	1.9350
+se	optimize/systems/BDBC.csv	one rule	3	81.8140	0.0037	2.7320
+se	optimize/systems/BDBC.csv	one rule	4	82.4056	0.0032	3.2880
+se	optimize/systems/BDBC.csv	one rule	5	84.1442	0.0040	3.5710
+se	optimize/systems/BDBC.csv	one rule	all	84.3399	0.0029	3.6870
+se	optimize/systems/HSQLDB.csv	frozen	1	56.0972	0.0021	0.9990
+se	optimize/systems/HSQLDB.csv	frozen	2	80.7057	0.0022	1.9930
+se	optimize/systems/HSQLDB.csv	frozen	3	84.1245	0.0023	2.9740
+se	optimize/systems/HSQLDB.csv	frozen	4	88.1673	0.0024	3.9220
+se	optimize/systems/HSQLDB.csv	frozen	5	89.3508	0.0024	4.7880
+se	optimize/systems/HSQLDB.csv	frozen	all	89.1584	0.0026	5.5370
+se	optimize/systems/HSQLDB.csv	one rule	1	61.0879	0.0037	0.9930
+se	optimize/systems/HSQLDB.csv	one rule	2	70.2096	0.0033	1.9580
+se	optimize/systems/HSQLDB.csv	one rule	3	78.7021	0.0031	2.8460
+se	optimize/systems/HSQLDB.csv	one rule	4	86.6074	0.0034	3.6000
+se	optimize/systems/HSQLDB.csv	one rule	5	91.2383	0.0027	4.1600
+se	optimize/systems/HSQLDB.csv	one rule	all	92.2269	0.0028	4.5060
+se	optimize/systems/LLVM.csv	frozen	1	42.6383	0.0013	1.0000
+se	optimize/systems/LLVM.csv	frozen	2	64.9836	0.0016	1.9900
+se	optimize/systems/LLVM.csv	frozen	3	73.9271	0.0025	2.9390
+se	optimize/systems/LLVM.csv	frozen	4	75.4383	0.0013	3.7490
+se	optimize/systems/LLVM.csv	frozen	5	75.2200	0.0027	4.3590
+se	optimize/systems/LLVM.csv	frozen	all	75.2200	0.0017	4.3590
+se	optimize/systems/LLVM.csv	one rule	1	43.4244	0.0033	0.9990
+se	optimize/systems/LLVM.csv	one rule	2	70.3936	0.0026	1.9570
+se	optimize/systems/LLVM.csv	one rule	3	78.8227	0.0024	2.7890
+se	optimize/systems/LLVM.csv	one rule	4	81.7909	0.0026	3.3910
+se	optimize/systems/LLVM.csv	one rule	5	80.6912	0.0030	3.7740
+se	optimize/systems/LLVM.csv	one rule	all	80.6912	0.0022	3.7740
+se	optimize/systems/dconvert.csv	frozen	1	26.5243	0.0035	1.0000
+se	optimize/systems/dconvert.csv	frozen	2	51.2936	0.0033	1.9950
+se	optimize/systems/dconvert.csv	frozen	3	66.0996	0.0024	2.9740
+se	optimize/systems/dconvert.csv	frozen	4	72.4047	0.0021	3.9290
+se	optimize/systems/dconvert.csv	frozen	5	75.9410	0.0021	4.8050
+se	optimize/systems/dconvert.csv	frozen	all	76.8032	0.0029	5.5500
+se	optimize/systems/dconvert.csv	one rule	1	29.5576	0.0053	0.9960
+se	optimize/systems/dconvert.csv	one rule	2	52.2460	0.0033	1.9560
+se	optimize/systems/dconvert.csv	one rule	3	66.5902	0.0037	2.8380
+se	optimize/systems/dconvert.csv	one rule	4	71.4748	0.0039	3.5600
+se	optimize/systems/dconvert.csv	one rule	5	73.0116	0.0043	4.0530
+se	optimize/systems/dconvert.csv	one rule	all	74.2161	0.0041	4.3490
+se	optimize/systems/deeparch.csv	frozen	1	41.6627	0.0074	0.9990
+se	optimize/systems/deeparch.csv	frozen	2	52.6539	0.0037	1.9950
+se	optimize/systems/deeparch.csv	frozen	3	55.5323	0.0016	2.9730
+se	optimize/systems/deeparch.csv	frozen	4	53.8740	0.0027	3.9110
+se	optimize/systems/deeparch.csv	frozen	5	55.2407	0.0020	4.7270
+se	optimize/systems/deeparch.csv	frozen	all	55.2407	0.0025	4.7270
+se	optimize/systems/deeparch.csv	one rule	1	44.5055	0.0090	0.9970
+se	optimize/systems/deeparch.csv	one rule	2	63.6505	0.0044	1.9580
+se	optimize/systems/deeparch.csv	one rule	3	66.4903	0.0042	2.7990
+se	optimize/systems/deeparch.csv	one rule	4	67.6911	0.0028	3.4260
+se	optimize/systems/deeparch.csv	one rule	5	68.9695	0.0041	3.7710
+se	optimize/systems/deeparch.csv	one rule	all	68.9695	0.0032	3.7710
+se	optimize/systems/redis.csv	frozen	1	3.2396	0.0060	1.0000
+se	optimize/systems/redis.csv	frozen	2	2.1048	0.0034	2.0000
+se	optimize/systems/redis.csv	frozen	3	1.4361	0.0030	3.0000
+se	optimize/systems/redis.csv	frozen	4	-0.4014	0.0027	4.0000
+se	optimize/systems/redis.csv	frozen	5	-0.1904	0.0036	5.0000
+se	optimize/systems/redis.csv	frozen	all	-0.1904	0.0022	5.0000
+se	optimize/systems/redis.csv	one rule	1	1.5359	0.0096	0.9970
+se	optimize/systems/redis.csv	one rule	2	3.8440	0.0070	1.9840
+se	optimize/systems/redis.csv	one rule	3	3.9888	0.0071	2.9310
+se	optimize/systems/redis.csv	one rule	4	1.6294	0.0069	3.7810
+se	optimize/systems/redis.csv	one rule	5	2.3752	0.0065	4.4580
+se	optimize/systems/redis.csv	one rule	all	2.3752	0.0062	4.4580
+se	optimize/systems/storm.csv	frozen	1	47.9996	0.0024	1.0000
+se	optimize/systems/storm.csv	frozen	2	55.0695	0.0021	1.9960
+se	optimize/systems/storm.csv	frozen	3	60.2415	0.0028	2.9680
+se	optimize/systems/storm.csv	frozen	4	63.3659	0.0026	3.8710
+se	optimize/systems/storm.csv	frozen	5	65.5041	0.0024	4.6590
+se	optimize/systems/storm.csv	frozen	all	65.5041	0.0026	4.6590
+se	optimize/systems/storm.csv	one rule	1	46.9421	0.0064	0.9800
+se	optimize/systems/storm.csv	one rule	2	65.7402	0.0031	1.8950
+se	optimize/systems/storm.csv	one rule	3	76.5405	0.0032	2.6680
+se	optimize/systems/storm.csv	one rule	4	77.9838	0.0031	3.2470
+se	optimize/systems/storm.csv	one rule	5	75.2815	0.0031	3.5770
+se	optimize/systems/storm.csv	one rule	all	75.2815	0.0025	3.5770

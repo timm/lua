@@ -1,0 +1,7 @@
+The new ENUF: one rule scores every bin, for all three tasks. DESIGN DATA ONLY so far.
+enuf.py = the method; enuf_eg.py = demos, tests; enuf_rq.py = research questions; etc/mess.py = charts.
+results/rq3.tsv      new ENUF and less-than-ENUF (at most three changes), all 252 design problems
+results/onerule.tsv  old ("frozen") versus new ("one rule"); same scores as rq3.tsv for the new
+results/caps.tsv     optimize with at most 1,2,3,4,5 changes, old and new
+results/tests2.tsv   what-ifs (tests2.py): cut x once; cut y into equal-frequency bins
+run.txt, search/     how the rule was found. The first try there (uni.py) used all design tables.
