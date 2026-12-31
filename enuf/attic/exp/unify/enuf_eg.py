@@ -158,14 +158,14 @@ def test_bins():
     ats = [b.at for b in modelBins(model, r) if b.test]
     assert sorted(ats) == [at for at in tbl.x if r[at] != "?"]
     assert all(n in b.rows for b in modelBins(model, r))
-  print(len(model.ranges), "ranges ok")
+  print(len(model.columnBins), "column bins ok")
 
-def test_scores():
-  "column scores, plus the average, fix some of the error"
+def test_totals():
+  "column totals, plus the average, fix some of the error"
   tbl,_ = half(the.reg)
   y     = klass(tbl); model = Model(tbl, y, Num)
   mu    = model.tree.here.mu
-  guess = lambda r: mu + sum(modelColumns(model, r).values())
+  guess = lambda r: mu + sum(modelTotals(model, r).values())
   was   = mean((y(r) - mu)       ** 2 for r in tbl.rows)
   now   = mean((y(r) - guess(r)) ** 2 for r in tbl.rows)
   print(f"squared error {was:.1f} -> {now:.1f}"); assert now < was

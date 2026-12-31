@@ -126,8 +126,8 @@ def pmap(f, xs):               # run f on many cores, biggest first
 ALL, C, O = TASKS, TASKS[1:2], TASKS[2:]
 MANY      = 10**6
 
-def justRanges(model, row):    # as modelBins, but skip the tree
-  return [b for b in model.ranges if has(b.test, row)]
+def justColumnBins(model, row):    # as modelBins, but skip the tree
+  return [b for b in model.columnBins if has(b.test, row)]
 
 MAIN = {"ENUF"          : (ALL, {}, {}),
         "less-than-ENUF": (O, dict(top=3, part=MANY), {})}
@@ -146,8 +146,8 @@ ABLATE = {
   "1 round"          : (ALL, dict(rounds=1), {}),
   "20 rounds"        : (ALL, dict(rounds=20), {}),
   "swap the rates"   : (ALL, dict(rate=the.krate, krate=the.rate), {}),
-  "score just tree"  : (ALL, {}, dict(modelRanges=lambda _: [])),
-  "score just ranges": (ALL, {}, dict(modelBins=justRanges)),
+  "just tree bins"   : (ALL, {}, dict(modelColumnBins=lambda _: [])),
+  "just column bins" : (ALL, {}, dict(modelBins=justColumnBins)),
   "do not snap"      : (O, {}, dict(optimizeSnap=lambda tbl,at,v: v))}
 
 def variant(arm, f, *l):       # run f(*l) with enuf changed, briefly
@@ -267,7 +267,7 @@ def explained(job):            # columns used to explain one row
     def size(r):               # for classes, explain the winner
       k = max(model.tree.here.klasses(),
               key=lambda k: modelGuess(model, r, k))
-      return len(modelTop(model, modelColumns(model, r, k)))
+      return len(modelTop(model, modelTotals(model, r, k)))
   return [(job.set, job.task, job.kind, job.file, "ENUF",
            median(map(size, test[:200])), len(tbl.x))]
 

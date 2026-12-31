@@ -7,11 +7,11 @@ enuf.py : one model, used to classify, regress, optimize
 A bin is a group of rows: a node in a tree, or a range of a column.
 1. Grow : make the bins.
 2. Score: a bin's score is the share of its rows' errors it can fix.
-3. Apply: a column's score, for one row, sums the scores of the bins
-          that hold that row. Then, using the largest scores:
+3. Apply: a column's total, for one row, sums the scores of the bins
+          that hold that row. Then, using the largest totals:
           - regress  adds them up;
           - classify adds them up, once per class;
-          - optimize changes the columns that score worse than in
+          - optimize changes the columns with worse totals than in
             the best leaf.
 
 USAGE: from enuf import *
@@ -169,7 +169,7 @@ def klass(tbl):                # regress, classify: the ! column
 def Model(tbl, y, of):         # of = Num or Sym; summarizes y
   model = o(tbl=tbl,
             tree=Tree(tbl, y, of),
-            ranges=modelRanges(tbl))
+            columnBins=modelColumnBins(tbl))
   return modelScore(model, y)
 
 # -- 1. grow: make the bins ----------------------------------------
@@ -201,7 +201,7 @@ def has(test, row):
   if row[at] == "?": return False
   return row[at] == lo if lo == hi else lo <= row[at] < hi
 
-def modelRanges(tbl):          # bins, from ranges of each column
+def modelColumnBins(tbl):      # bins, from ranges of each column
   return [Bin(at, (at, lo, hi)) for at in tbl.x
           for lo,hi in tbl.cols[at].ranges(
                          r[at] for r in tbl.rows if r[at] != "?")]
@@ -225,12 +225,12 @@ def modelBins(model, row):     # the bins that hold this row
   while tree.split:
     tree = tree.yes if has(tree.split, row) else tree.no
     yield tree.bin
-  yield from (b for b in model.ranges if has(b.test, row))
+  yield from (b for b in model.columnBins if has(b.test, row))
 
-def modelScoreOrder(model):    # tree, then ranges, big to small
-  tree = [t.bin for t in treeNodes(model.tree)][1:]
-  some = [b for b in model.ranges if b.rows]
-  return tree + sorted(some, key=lambda b: (-len(b.rows), b.rows[0]))
+def modelScoreOrder(model):    # tree bins, then column bins
+  tree = [t.bin for t in treeNodes(model.tree) if t.bin.rows]
+  cols = [b for b in model.columnBins if b.rows] # most rows first
+  return tree + sorted(cols, key=lambda b: (-len(b.rows), b.rows[0]))
 
 def treeNodes(tree):           # parents before children
   yield tree
@@ -242,8 +242,10 @@ def modelScoreFix(bins, error, rate, k): # the one rule, all tasks
   for b in bins: b.score[k] = 0
   for _ in range(the.rounds):
     for b in bins:
-      d = rate * sum(error[n] for n in b.rows) / (
-                 len(b.rows) + the.few)
+      size    = len(b.rows)
+      average = sum(error[n] for n in b.rows) / size
+      support = size / (size + the.few)
+      d = rate * average * support
       b.score[k] += d
       for n in b.rows: error[n] -= d
 
@@ -257,16 +259,16 @@ def classify(tbl, y):          # row -> {class: total}
   return lambda row: {k: modelGuess(model, row, k)
                       for k in model.tree.here.klasses()}
 
-def modelGuess(model, row, k=None): # average, plus top scores
+def modelGuess(model, row, k=None): # average, plus top totals
   return model.tree.here.mean(k) + sum(
-           modelTop(model, modelColumns(model, row, k)).values())
+           modelTop(model, modelTotals(model, row, k)).values())
 
-def modelTop(model, scores):   # just the largest scores
+def modelTop(model, totals):   # just the largest totals
   keep = max(the.top, ceil(len(model.tbl.x) / the.part))
-  ats  = sorted(scores, key=lambda at: -abs(scores[at]))
-  return {at: scores[at] for at in ats[:keep] if scores[at]}
+  ats  = sorted(totals, key=lambda at: -abs(totals[at]))
+  return {at: totals[at] for at in ats[:keep] if totals[at]}
 
-def modelColumns(model, row, k=None): # {column: score}
+def modelTotals(model, row, k=None): # {column: total}
   out = {}
   for b in modelBins(model, row):
     out[b.at] = out.get(b.at, 0) + b.score.get(k, 0)
@@ -275,18 +277,19 @@ def modelColumns(model, row, k=None): # {column: score}
 def optimize(tbl, y):          # row -> better row
   model = Model(tbl, y, Num)
   want  = optimizeMiddle(tbl, optimizeLeaf(model.tree))
-  goal  = modelColumns(model, want)
+  goal  = modelTotals(model, want)
   def plan(row):
     worse = {at: s - goal.get(at, 0)
-             for at,s in modelColumns(model, row).items()
+             for at,s in modelTotals(model, row).items()
              if s > goal.get(at, 0) and want[at] not in ("?", row[at])}
     new = modelTop(model, worse)
     return [want[at] if at in new else v for at,v in enumerate(row)]
   return plan
 
 def optimizeLeaf(tree):        # at each split, take the better half
-  while tree.split:
-    tree = min(tree.yes, tree.no, key=lambda t: t.here.mu)
+  while tree.split:            # better = less distance to the ideal
+    yes, no = tree.yes, tree.no
+    tree = yes if yes.here.mu <= no.here.mu else no
   return tree
 
 def optimizeMiddle(tbl, leaf): # leaf's middle row, using seen values
@@ -330,7 +333,7 @@ def treeShowWorth(tree):       # spread removed by this split
 def modelExplain(model, row, k=None, scale=1): # why that guess?
   v = model.tree.here.mean(k)
   print(f"{'':>8} {scale*v:8.1f}  start: the average")
-  for at,d in modelTop(model, modelColumns(model, row, k)).items():
+  for at,d in modelTop(model, modelTotals(model, row, k)).items():
     v += d
     print(f"{scale*d:+8.1f} {scale*v:8.1f} ",
           f"{model.tbl.names[at]} = {row[at]}")
