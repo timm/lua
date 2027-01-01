@@ -1,0 +1,64 @@
+opt	SE	xz_deepfield_tar	1999	33	2	AI-4-SE	
+opt	SE	xz_uiq2_16_bin	1999	33	2	AI-4-SE	
+opt	SE	lrzip_deepfield_tar	191	11	2	AI-4-SE	
+opt	SE	lrzip_uiq2_16_bin	191	11	2	AI-4-SE	
+opt	SE	z3_QF_AUFBV_891_sql	1010	12	2	AI-4-SE	
+opt	SE	z3_QF_RDL_orb08_888	1010	12	2	AI-4-SE	
+opt	SE	video_transcoding	20000	18	2	uci:335	(of 68784)
+reg	SE	jump3r_dual_channel_wav	4196	16	1	AI-4-SE	
+reg	SE	jump3r_speech_wav	4196	16	1	AI-4-SE	
+reg	SE	kanzi_artificl	4112	25	1	AI-4-SE	
+reg	SE	kanzi_deepfield	4112	25	1	AI-4-SE	
+reg	SE	batik_cubus	1919	11	1	AI-4-SE	
+reg	SE	batik_strawberry	1919	11	1	AI-4-SE	
+reg	SE	h2_tpcc_2	1954	16	1	AI-4-SE	
+reg	SE	h2_voter_16	1954	16	1	AI-4-SE	
+reg	SE	sgemm_gpu	20000	14	1	uci:440	(of 241600)
+reg	non-SE	Moneyball	1232	14	1	openml:41021	
+reg	non-SE	auction_verification	2043	7	1	openml:44958	
+reg	non-SE	concrete_compressive_strength	1030	8	1	openml:44959	
+reg	non-SE	energy_efficiency	768	8	1	openml:44960	
+reg	non-SE	physiochemical_protein	20000	9	1	openml:44963	(of 45730)
+reg	non-SE	superconductivity	20000	81	1	openml:44964	(of 21263)
+reg	non-SE	naval_propulsion_plant	11934	14	1	openml:44969	
+reg	non-SE	QSAR_fish_toxicity	908	6	1	openml:44970	
+reg	non-SE	sarcos	20000	21	1	openml:44976	(of 48933)
+reg	non-SE	diamonds	20000	9	1	openml:44979	(of 53940)
+reg	non-SE	miami_housing	13932	15	1	openml:44983	
+reg	non-SE	cps88wages	20000	6	1	openml:44984	(of 28155)
+reg	non-SE	socmob	1156	5	1	openml:44987	
+reg	non-SE	kings_county	20000	21	1	openml:44989	(of 21613)
+reg	non-SE	brazilian_houses	10692	9	1	openml:44990	
+reg	non-SE	fps_benchmark	20000	39	1	openml:44992	(of 24624)
+reg	non-SE	health_insurance	20000	11	1	openml:44993	(of 22272)
+reg	non-SE	cars	804	17	1	openml:44994	
+reg	non-SE	Another_Dataset_on_used_Fiat_500	1538	7	1	openml:46907	
+reg	non-SE	healthcare_insurance_expenses	1338	6	1	openml:46931	
+cls	SE	mozilla4	15545	5	2	openml:1046	
+cls	SE	mc2	161	39	2	openml:1054	
+cls	SE	mc1	9466	38	2	openml:1056	
+cls	SE	ar1	121	29	2	openml:1059	
+cls	SE	ar3	63	29	2	openml:1060	
+cls	SE	ar4	107	29	2	openml:1061	
+cls	SE	ar5	36	29	2	openml:1062	
+cls	SE	ar6	101	29	2	openml:1064	
+cls	SE	kc3	458	39	2	openml:1065	
+cls	SE	pc2	5589	36	2	openml:1069	
+cls	SE	mw1	403	37	2	openml:1071	
+cls	SE	datatrieve	130	8	2	openml:1075	
+cls	SE	NATICUSdroid	7491	86	2	openml:46969	
+cls	non-SE	Amazon_employee_access	20000	9	2	openml:46905	(of 32769)
+cls	non-SE	Bank_Customer_Churn	10000	10	2	openml:46911	
+cls	non-SE	coil2000_insurance_policies	9822	85	2	openml:46916	
+cls	non-SE	credit_card_clients_default	20000	23	2	openml:46919	(of 30000)
+cls	non-SE	customer_satisfaction_in_airline	20000	21	2	openml:46920	(of 129880)
+cls	non-SE	E_CommereShippingData	10999	10	2	openml:46924	
+cls	non-SE	Fitness_Club	1500	6	2	openml:46927	
+cls	non-SE	GiveMeSomeCredit	20000	10	2	openml:46929	(of 150000)
+cls	non-SE	heloc	10459	23	2	openml:46932	
+cls	non-SE	in_vehicle_coupon_recommendation	12684	24	2	openml:46937	
+cls	non-SE	Marketing_Campaign	2240	25	2	openml:46940	
+cls	non-SE	maternal_health_risk	1014	6	3	openml:46941	
+cls	non-SE	polish_companies_bankruptcy	5910	64	2	openml:46950	
+cls	non-SE	SDSS17	20000	11	3	openml:46955	(of 78053)
+cls	non-SE	taiwanese_bankruptcy_prediction	6819	94	2	openml:46962	
