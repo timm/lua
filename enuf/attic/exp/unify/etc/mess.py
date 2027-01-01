@@ -99,9 +99,10 @@ def test_rival():
 # -- charts, tables -------------------------------------------------
 STYLE = {"TabICL": ("#111111", 1.2), "LightGBM": ("#2563a8", 1.1),
          "ENUF": ("#c22f2f", 2), "less-than-ENUF": ("#d98a00", 1.2)}
-YARD  = {"regress": ("regression\n(Equation 13)", "fit", -40, 104), # equation
-         "classify": ("classification\n(Equation 12)", "auc", 0, 104), # numbers:
-         "optimize": ("optimization\n(Equation 14)", "win", -20, 200)} # see paper
+SCORE = "\n(scored via\nEquation %s)" # equation numbers: see paper
+YARD  = {"classify": ("classification" + SCORE % 12, "auc", 0, 104),
+         "regress" : ("regression"     + SCORE % 13, "fit", -40, 104),
+         "optimize": ("optimization"   + SCORE % 14, "win", -20, 200)}
 KIND  = {"se": "SE", "nonse": "non-SE"}
 
 def results(data):
@@ -119,7 +120,7 @@ def test_chart():
   fig, axs = plt.subplots(3, 3, figsize=(9, 6.1),
                           width_ratios=(.25, 1, 1),
                           height_ratios=(1, 1, 1.5))
-  for row,task in zip(axs, TASKS):
+  for row,task in zip(axs, YARD):
     name, yard, lo, hi = YARD[task]
     row[0].axis("off")         # column 0 just names the task
     row[0].text(0, .5, name, fontsize=10, va="center", ha="center",
