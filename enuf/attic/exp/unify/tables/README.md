@@ -5,7 +5,8 @@ Scripts and results behind some tables of the paper. DESIGN data only.
 | Table 10 (other optimizers) | others.py (env: WHO, NJ) | {XTREE,SA,NSGA3,Random}_50.tsv; Alves_50.tsv was run, then dropped from the paper |
 | Table 12, 13 (less-than-ENUF) | less.py | rq2less.tsv |
 | Table 13 (ablation) | extra.py (extra constants), mkab.py (prints the rows) | rq5_new.tsv, rq5x.tsv |
-| speeds, rival scores | rerun.py (env: WHO, DATA, NJ) | rerun_{TabICL,LightGBM}_design.tsv |
+| rival scores (optimization) | rerun.py (env: WHO, DATA, NJ) | rerun_{TabICL,LightGBM}_design.tsv; do not use its times (many tables at once) |
+| Table 11 (RQ3, speeds) | solo.py (env: WHO), one table at a time | solo_{TabICL,LightGBM}.tsv, time_enuf.tsv; TabICL regression, classification: ../etc/rivals.tsv |
 
 Columns: set, task, SE or not, file, learner, mean score, secs per fold, mean number of changes.
 

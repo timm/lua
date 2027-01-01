@@ -98,10 +98,10 @@ def test_rival():
 
 # -- charts, tables -------------------------------------------------
 STYLE = {"TabICL": ("#111111", 1.2), "LightGBM": ("#2563a8", 1.1),
-         "ENUF": ("#c22f2f", 2), "less-than-ENUF": ("#2a9d5c", 1.4)}
-YARD  = {"regress": ("regression", "100 (1 - MAE/MAE0)", -40, 104),
-         "classify": ("classification", "macro AUC", 0, 104),
-         "optimize": ("optimization", "win", -20, 155)}
+         "ENUF": ("#c22f2f", 2), "less-than-ENUF": ("#d98a00", 1.2)}
+YARD  = {"regress": ("regression\n(Equation 13)", "fit", -40, 104), # equation
+         "classify": ("classification\n(Equation 12)", "auc", 0, 104), # numbers:
+         "optimize": ("optimization\n(Equation 14)", "win", -20, 200)} # see paper
 KIND  = {"se": "SE", "nonse": "non-SE"}
 
 def results(data):
@@ -116,12 +116,14 @@ def test_chart():
   from matplotlib.ticker import MaxNLocator
   plt.rcParams.update({"font.size": 9})
   got = results(the.data)
-  fig, axs = plt.subplots(3, 3, figsize=(12, 8.5),
-                          width_ratios=(.22, 1, 1))
+  fig, axs = plt.subplots(3, 3, figsize=(9, 6.1),
+                          width_ratios=(.25, 1, 1),
+                          height_ratios=(1, 1, 1.5))
   for row,task in zip(axs, TASKS):
     name, yard, lo, hi = YARD[task]
     row[0].axis("off")         # column 0 just names the task
-    row[0].text(0, .5, name, fontsize=13, va="center")
+    row[0].text(0, .5, name, fontsize=10, va="center", ha="center",
+                linespacing=1.5)
     for ax,kind in zip(row[1:], KIND):
       who   = {k[0]: {r[3]: r for r in v}
                for k,v in groups(got[task, kind], 4).items()}
@@ -140,7 +142,7 @@ def test_chart():
       ax.set_title(f"{KIND[kind]} data ({len(files)} sets)",
                    loc="left", fontsize=10)
       ax.set_ylabel(yard); ax.set_ylim(lo, hi)
-      if task == "optimize": ax.set_yticks(range(-20, 101, 20))
+      if task == "optimize": ax.set_yticks(range(0, 101, 25))
       ax.xaxis.set_major_locator(MaxNLocator(integer=True))
       ax.grid(axis="y", color="#000", alpha=.18, lw=.5)
       ax.legend(fontsize=7, edgecolor="none", labelspacing=.2,
@@ -149,14 +151,7 @@ def test_chart():
                 else "lower right")
       for q in ("top", "right"): ax.spines[q].set_visible(False)
   for ax in axs[-1][1:]: ax.set_xlabel("data sets, sorted by TabICL")
-  fig.text(.01, .012, "More is better in every panel. Legend: mean "
-    "$\\pm$ sd (statistical rank within the panel); optimization adds "
-    "mean columns changed.\nENUF changes at most max(5, |x|/3) columns. "
-    "less-than-ENUF changes at most three.\nwin = 100 (before - after) "
-    "/ (mean - best), using distance to the best goals; 100 = an "
-    f"average row becomes the best row. Just {the.data} data.",
-    fontsize=7.5, color="#444")
-  fig.tight_layout(rect=(0, .05, 1, 1))
+  fig.tight_layout()           # the paper's caption explains the rest
   out = f"{HERE}/results/chart_{the.data}.pdf"
   fig.savefig(out); print("wrote", out)
 

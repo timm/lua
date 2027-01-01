@@ -181,7 +181,7 @@ def saved(file):               # rows, as written by save
 def rivals(rows):              # saved scores, for the same tables
   seen, out = {tuple(r[:4]) for r in rows}, {}
   for f in [f"{HERE}/etc/rivals.tsv", # reruns override old scores
-            *sorted(glob(f"{HERE}/results/rerun_*.tsv"))]:
+            *sorted(glob(f"{HERE}/tables/rerun_*.tsv"))]:
     for r in saved(f):
       if r[:4] in seen: out[r[:5]] = r
   return list(out.values())
