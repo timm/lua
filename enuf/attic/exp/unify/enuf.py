@@ -141,8 +141,8 @@ class Tbl(Pretty):
     i.rows = []
     i.cols = [Num() if s[0].isupper() else Sym() for s in i.names]
     at_s   = list(enumerate(i.names))
-    i.x    = [at for at,s in at_s if s[-1] not in "+-!X"]
-    i.y    = [at for at,s in at_s if s[-1] in "+-"]
+    i.x    = [at for at,s in at_s if s[-1] not in "+-!X"] # x columns
+    i.y    = [at for at,s in at_s if s[-1] in "+-"]       # goals (+ or -)
     adds(rows, i)
   def add(i, row):
     i.rows.append(row)
@@ -155,7 +155,7 @@ def norm(num, v):
   return 1 / (1 + exp(-1.7 * max(-3, min(3, z))))
 
 def yfun(tbl):                 # optimize: 0..100, ideal=0
-  # y(r) = 100 * √( Σj (v'j - wj)² / m )                   (Sec. 3.1)
+  # y(r) = 100 * √( Σj (v'j - wj)² / |y| )                  (Eq. 4)
   ys = [(at, tbl.names[at][-1] == "+") for at in tbl.y]
   def d2h(row):
     d = [norm(tbl.cols[at], row[at]) - best for at,best in ys]
@@ -167,33 +167,33 @@ def klass(tbl):                # regress, classify: the ! column
   return lambda r: r[at]
 
 # -- model: grow, then score; then the tasks apply it to rows ------
-def Model(tbl, y, of):         # of = Num or Sym; summarizes y
+def Model(tbl, goalFun=None, goalType=None): # type= Num or Sym
   model = o(tbl=tbl,
-            tree=Tree(tbl, y, of),
+            tree=Tree(tbl, goalFun, goalType),
             columnBins=modelColumnBins(tbl))
-  return modelScore(model, y)
+  return modelScore(model, goalFun)
 
 # -- 1. grow: make the bins ----------------------------------------
-def Tree(tbl, y, of, at=None): # at = column tested to get here
+def Tree(tbl, goalFun, goalType, at=None): # at = column tested
   tree = o(tbl=tbl, bin=Bin(at),
-           here=adds(map(y, tbl.rows), of()), # summary of the goal
-           split=treeSplit(tbl, y, of),       # None if a leaf
-           yes=None, no=None)                 # subtrees, if split
+           here=adds(map(goalFun, tbl.rows), goalType()),
+           split=treeSplit(tbl, goalFun, goalType), # None if leaf
+           yes=None, no=None)                       # subtrees
   if tree.split:
     yes, no = Tbl([tbl.names]), Tbl([tbl.names])
     for r in tbl.rows: (yes if has(tree.split, r) else no).add(r)
-    tree.yes = Tree(yes, y, of, tree.split[0])
-    tree.no  = Tree(no,  y, of, tree.split[0])
+    tree.yes = Tree(yes, goalFun, goalType, tree.split[0])
+    tree.no  = Tree(no,  goalFun, goalType, tree.split[0])
   return tree
 
-def treeSplit(tbl, y, of):     # removes most spread; None if none do
-  # spread(b) - (|b1|*spread(b1) + |b2|*spread(b2)) / |b|     (Eq. 4)
+def treeSplit(tbl, goalFun, goalType): # removes most spread
+  # spread(b) - (|b1|*spread(b1) + |b2|*spread(b2)) / |b|     (Eq. 3)
   # (here, all spreads are already multiplied by their |b|)
   most, out = 1E-12, None
   for at in tbl.x:
-    xys = [(r[at], y(r)) for r in tbl.rows if r[at] != "?"]
-    all = adds((v for _,v in xys), of())
-    for yes,lo,hi in tbl.cols[at].splits(xys, of):
+    xys = [(r[at], goalFun(r)) for r in tbl.rows if r[at] != "?"]
+    all = adds((v for _,v in xys), goalType())
+    for yes,lo,hi in tbl.cols[at].splits(xys, goalType):
       if min(yes.n, all.n - yes.n) >= the.leaf:
         gain = all.spread() - yes.spread() - (all - yes).spread()
         if gain > most: most, out = gain, (at, lo, hi)
@@ -213,14 +213,14 @@ def Bin(at, test=None):        # rows and score are filled in later
   return o(at=at, test=test, rows=[], score={})
 
 # -- 2. score: how much of its rows' errors can each bin fix? ------
-def modelScore(model, y):
+def modelScore(model, goalFun):
   # at first, error(r) = y(r) - μ                             (Eq. 5)
   rows, here = model.tbl.rows, model.tree.here
   for n,row in enumerate(rows):
     for b in modelBins(model, row): b.rows.append(n)
   bins = modelScoreOrder(model)
   for k in here.klasses():
-    error = [here.error(y(r), k) for r in rows]
+    error = [here.error(goalFun(r), k) for r in rows]
     modelScoreFix(bins, error, here.rate(), k)
   return model
 
@@ -257,11 +257,11 @@ def modelScoreFix(bins, error, rate, k): # the one rule, all tasks
 
 # -- 3. apply: use the scores of the bins that hold one row --------
 def regress(tbl, y):           # row -> number
-  model = Model(tbl, y, Num)
+  model = Model(tbl, goalFun=y, goalType=Num)
   return lambda row: modelGuess(model, row)
 
 def classify(tbl, y):          # row -> {class: total}
-  model = Model(tbl, y, Sym)
+  model = Model(tbl, goalFun=y, goalType=Sym)
   return lambda row: {k: modelGuess(model, row, k)
                       for k in model.tree.here.klasses()}
 
@@ -284,7 +284,7 @@ def modelTotals(model, row, k=None): # {column: total}
   return out
 
 def optimize(tbl, y):          # row -> better row
-  model = Model(tbl, y, Num)
+  model = Model(tbl, goalFun=y, goalType=Num)
   want  = optimizeMiddle(tbl, optimizeLeaf(model.tree))
   goal  = modelTotals(model, want)
   def plan(row):
